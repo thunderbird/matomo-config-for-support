@@ -24,6 +24,8 @@ The script writes one file for each period: the last month, the last 90 days, an
 - Do not call the SUMO API with `curl`. A Fastly client challenge blocks it. Use the sumo-linter scraper, which runs in a real browser.
 - Matomo has data for site 8 only from 2026-05-29. Until 2027-05-29, a "last year" report contains less than one year of data.
 - Matomo page URLs that are not in the index (old or renamed slugs) are not in the CSV files.
+- Matomo keeps only the busiest URLs in an archived report and puts the rest in an "Others" row. An article with `in_report` set to `no` has an unknown visit count, not zero.
+- Ad hoc segments (filters that you send with an API call) return 0 on this Matomo instance, because it does not process them.
 
 ## Project rules
 
