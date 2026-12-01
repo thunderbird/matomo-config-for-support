@@ -4,7 +4,7 @@
 # ///
 """Write CSV files of SUMO KB articles ordered by Matomo visits.
 
-Usage: uv run scripts/kb_visits.py ARTICLE_INDEX OUTDIR [--locale en-US] [--today YYYY-MM-DD]
+Usage: uv run scripts/kb_visits.py ARTICLE_INDEX OUTDIR [--locale en-US] [--today YYYY-MM-DD] [--raw DIR]
 
 ARTICLE_INDEX is a sumo-linter index JSON file (for example
 sumo-linter/corpus/index.public.json). Only articles whose products include
@@ -20,9 +20,17 @@ Columns:
   in_report        "no" if Matomo has no row for the article. Matomo keeps only the
                    busiest URLs in an archived report and puts the rest in an
                    "Others" row, so "no" means "unknown", not "zero".
+
+The script also saves the full Matomo response for each period, with every
+column and every page of the site, in DIR/<today>/<period>.json.gz (default
+DIR: raw). manifest.json in the same folder records the requests, the article
+index, and the size of the "Others" row. Future reports can use these files
+without new API calls.
 """
 import argparse
 import csv
+import gzip
+import subprocess
 import datetime as dt
 import json
 import pathlib
@@ -84,6 +92,7 @@ def main():
     ap.add_argument("outdir")
     ap.add_argument("--locale", default="en-US")
     ap.add_argument("--today", default=dt.date.today().isoformat())
+    ap.add_argument("--raw", default="raw")
     a = ap.parse_args()
 
     token = (pathlib.Path.home() / ".matomo_token").read_text(encoding="utf-8").strip()
@@ -97,19 +106,25 @@ def main():
         raise SystemExit(f"{a.index} has no Thunderbird Desktop articles for locale {a.locale}")
     out = pathlib.Path(a.outdir)
     out.mkdir(parents=True, exist_ok=True)
+    raw = pathlib.Path(a.raw) / a.today
+    raw.mkdir(parents=True, exist_ok=True)
+    manifest = {
+        "matomo": MATOMO,
+        "idSite": SITE,
+        "today": a.today,
+        "locale": a.locale,
+        "article_index": {"path": a.index, "git_commit": git_commit(a.index), "articles": len(articles)},
+        "periods": [],
+    }
 
     for name, period, date, start, end in periods(dt.date.fromisoformat(a.today)):
         if date is None:
             date = f"{start.isoformat()},{end.isoformat()}"
-        rows = rows_of(api(
-            token,
-            method="Actions.getPageUrls",
-            period=period,
-            date=date,
-            flat=1,
-            filter_limit=-1,
-            showColumns="nb_visits,nb_hits",
-        ))
+        request = {"method": "Actions.getPageUrls", "period": period, "date": date, "flat": 1, "filter_limit": -1}
+        rows = rows_of(api(token, **request))
+        raw_path = raw / f"{name}.json.gz"
+        with gzip.open(raw_path, "wt", encoding="utf-8") as f:
+            json.dump(rows, f)
         others = sum(int(r.get("nb_visits", 0)) for r in rows if r.get("is_summary"))
         visits = {s: 0 for s in articles}
         main = {s: 0 for s in articles}
@@ -137,8 +152,26 @@ def main():
                 ])
         missing = len(articles) - len(seen)
         print(f"{path}: {len(seen)} of {len(articles)} articles in the report, {sum(visits.values())} visits")
+        manifest["periods"].append({
+            "name": name, "start": start.isoformat(), "end": end.isoformat(), "request": request,
+            "raw": raw_path.name, "rows": len(rows), "others_visits": others, "csv": path.name,
+            "articles_in_report": len(seen),
+        })
         if others:
             print(f"  warning: Matomo put {others} visits in an 'Others' row; {missing} articles have no row", file=sys.stderr)
+
+    (raw / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+
+
+def git_commit(path):
+    """Commit of the repository that holds the article index, if any."""
+    try:
+        return subprocess.run(
+            ["git", "-C", str(pathlib.Path(path).resolve().parent), "rev-parse", "HEAD"],
+            capture_output=True, text=True, check=True,
+        ).stdout.strip()
+    except (OSError, subprocess.CalledProcessError):
+        return None
 
 
 if __name__ == "__main__":
