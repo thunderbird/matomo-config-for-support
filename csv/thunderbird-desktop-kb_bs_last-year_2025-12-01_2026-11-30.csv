@@ -1,0 +1,5 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,Uređivač konfiguracije,https://support.mozilla.org/bs/kb/config-editor,bs,5,5,5,yes
+2,Ručna konfiguracija računa,https://support.mozilla.org/bs/kb/manual-account-configuration,bs,3,3,3,yes
+3,Nova e-mail adresa,https://support.mozilla.org/bs/kb/new-email-address,bs,1,1,1,yes
+4,"Thunderbird i Microsoft e-pošta (Office365, Hotmail, outlook.com, itd.)",https://support.mozilla.org/bs/kb/thunderbird-and-hotmail,bs,0,0,0,no

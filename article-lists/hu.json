@@ -1,0 +1,442 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "hu",
+  "count": 54,
+  "articles": [
+    {
+      "slug": "nagy-meretu-mellekletek-hivatkozasa",
+      "title": "Nagy méretű mellékletek hivatkozása",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "tavoli-tartalom-uzenetekben",
+      "title": "Távoli tartalom üzenetekben",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "mesterjelszo",
+      "title": "Mesterjelszó",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "mappa-tomoritese",
+      "title": "Mappa tömörítése",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "thunderbird-billentyuparancsai",
+      "title": "A Thunderbird billentyűparancsai",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "billentyuparancsok-kereseshez",
+      "title": "Billentyűparancsok kereséshez",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "display-thunderbird-menus-and-toolbar",
+      "title": "Menü és eszköztár megjelenítése a Thunderbird alatt",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "thunderbird-es-keretlen-uzenetek-levelszemet",
+      "title": "Thunderbird és a kéretlen üzenetek (levélszemét)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "profilok-ahol-thunderbird-tarolja-az-uzeneteket-es",
+      "title": "Profilok - Ahol a Thunderbird tárolja az üzeneteket és egyéb felhasználói adatokat",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "hazon-kivul",
+      "title": "Házon kívül",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "thunderbird-es-gmail",
+      "title": "Thunderbird és gmail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "thunderbird-adatainak-atvitele-uj-szamitogepre",
+      "title": "Thunderbird adatainak átvitele új számítógépre",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "lightning-hasznalata-google-naptarral",
+      "title": "A Lightning használata a Google Naptárral",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "mozilla-technikai-tamogatassal-kapcsolatos-csalaso",
+      "title": "Mozilla technikai támogatással kapcsolatos csalások elkerülése és bejelentése",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "temacsoportok-kihagyasa",
+      "title": "Témacsoportok kihagyása",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "archivalt-levelek",
+      "title": "Archivált levelek",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "nem-kapom-meg-a-leveleket",
+      "title": "Nem kapom meg a leveleket",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "mozilla-crash-reporter-thunderbird-osszeomlasok-jelentese",
+      "title": "Mozilla Crash Reporter Thunderbirdhöz",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "thunderbird-release",
+      "title": "Thunderbird Release",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "profilkezelo-thunderbird-profilok-letrehozasa-eltavolitasa",
+      "title": "Profilkezelő – Thunderbird-profilok létrehozása és eltávolítása",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "thunderbird-rosetta-macos",
+      "title": "A Thunderbird indítási hibájának javítása macOS-en a Rosetta miatt",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "installing-thunderbird-linux",
+      "title": "A Thunderbird telepítése Linuxra",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "channel-choices-thunderbird-snap-and-flatpak",
+      "title": "Csatornaválasztás a Thunderbird Snap és Flatpak csomagokhoz",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Beállítások és adatok importálása a Thunderbird for Androidba",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "tb-oauth",
+      "title": "OAuth2 a Thunderbirdhöz",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "microsoft-oauth-authentication-and-thunderbird-202",
+      "title": "Microsoft OAuth-hitelesítés és Thunderbird 2026-ban",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Újdonságok a Thunderbird asztali verzióban",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "thunderbird-beta",
+      "title": "Thunderbird béta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "how-do-i-create-screenshot-my-problem",
+      "title": "Hogyan készíthetek képernyőképet a problémámról?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Thunderbird kiadási megjegyzések - Újdonságok és ismert problémák",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "what-mozilla-maintenance-service",
+      "title": "Mi az a Mozilla Karbantartó szolgáltatás?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "thunderbird-desktop-and-thundermail",
+      "title": "Thunderbird asztali verzió és Thundermail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "account-hub-thunderbird-desktop",
+      "title": "Asztali Thunderbird Fiókközpont",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "how-create-and-use-mailing-lists-thunderbird",
+      "title": "Levelezőlisták létrehozása és használata a Thunderbirdben",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "thunderbird-and-exchange",
+      "title": "A Thunderbird és a Microsoft-protokollok (Exchange és Graph)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "microsoft-ews-graph-migration",
+      "title": "Microsoft EWS-Graph migráció 2026. október",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "unify-your-pop-email-accounts-global-inbox",
+      "title": "Egyesítse POP e-mail fiókjait egy globális beérkező levelek mappában",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "close-tray-starting-154",
+      "title": "Bezárás a tálcára a 154-es verziótól",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird és Microsoft e-mail (Office365, Hotmail, outlook.com, stb.)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "thunderbird-and-yahoo",
+      "title": "OAuth2-hitelesítés Yahoo-, AOL- és ATT-fiókokhoz",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "custom-oauth-end-users",
+      "title": "Egyéni OAuth végfelhasználók számára",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "custom-oauth-advanced-users",
+      "title": "Egyéni OAuth haladó felhasználóknak",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "Egyéni OAuth a Thunderbirdhöz",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "new-email-notifications-thunderbird",
+      "title": "Új e-mail értesítések a Thunderbirdben",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "choosing-thunderbird-release-channel",
+      "title": "A Thunderbird kiadási csatorna kiválasztása",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "dedicated-profile-thunderbird-installation",
+      "title": "Dedikált profil Thunderbird telepítésenként",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "thunderbird-daily",
+      "title": "Thunderbird Daily",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Első lépések a Thunderbird Pro-val",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "find-what-version-thunderbird-you-are-using",
+      "title": "A használt Thunderbird verziójának megkeresése",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "config-editor",
+      "title": "Konfigurációszerkesztő",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "compacting-folders-potential-complications",
+      "title": "Mappák tömörítése – Lehetséges bonyodalmak",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "Alkalmazáson belüli értesítések",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "Kézi fiókbeállítás",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "Új e-mail-cím",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hu"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,Filelink suurte manuste jaoks,https://support.mozilla.org/et/kb/filelink-large-attachments,et,149,149,173,yes
+2,Kaustade tihendamine,https://support.mozilla.org/et/kb/compacting-folders,et,87,87,92,yes
+3,Teemade eiramine,https://support.mozilla.org/et/kb/ignore-threads,et,13,13,13,yes
+4,Saatja blokeerimine,https://support.mozilla.org/et/kb/blocking-sender,et,6,6,6,yes
+5,Sätete ja andmete importimine rakendusse Thunderbird for Android,https://support.mozilla.org/et/kb/thunderbird-android-import,et,6,6,8,yes
+6,Thunderbird Beta,https://support.mozilla.org/et/kb/thunderbird-beta,et,5,5,5,yes
+7,Kuidas valida Thunderbirdi väljalaskekanal,https://support.mozilla.org/et/kb/choosing-thunderbird-release-channel,et,4,4,4,yes
+8,Uut Thunderbirdi töölauaversioonis,https://support.mozilla.org/et/kb/new-thunderbird-desktop,et,4,4,4,yes
+9,Seadistuste redaktor,https://support.mozilla.org/et/kb/config-editor,et,3,3,3,yes
+10,Käsitsi konto seadistamine,https://support.mozilla.org/et/kb/manual-account-configuration,et,3,3,3,yes
+11,Microsoft EWS-ist Graphile üleminek oktoobris 2026,https://support.mozilla.org/et/kb/microsoft-ews-graph-migration,et,3,3,3,yes
+12,Paigalda Thunderbird Linuxile,https://support.mozilla.org/et/kb/installing-thunderbird-linux,et,2,2,2,yes
+13,Thunderbirdi väljalase,https://support.mozilla.org/et/kb/thunderbird-release,et,2,2,2,yes
+14,"Leia, millist Thunderbirdi versiooni sa kasutad",https://support.mozilla.org/et/kb/find-what-version-thunderbird-you-are-using,et,1,1,1,yes
+15,Algustamine teenusega Thunderbird Pro,https://support.mozilla.org/et/kb/getting-started-thunderbird-pro,et,1,1,1,yes
+16,Kuidas luua ja kasutada postiloendeid Thunderbirdis,https://support.mozilla.org/et/kb/how-create-and-use-mailing-lists-thunderbird,et,1,1,1,yes
+17,Uus e-posti aadress,https://support.mozilla.org/et/kb/new-email-address,et,1,1,1,yes
+18,"OAuth2 autentimine Yahoo, AOLi ja ATT jaoks",https://support.mozilla.org/et/kb/thunderbird-and-yahoo,et,1,1,1,yes
+19,Thunderbirdi väljalasketeated - Mis on uut ja teadaolevad probleemid,https://support.mozilla.org/et/kb/thunderbird-release-notes-whats-new-and-known-issu,et,1,1,1,yes
+20,Account Hub Thunderbirdi töölauaversioonile,https://support.mozilla.org/et/kb/account-hub-thunderbird-desktop,et,0,0,0,no
+21,Kaustade tihendamine - võimalikud komplikatsioonid,https://support.mozilla.org/et/kb/compacting-folders-potential-complications,et,0,0,0,no
+22,Kohandatud OAuth edasijõudnud kasutajatele,https://support.mozilla.org/et/kb/custom-oauth-advanced-users,et,0,0,0,no
+23,Kohandatud OAuth lõppkasutajatele,https://support.mozilla.org/et/kb/custom-oauth-end-users,et,0,0,0,no
+24,Kuidas teha ekraanipilt oma probleemist?,https://support.mozilla.org/et/kb/how-do-i-create-screenshot-my-problem,et,0,0,0,no
+25,Rakendusesisesed teavitused,https://support.mozilla.org/et/kb/notifications-thunderbird,et,0,0,0,no
+26,Kohandatud OAuth Thunderbirdile,https://support.mozilla.org/et/kb/tb-custom-oauth,et,0,0,0,no
+27,Thunderbird ja Microsofti protokollid (Exchange ja Graph),https://support.mozilla.org/et/kb/thunderbird-and-exchange,et,0,0,0,no
+28,"Thunderbird ja Microsofti e-post (Office365, Hotmail, outlook.com jne)",https://support.mozilla.org/et/kb/thunderbird-and-hotmail,et,0,0,0,no
+29,Thunderbird Daily,https://support.mozilla.org/et/kb/thunderbird-daily,et,0,0,0,no
+30,Thunderbird töölauale ja Thundermail,https://support.mozilla.org/et/kb/thunderbird-desktop-and-thundermail,et,0,0,0,no
+31,Ühenda oma POP-i e-posti kontod globaalsesse postkasti,https://support.mozilla.org/et/kb/unify-your-pop-email-accounts-global-inbox,et,0,0,0,no
+32,Mis on Mozilla Maintenance Service?,https://support.mozilla.org/et/kb/what-mozilla-maintenance-service,et,0,0,0,no

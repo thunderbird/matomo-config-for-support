@@ -1,0 +1,10 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,Draad ignoreer,https://support.mozilla.org/af/kb/ignore-threads,af,6,6,6,yes
+2,Filelink vir groot aanhegsels,https://support.mozilla.org/af/kb/filelink-large-attachments,af,5,5,5,yes
+3,Nuut in Thunderbird Desktop,https://support.mozilla.org/af/kb/new-thunderbird-desktop,af,4,4,4,yes
+4,Opstelredigeerder,https://support.mozilla.org/af/kb/config-editor,af,3,3,3,yes
+5,Handmatige rekeningopstelling,https://support.mozilla.org/af/kb/manual-account-configuration,af,3,3,3,yes
+6,Nuwe e-posadres,https://support.mozilla.org/af/kb/new-email-address,af,0,0,0,no
+7,Kennisgewings in die toepassing,https://support.mozilla.org/af/kb/notifications-thunderbird,af,0,0,0,no
+8,Pasgemaakte OAuth vir Thunderbird,https://support.mozilla.org/af/kb/tb-custom-oauth,af,0,0,0,no
+9,"Thunderbird en Microsoft-e-pos (Office365, Hotmail, outlook.com, ens.)",https://support.mozilla.org/af/kb/thunderbird-and-hotmail,af,0,0,0,no

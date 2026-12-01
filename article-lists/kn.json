@@ -1,0 +1,258 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "kn",
+  "count": 31,
+  "articles": [
+    {
+      "slug": "config-editor",
+      "title": "ಕಾನ್ಫಿಗ್ ಸಂಪಾದಕ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "kn"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Thunderbird ಡೆಸ್ಕ್‌ಟಾಪ್‌ನಲ್ಲಿ ಹೊಸದೇನಿದೆ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "kn"
+    },
+    {
+      "slug": "filelink-large-attachments",
+      "title": "ದೊಡ್ಡ ಲಗತ್ತುಗಳಿಗಾಗಿ Filelink",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "kn"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "ಎಳೆಗಳನ್ನು ನಿರ್ಲಕ್ಷಿಸುವುದು",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "kn"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "ಆಪ್-ಒಳಗಿನ ಸೂಚನೆಗಳು",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "kn"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "Thunderbird ಗಾಗಿ ಕಸ್ಟಮ್ OAuth",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "kn"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird ಮತ್ತು Microsoft ಇಮೇಲ್ (Office365, Hotmail, outlook.com, ಇತ್ಯಾದಿ)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "kn"
+    },
+    {
+      "slug": "thunderbird-and-yahoo",
+      "title": "Yahoo, AOL ಮತ್ತು ATT ಗಾಗಿ OAuth2 ದೃಢೀಕರಣ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "kn"
+    },
+    {
+      "slug": "find-what-version-thunderbird-you-are-using",
+      "title": "ನೀವು ಬಳಸುತ್ತಿರುವ Thunderbird ನ ಆವೃತ್ತಿ ಯಾವುದು ಎಂದು ತಿಳಿಯಿರಿ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "kn"
+    },
+    {
+      "slug": "microsoft-ews-graph-migration",
+      "title": "Microsoft EWS ನಿಂದ Graph ಗೆ ವಲಸೆ ಅಕ್ಟೋಬರ್ 2026",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "kn"
+    },
+    {
+      "slug": "compacting-folders-potential-complications",
+      "title": "ಕಡತಕೋಶಗಳನ್ನು ಸಂಕ್ಷೇಪಿಸುವುದು - ಸಂಭಾವ್ಯ ತೊಡಕುಗಳು",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "kn"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Thunderbird for Android ಗೆ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಮತ್ತು ಡೇಟಾವನ್ನು ಆಮದು ಮಾಡಿಕೊಳ್ಳಿ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "kn"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "ಮಾನವೀಯ ಖಾತೆ ಸಂರಚನೆ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "kn"
+    },
+    {
+      "slug": "unify-your-pop-email-accounts-global-inbox",
+      "title": "ಜಾಗತಿಕ ಇನ್‌ಬಾಕ್ಸ್‌ನೊಂದಿಗೆ ನಿಮ್ಮ POP ಇಮೇಲ್ ಖಾತೆಗಳನ್ನು ಏಕೀಕರಿಸಿ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "kn"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "ಹೊಸ ಇಮೇಲ್ ವಿಳಾಸ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "kn"
+    },
+    {
+      "slug": "thunderbird-and-exchange",
+      "title": "Thunderbird ಮತ್ತು ಮೈಕ್ರೋಸಾಫ್ಟ್ ಪ್ರೋಟೋಕಾಲ್‌ಗಳು (Exchange ಮತ್ತು Graph)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "kn"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Thunderbird Pro ನೊಂದಿಗೆ ಪ್ರಾರಂಭಿಸುವುದು",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "kn"
+    },
+    {
+      "slug": "how-create-and-use-mailing-lists-thunderbird",
+      "title": "Thunderbird ನಲ್ಲಿ ಮೇಲಿಂಗ್ ಪಟ್ಟಿಗಳನ್ನು ರಚಿಸುವುದು ಮತ್ತು ಬಳಸುವುದು ಹೇಗೆ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "kn"
+    },
+    {
+      "slug": "compacting-folders",
+      "title": "ಕಡತಕೋಶಗಳನ್ನು ಕಿರಿದಾಗಿಸುವುದು",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "kn"
+    },
+    {
+      "slug": "thunderbird-daily",
+      "title": "Thunderbird ಡೈಲಿ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "kn"
+    },
+    {
+      "slug": "thunderbird-beta",
+      "title": "Thunderbird ಬೀಟಾ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "kn"
+    },
+    {
+      "slug": "thunderbird-release",
+      "title": "Thunderbird ಬಿಡುಗಡೆ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "kn"
+    },
+    {
+      "slug": "choosing-thunderbird-release-channel",
+      "title": "Thunderbird ಬಿಡುಗಡೆ ಚಾನೆಲ್ ಅನ್ನು ಆಯ್ಕೆ ಮಾಡುವುದು ಹೇಗೆ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "kn"
+    },
+    {
+      "slug": "custom-oauth-advanced-users",
+      "title": "ಪ್ರೌಢ ಬಳಕೆದಾರರಿಗಾಗಿ ಕಸ್ಟಮ್ OAuth",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "kn"
+    },
+    {
+      "slug": "custom-oauth-end-users",
+      "title": "ಅಂತಿಮ ಬಳಕೆದಾರರಿಗಾಗಿ ಕಸ್ಟಮ್ OAuth",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "kn"
+    },
+    {
+      "slug": "account-hub-thunderbird-desktop",
+      "title": "Thunderbird ಡೆಸ್ಕ್‌ಟಾಪ್‌ಗಾಗಿ ಖಾತೆ ಹಬ್",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "kn"
+    },
+    {
+      "slug": "thunderbird-desktop-and-thundermail",
+      "title": "ಡೆಸ್ಕ್‌ಟಾಪ್‌ಗಾಗಿ Thunderbird ಮತ್ತು Thundermail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "kn"
+    },
+    {
+      "slug": "how-do-i-create-screenshot-my-problem",
+      "title": "ನನ್ನ ಸಮಸ್ಯೆಯ ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಅನ್ನು ನಾನು ಹೇಗೆ ರಚಿಸುವುದು?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "kn"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Thunderbird ಬಿಡುಗಡೆ ಟಿಪ್ಪಣಿಗಳು - ಹೊಸದೇನಿದೆ ಮತ್ತು ತಿಳಿದಿರುವ ಸಮಸ್ಯೆಗಳು",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "kn"
+    },
+    {
+      "slug": "what-mozilla-maintenance-service",
+      "title": "Mozilla Maintenance Service ಎಂದರೇನು?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "kn"
+    },
+    {
+      "slug": "blocking-sender",
+      "title": "ಕಳುಹಿಸುವವರನ್ನು ನಿರ್ಬಂಧಿಸುವುದು",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "kn"
+    }
+  ]
+}

@@ -1,0 +1,530 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "uk",
+  "count": 65,
+  "articles": [
+    {
+      "slug": "yak-zrobiti-znimok-moyeyi-problemi",
+      "title": "Як зробити знімок моєї проблеми?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "peremishennya-danih-thunderbird-na-novij-kompyuter",
+      "title": "Переміщення даних Thunderbird на новий комп'ютер",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "vidkritij-poshuk",
+      "title": "Відкритий пошук",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "unikajte-ta-povidomlyajte-pro-shahrajstvo-z-tehnic",
+      "title": "Уникайте та повідомляйте про шахрайство з технічною підтримкою Mozilla",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "thunderbird-zavershiv-pidtrimku-xp-ta-vista",
+      "title": "Thunderbird завершив підтримку XP та Vista",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "pidtrimku-thunderbird-dlya-mac-os-x-106-107-ta-108",
+      "title": "Підтримку Thunderbird для Mac OS X 10.6, 10.7 та 10.8 завершено",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "u-anglijskij-versiyi-thunderbird-primary-password-",
+      "title": "У англійській версії Thunderbird Primary Password замінює Master Password",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "vashe-obladnannya-bilshe-ne-pidtrimuyetsya-thunder",
+      "title": "Ваше обладнання більше не підтримується Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "nebezpechni-vlastivosti-klyuchiv-openpgp-mozhna-pr",
+      "title": "Небезпечні властивості ключів OpenPGP можна проігнорувати",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "thunderbird-ta-smittia-spam-povidomlennia",
+      "title": "Thunderbird та Сміття / Спам Повідомлення",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "posilannya-na-fayl-dlya-velikih-vkladen",
+      "title": "Посилання на файл для великих вкладень",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "ushchilnennia-papok",
+      "title": "Ущільнення папок",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "mozilla-crash-reporter-tb",
+      "title": "Mozilla Crash Reporter TB",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "thunderbird-78-chasti-zapytannia",
+      "title": "Часті запитання щодо Thunderbird 78",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "obiednaite-svoi-pop-poshtovi-akaunty-hlobalnoi-skrynky",
+      "title": "Об'єднайте свої POP-акаунти з глобальною поштовою скринькою",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "thunderbird-ta-hotmail",
+      "title": "Thunderbird та Hotmail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "redaktor-konfihuratsii",
+      "title": "Редактор конфігурації",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "kombinatsii-klavish-thunderbird",
+      "title": "Комбінації клавіш - швидко виконуйте типові завдання Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "diznaitesia-yaku-versiiu-thunderbird-vy-vykorystovuiete",
+      "title": "Дізнайтеся, яку версію Thunderbird ви використовуєте",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "polityky-rozshyrennia-blokovano",
+      "title": "Неможливо видалити доповнення (розширення або теми)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "onovlennia-staroi-versii-thunderbird",
+      "title": "Оновлення зі старої версії Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "konfihuratsiia-optsii-vkladennia",
+      "title": "Параметри конфігурації для вкладень",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "nemozhlyvo-vydalyty-povidomlennia",
+      "title": "Неможливо видалити повідомлення",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "yak-nalashtuvaty-zvuk-novoi-poshty",
+      "title": "Як налаштувати звук нової пошти",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "stvorennia-oblikovoho-zapysu-hrupy-novyn",
+      "title": "Створення облікового запису групи новин",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "thunderbird-ta-att",
+      "title": "Thunderbird та AT&T",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "vidomi-dzherela-dlia-zavantazhennia-thunderbird",
+      "title": "Відомі джерела для завантаження поштової програми Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "stvorennia-povtoriuvanoi-podii",
+      "title": "Створення повторюваної події",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "zmina-daty-abo-chasu-podii",
+      "title": "Зміна дати або часу події",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "thunderbird-dovidka-openpgp-pidroblenyi-kliuch",
+      "title": "Ключі OpenPGP можуть бути справжніми або підробленими",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "dodaty-poshukovyi-rushii-vidkrytyi-poshuk",
+      "title": "Додати пошуковий рушій до відкритого пошуку",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "nalashtuvaty-datu-chas-formaty-thunderbird",
+      "title": "Налаштування форматів дати та часу в Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "hiperposylannia-v-povidomlenniakh-ne-pratsiuiut",
+      "title": "Гіперпосилання в повідомленнях не працюють",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "installing-thunderbird-linux",
+      "title": "Встановлення Thunderbird на Linux",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "Ігнорування ниток",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Імпортування налаштувань та даних до Thunderbird for Android",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "thunderbird-release",
+      "title": "Thunderbird Випуск",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "thunderbird-rosetta-macos",
+      "title": "Виправлення проблеми з відкриттям Thunderbird у macOS через Rosetta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "varianty-kanaliv-dlia-thunderbird-snap-ta-flatpak",
+      "title": "Варіанти каналів для Thunderbird Snap та Flatpak",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "tb-oauth",
+      "title": "OAuth2 для Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "microsoft-oauth-authentication-and-thunderbird-202",
+      "title": "Автентифікація OAuth від Microsoft та Thunderbird у 2026 році",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Нове у Thunderbird для комп'ютера",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "thunderbird-beta",
+      "title": "Thunderbird Бета",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "protect-your-thunderbird-passwords-primary-password",
+      "title": "Захистіть свої паролі Thunderbird за допомогою Головного пароля",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Thunderbird примітки до випуску - Що нового та відомі проблеми",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "what-mozilla-maintenance-service",
+      "title": "Що таке Служба обслуговування Mozilla?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "thunderbird-desktop-and-thundermail",
+      "title": "Thunderbird для комп'ютерів та Thundermail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "account-hub-thunderbird-desktop",
+      "title": "Центр облікових записів для Thunderbird Desktop",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "how-create-and-use-mailing-lists-thunderbird",
+      "title": "Як створювати та використовувати списки розсилки в Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "thunderbird-and-exchange",
+      "title": "Thunderbird та протоколи Microsoft (Exchange та Graph)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "microsoft-ews-graph-migration",
+      "title": "Міграція з Microsoft EWS на Graph: жовтень 2026",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "thunderbird-and-yahoo",
+      "title": "Автентифікація OAuth2 для Yahoo, AOL та ATT",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "choosing-thunderbird-release-channel",
+      "title": "Як вибрати канал випуску Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "close-tray-starting-154",
+      "title": "Закриття в трей, починаючи з 154",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "thunderbird-daily",
+      "title": "Щоденний Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "compacting-folders-potential-complications",
+      "title": "Ущільнення папок - можливі ускладнення",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "custom-oauth-end-users",
+      "title": "Власний OAuth для кінцевих користувачів",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "custom-oauth-advanced-users",
+      "title": "Власне OAuth для просунутих користувачів",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "Настроюваний OAuth для Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "new-email-notifications-thunderbird",
+      "title": "Сповіщення про нові листи у Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "dedicated-profile-thunderbird-installation",
+      "title": "Окремий профіль для кожної установки Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Початок роботи з Thunderbird Pro",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "Сповіщення в застосунку",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "Ручне налаштування облікового запису",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "Нова адреса електронної пошти",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "uk"
+    }
+  ]
+}

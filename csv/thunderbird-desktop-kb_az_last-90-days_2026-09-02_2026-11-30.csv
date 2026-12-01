@@ -1,0 +1,32 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,Müzakirə zəncirlərinə məhəl qoymamaq,https://support.mozilla.org/az/kb/ignore-threads,az,5,5,5,yes
+2,Göndərəni bloklamaq,https://support.mozilla.org/az/kb/blocking-sender,az,4,4,4,yes
+3,Quraşdırma Redaktoru,https://support.mozilla.org/az/kb/config-editor,az,3,3,3,yes
+4,Thunderbird və Microsoft protokolları (Exchange və Graph),https://support.mozilla.org/az/kb/thunderbird-and-exchange,az,3,3,3,yes
+5,Thunderbird Buraxılışı,https://support.mozilla.org/az/kb/thunderbird-release,az,3,3,3,yes
+6,Böyük Qoşmalar üçün Filelink,https://support.mozilla.org/az/kb/filelink-large-attachments,az,2,2,2,yes
+7,"OAuth2 Təsdiqləməsi - Yahoo, AOL və ATT üçün",https://support.mozilla.org/az/kb/thunderbird-and-yahoo,az,2,2,2,yes
+8,Masaüstü Thunderbird üçün Hesab Mərkəzi,https://support.mozilla.org/az/kb/account-hub-thunderbird-desktop,az,1,1,1,yes
+9,Qovluqların sıxılması,https://support.mozilla.org/az/kb/compacting-folders,az,1,1,1,yes
+10,İstifadə etdiyiniz Thunderbird versiyasını öyrənin,https://support.mozilla.org/az/kb/find-what-version-thunderbird-you-are-using,az,1,1,1,yes
+11,Hesabın Əllə Tənzimlənməsi,https://support.mozilla.org/az/kb/manual-account-configuration,az,1,1,1,yes
+12,Yeni E-poçt Ünvanı,https://support.mozilla.org/az/kb/new-email-address,az,1,1,1,yes
+13,Thunderbird Beta,https://support.mozilla.org/az/kb/thunderbird-beta,az,1,1,1,yes
+14,Thunderbird buraxılış qeydləri - Yeniliklər və məlum problemlər,https://support.mozilla.org/az/kb/thunderbird-release-notes-whats-new-and-known-issu,az,1,1,1,yes
+15,Thunderbird buraxılış kanalını necə seçmək olar,https://support.mozilla.org/az/kb/choosing-thunderbird-release-channel,az,0,0,0,no
+16,Qovluqların sıxışdırılması - Mümkün fəsadlar,https://support.mozilla.org/az/kb/compacting-folders-potential-complications,az,0,0,0,no
+17,Qabaqcıl istifadəçilər üçün fərdi OAuth,https://support.mozilla.org/az/kb/custom-oauth-advanced-users,az,0,0,0,no
+18,Son istifadəçilər üçün fərdi OAuth,https://support.mozilla.org/az/kb/custom-oauth-end-users,az,0,0,0,no
+19,Thunderbird Pro ilə işə başlamaq,https://support.mozilla.org/az/kb/getting-started-thunderbird-pro,az,0,0,0,no
+20,Thunderbird üzərində poçt siyahılarını necə yaratmaq və istifadə etmək olar,https://support.mozilla.org/az/kb/how-create-and-use-mailing-lists-thunderbird,az,0,0,0,no
+21,Probleminin ekran görüntüsünü necə yarada bilərəm?,https://support.mozilla.org/az/kb/how-do-i-create-screenshot-my-problem,az,0,0,0,no
+22,Microsoft EWS-dən Graph-a keçid Oktyabr 2026,https://support.mozilla.org/az/kb/microsoft-ews-graph-migration,az,0,0,0,no
+23,Thunderbird Masaüstündə yeniliklər,https://support.mozilla.org/az/kb/new-thunderbird-desktop,az,0,0,0,no
+24,Tətbiqdaxili Bildirişlər,https://support.mozilla.org/az/kb/notifications-thunderbird,az,0,0,0,no
+25,Thunderbird üçün fərdi OAuth,https://support.mozilla.org/az/kb/tb-custom-oauth,az,0,0,0,no
+26,"Thunderbird və Microsoft e-poçtu (Office365, Hotmail, outlook.com və s.)",https://support.mozilla.org/az/kb/thunderbird-and-hotmail,az,0,0,0,no
+27,Tənzimləmələri və məlumatları Thunderbird for Android tətbiqinə idxal edin,https://support.mozilla.org/az/kb/thunderbird-android-import,az,0,0,0,no
+28,Thunderbird Daily,https://support.mozilla.org/az/kb/thunderbird-daily,az,0,0,0,no
+29,Masaüstü üçün Thunderbird və Thundermail,https://support.mozilla.org/az/kb/thunderbird-desktop-and-thundermail,az,0,0,0,no
+30,POP e-poçt hesablarınızı qlobal gələnlər qutusu ilə birləşdirin,https://support.mozilla.org/az/kb/unify-your-pop-email-accounts-global-inbox,az,0,0,0,no
+31,Mozilla Baxım Xidməti nədir?,https://support.mozilla.org/az/kb/what-mozilla-maintenance-service,az,0,0,0,no

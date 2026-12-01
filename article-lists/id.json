@@ -1,0 +1,506 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "id",
+  "count": 62,
+  "articles": [
+    {
+      "slug": "hindari-dan-laporkan-penipuan-dukungan-teknis-mozi",
+      "title": "Hindari dan laporkan penipuan dukungan teknis Mozilla",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "filelink-untuk-lampiran-yang-besar",
+      "title": "Filelink untuk lampiran yang besar",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "memindahkan-data-thunderbird-ke-komputer-baru",
+      "title": "Memindahkan Data Thunderbird ke Komputer Baru",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "memasang-thunderbird-linux-instal",
+      "title": "Memasang Thunderbird pada Linux",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "thunderbird-dan-pesan-sampahspam",
+      "title": "Thunderbird dan Pesan Sampah/Spam",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "impor-thunderbird",
+      "title": "Impor pengaturan dan data ke Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "thunderbird-and-gmail",
+      "title": "Thunderbird dan Gmail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "thunderbird-and-exchange",
+      "title": "Thunderbird dan Exchange",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "thunderbird-add-ons-frequently-asked-questions",
+      "title": "Pengaya Thunderbird - pertanyaan yang sering diajukan",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Baru di Thunderbird Desktop",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "quick-filter-toolbar",
+      "title": "Bilah Alat Filter Cepat",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "profiling-thunderbird-performance",
+      "title": "Membuat Profil Kinerja Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "thunderbird-128-nebula-faq",
+      "title": "Thunderbird 128 Nebula Tanya Jawab",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "thunderbird-115-supernova-faq",
+      "title": "Thunderbird 115 Supernova Tanya Jawab",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "using-lightning-google-calendar",
+      "title": "Menggunakan Thunderbird dengan Google Calendar",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "thunderbird-and-yahoo",
+      "title": "Thunderbird dan Yahoo",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "getting-started-thunderbird",
+      "title": "Memulai dengan Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "faq-changing-imap-pop",
+      "title": "Tanya Jawab Mengubah IMAP ke POP",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "channel-choices-thunderbird-snap-and-flatpak",
+      "title": "Pilihan Saluran untuk Thunderbird Snap dan Flatpak",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "instant-messaging-and-chat",
+      "title": "Pesan Instan dan Obrolan",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "keyboard-shortcuts-thunderbird",
+      "title": "Pintasan keyboard - Jalankan tugas umum Thunderbird dengan cepat",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "what-mozilla-maintenance-service",
+      "title": "Apa itu Layanan Pemeliharaan Mozilla?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "thunderbird-rosetta-macos",
+      "title": "Mengatasi Thunderbird tidak bisa dibuka di macOS karena Rosetta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Impor pengaturan dan data ke Thunderbird for Android",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "tb-oauth",
+      "title": "OAuth2 untuk Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "microsoft-oauth-authentication-and-thunderbird-202",
+      "title": "Autentikasi OAuth Microsoft dan Thunderbird pada tahun 2026",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "thunderbird-beta",
+      "title": "Thunderbird Beta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "protect-your-thunderbird-passwords-primary-password",
+      "title": "Lindungi kata sandi Thunderbird Anda dengan Kata Sandi Utama",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "how-do-i-create-screenshot-my-problem",
+      "title": "Bagaimana cara membuat tangkapan layar dari masalah saya?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Thunderbird catatan rilis - Yang baru dan masalah yang diketahui",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "thunderbird-desktop-and-thundermail",
+      "title": "Thunderbird untuk Desktop dan Thundermail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "account-hub-thunderbird-desktop",
+      "title": "Hub Akun untuk Thunderbird Desktop",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "compacting-folders",
+      "title": "Memadatkan folder",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "how-create-and-use-mailing-lists-thunderbird",
+      "title": "Cara membuat dan menggunakan milis di Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "microsoft-ews-graph-migration",
+      "title": "Migrasi Microsoft EWS ke Graph Oktober 2026",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "unify-your-pop-email-accounts-global-inbox",
+      "title": "Satukan akun email POP Anda dengan kotak masuk global",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "close-tray-starting-154",
+      "title": "Tutup ke baki mulai dari 154",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird dan email Microsoft (Office365, Hotmail, outlook.com, dll)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "custom-oauth-end-users",
+      "title": "OAuth Kustom untuk pengguna akhir",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "custom-oauth-advanced-users",
+      "title": "OAuth Kustom untuk pengguna tingkat lanjut",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "OAuth Kustom untuk Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "Mengabaikan utas",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "new-email-notifications-thunderbird",
+      "title": "Notifikasi email baru di Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "thunderbird-release",
+      "title": "Thunderbird Rilis",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "choosing-thunderbird-release-channel",
+      "title": "Cara memilih saluran rilis Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "dedicated-profile-thunderbird-installation",
+      "title": "Profil khusus per instalasi Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "thunderbird-daily",
+      "title": "Thunderbird Daily",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Memulai dengan Thunderbird Pro",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "find-what-version-thunderbird-you-are-using",
+      "title": "Cari tahu versi Thunderbird yang Anda gunakan",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "config-editor",
+      "title": "Editor Konfigurasi",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "compacting-folders-potential-complications",
+      "title": "Memadatkan folder - Potensi komplikasi",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "Notifikasi Dalam Aplikasi",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "managing-thunderbird-updates",
+      "title": "Mengelola Pembaruan Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "password-manager-remember-delete-change-tb",
+      "title": "Pengelola Sandi - Mengingat, menghapus, dan mengubah sandi di Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "thunderbird-accessibility-features",
+      "title": "Fitur Aksesibilitas Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "thunderbird-esr",
+      "title": "Thunderbird ESR",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "updating-thunderbird",
+      "title": "Perbarui Thunderbird ke versi terbaru",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "maildir-thunderbird",
+      "title": "Maildir di Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "Konfigurasi Akun Manual",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "appearance-panel-layout-message-list-card-view-tab",
+      "title": "Panel Tampilan - Pengaturan Tata Letak, Daftar Pesan, Tampilan Kartu, Tampilan Tabel, Pengurutan, dan Pengelompokan Utas",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "instructions-smime-certificate-using-csr",
+      "title": "Petunjuk untuk memperoleh sertifikat S/MIME pribadi dengan membuat CSR",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "Alamat Surel Baru",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "id"
+    }
+  ]
+}

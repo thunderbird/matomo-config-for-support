@@ -1,0 +1,282 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "hr",
+  "count": 34,
+  "articles": [
+    {
+      "slug": "config-editor",
+      "title": "Uređivač konfiguracije",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hr"
+    },
+    {
+      "slug": "filelink-large-attachments",
+      "title": "Filelink za velike privitke",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hr"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Novo u Thunderbird za desktop računala",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hr"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "Zanemarivanje rasprava",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hr"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "Obavijesti unutar aplikacije",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hr"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "Prilagođeni OAuth za Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hr"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird i Microsoft e-pošta (Office365, Hotmail, outlook.com, itd.)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hr"
+    },
+    {
+      "slug": "thunderbird-and-yahoo",
+      "title": "OAuth2 autentifikacija za Yahoo, AOL i ATT",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hr"
+    },
+    {
+      "slug": "microsoft-ews-graph-migration",
+      "title": "Migracija s Microsoft EWS-a na Graph u listopadu 2026.",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hr"
+    },
+    {
+      "slug": "find-what-version-thunderbird-you-are-using",
+      "title": "Saznajte koju verziju Thunderbirda koristite",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hr"
+    },
+    {
+      "slug": "compacting-folders-potential-complications",
+      "title": "Sažimanje mapa - Moguće komplikacije",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hr"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Uvoz postavki i podataka u Thunderbird for Android",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hr"
+    },
+    {
+      "slug": "unify-your-pop-email-accounts-global-inbox",
+      "title": "Objedinite svoje POP račune e-pošte pomoću zajedničkog ulaznog spremnika",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hr"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "Ručno konfiguriranje računa",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hr"
+    },
+    {
+      "slug": "thunderbird-and-exchange",
+      "title": "Thunderbird i Microsoft protokoli (Exchange i Graph)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hr"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Početak rada s Thunderbird Pro",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hr"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "Nova e-mail adresa",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hr"
+    },
+    {
+      "slug": "how-create-and-use-mailing-lists-thunderbird",
+      "title": "Kako izraditi i koristiti liste primatelja u Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hr"
+    },
+    {
+      "slug": "compacting-folders",
+      "title": "Sažimanje mapa",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hr"
+    },
+    {
+      "slug": "thunderbird-daily",
+      "title": "Thunderbird Daily",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hr"
+    },
+    {
+      "slug": "thunderbird-beta",
+      "title": "Thunderbird Beta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hr"
+    },
+    {
+      "slug": "thunderbird-release",
+      "title": "Thunderbird izdanje",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hr"
+    },
+    {
+      "slug": "choosing-thunderbird-release-channel",
+      "title": "Kako odabrati kanal izdanja za Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hr"
+    },
+    {
+      "slug": "custom-oauth-advanced-users",
+      "title": "Prilagođeni OAuth za napredne korisnike",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hr"
+    },
+    {
+      "slug": "custom-oauth-end-users",
+      "title": "Prilagođeni OAuth za krajnje korisnike",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hr"
+    },
+    {
+      "slug": "account-hub-thunderbird-desktop",
+      "title": "Centar računa za Thunderbird na računalu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hr"
+    },
+    {
+      "slug": "thunderbird-desktop-and-thundermail",
+      "title": "Thunderbird za desktop računala i Thundermail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hr"
+    },
+    {
+      "slug": "how-do-i-create-screenshot-my-problem",
+      "title": "Kako izraditi snimku zaslona mog problema?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hr"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Thunderbird napomene o izdanju - Što je novo i poznati problemi",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hr"
+    },
+    {
+      "slug": "what-mozilla-maintenance-service",
+      "title": "Što je Mozilla Maintenance Service?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hr"
+    },
+    {
+      "slug": "installing-thunderbird-linux",
+      "title": "Instalirajte Thunderbird na Linux",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hr"
+    },
+    {
+      "slug": "protect-your-thunderbird-passwords-primary-password",
+      "title": "Zaštitite svoje Thunderbird lozinke glavnom lozinkom",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hr"
+    },
+    {
+      "slug": "microsoft-oauth-authentication-and-thunderbird-202",
+      "title": "Microsoftova OAuth autentifikacija i Thunderbird u 2026.",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hr"
+    },
+    {
+      "slug": "blocking-sender",
+      "title": "Blokiranje pošiljatelja",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hr"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "ms",
+  "count": 13,
+  "articles": [
+    {
+      "slug": "mengelak-dan-melaporkan-penipuan-sokongan-teknikal",
+      "title": "Mengelak dan melaporkan penipuan sokongan teknikal Mozilla",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ms"
+    },
+    {
+      "slug": "memindahkan-data-thunderbird-ke-dalam-komputer-lai",
+      "title": "Memindahkan Data Thunderbird ke dalam Komputer Lain",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ms"
+    },
+    {
+      "slug": "profil-tempat-thunderbird-menyimpan-mesej-dan-data",
+      "title": "Profil - Tempat Thunderbird menyimpan mesej dan data lain",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ms"
+    },
+    {
+      "slug": "mengemaskini-thunderbird",
+      "title": "Mengemaskini Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ms"
+    },
+    {
+      "slug": "cara-mendapatkan-versi-terkini-thunderbird-untuk-w",
+      "title": "Cara mendapatkan versi terkini Thunderbird untuk Windows XP atau Vista",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ms"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird dan e-mel Microsoft (Office365, Hotmail, outlook.com, dll.)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ms"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "Konfigurasi Akaun Manual",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ms"
+    },
+    {
+      "slug": "config-editor",
+      "title": "Editor Konfigurasi",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ms"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Baharu dalam Desktop Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ms"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "Notifikasi Dalam Aplikasi",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ms"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "Mengabaikan bebenang",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ms"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "Alamat E-mel Baharu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ms"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "OAuth Tersuai untuk Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ms"
+    }
+  ]
+}

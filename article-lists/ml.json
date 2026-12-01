@@ -1,0 +1,274 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "ml",
+  "count": 33,
+  "articles": [
+    {
+      "slug": "config-editor",
+      "title": "കോൺഫിഗ് എഡിറ്റർ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ml"
+    },
+    {
+      "slug": "filelink-large-attachments",
+      "title": "വലിയ അറ്റാച്ച്മെന്റുകൾക്കുള്ള ഫയൽലിങ്ക്",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ml"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Thunderbird ഡെസ്ക്ടോപ്പിൽ പുതിയത്",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ml"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "ത്രെഡുകൾ അവഗണിക്കുന്നു",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ml"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "ആപ്പിനുള്ളിലെ അറിയിപ്പുകൾ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ml"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "Thunderbird-നായുള്ള ഇഷ്ടാനുസൃത OAuth",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ml"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird-ഉം മൈക്രോസോഫ്റ്റ് ഇമെയിലും (Office365, Hotmail, outlook.com, മുതലായവ)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ml"
+    },
+    {
+      "slug": "thunderbird-and-yahoo",
+      "title": "Yahoo, AOL, ATT എന്നിവയ്ക്കായുള്ള OAuth2 ഓതന്റിക്കേഷൻ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ml"
+    },
+    {
+      "slug": "find-what-version-thunderbird-you-are-using",
+      "title": "നിങ്ങൾ ഉപയോഗിക്കുന്നത് Thunderbird-ന്റെ ഏത് പതിപ്പാണെന്ന് കണ്ടെത്തുക",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ml"
+    },
+    {
+      "slug": "microsoft-ews-graph-migration",
+      "title": "ഒക്ടോബർ 2026-ലെ Microsoft EWS-ൽ നിന്ന് Graph-ലേക്കുള്ള മൈഗ്രേഷൻ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ml"
+    },
+    {
+      "slug": "compacting-folders-potential-complications",
+      "title": "ഫോൾഡറുകൾ ചുരുക്കൽ - സാധ്യതയുള്ള സങ്കീർണ്ണതകൾ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ml"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Thunderbird for Android-ലേക്ക് ക്രമീകരണങ്ങളും വിവരങ്ങളും ഇറക്കുമതി ചെയ്യുക",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ml"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "മാനുവൽ അക്കൗണ്ട് ക്രമീകരണം",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ml"
+    },
+    {
+      "slug": "unify-your-pop-email-accounts-global-inbox",
+      "title": "ഒരു ആഗോള ഇൻബോക്സ് ഉപയോഗിച്ച് നിങ്ങളുടെ POP ഇമെയിൽ അക്കൗണ്ടുകൾ ഏകീകരിക്കുക",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ml"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "പുതിയ ഇമെയിൽ വിലാസം",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ml"
+    },
+    {
+      "slug": "thunderbird-and-exchange",
+      "title": "Thunderbird-ഉം മൈക്രോസോഫ്റ്റ് പ്രോട്ടോക്കോളുകളും (Exchange, Graph)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ml"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Thunderbird Pro ഉപയോഗിച്ചുതുടങ്ങാം",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ml"
+    },
+    {
+      "slug": "how-create-and-use-mailing-lists-thunderbird",
+      "title": "Thunderbird-ൽ എങ്ങനെ മെയിലിംഗ് ലിസ്റ്റുകൾ സൃഷ്ടിക്കുകയും ഉപയോഗിക്കുകയും ചെയ്യാം",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ml"
+    },
+    {
+      "slug": "compacting-folders",
+      "title": "ഫോൾഡറുകൾ കോംപാക്ട് ചെയ്യുക",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ml"
+    },
+    {
+      "slug": "thunderbird-daily",
+      "title": "Thunderbird ഡെയ്‌ലി",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ml"
+    },
+    {
+      "slug": "thunderbird-beta",
+      "title": "Thunderbird ബീറ്റ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ml"
+    },
+    {
+      "slug": "thunderbird-release",
+      "title": "Thunderbird റിലീസ്",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ml"
+    },
+    {
+      "slug": "choosing-thunderbird-release-channel",
+      "title": "ഒരു Thunderbird റിലീസ് ചാനൽ എങ്ങനെ തിരഞ്ഞെടുക്കാം",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ml"
+    },
+    {
+      "slug": "custom-oauth-advanced-users",
+      "title": "വിദഗ്ദ്ധ ഉപയോക്താക്കൾക്കായുള്ള ഇഷ്‌ടാനുസൃത OAuth",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ml"
+    },
+    {
+      "slug": "custom-oauth-end-users",
+      "title": "ഉപയോക്താക്കൾക്കായുള്ള ഇഷ്ടാനുസൃത OAuth",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ml"
+    },
+    {
+      "slug": "account-hub-thunderbird-desktop",
+      "title": "Thunderbird ഡെസ്ക്ടോപ്പിനുള്ള അക്കൗണ്ട് ഹബ്",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ml"
+    },
+    {
+      "slug": "thunderbird-desktop-and-thundermail",
+      "title": "ഡെസ്ക്ടോപ്പിനായുള്ള Thunderbird-ഉം Thundermail-ഉം",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ml"
+    },
+    {
+      "slug": "how-do-i-create-screenshot-my-problem",
+      "title": "എന്റെ പ്രശ്നത്തിന്റെ സ്ക്രീൻഷോട്ട് എങ്ങനെ എടുക്കാം?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ml"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Thunderbird റിലീസ് നോട്ടുകൾ - പുതിയ സവിശേഷതകളും അറിയപ്പെടുന്ന പ്രശ്നങ്ങളും",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ml"
+    },
+    {
+      "slug": "what-mozilla-maintenance-service",
+      "title": "എന്താണ് Mozilla മെയിന്റനൻസ് സർവീസ്?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ml"
+    },
+    {
+      "slug": "installing-thunderbird-linux",
+      "title": "ലിനക്സിൽ Thunderbird ഇൻസ്റ്റാൾ ചെയ്യുക",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ml"
+    },
+    {
+      "slug": "blocking-sender",
+      "title": "അയച്ചയാളെ തടയുന്നു",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ml"
+    },
+    {
+      "slug": "protect-your-thunderbird-passwords-primary-password",
+      "title": "ഒരു പ്രൈമറി പാസ്സ്‌വേർഡ് ഉപയോഗിച്ച് നിങ്ങളുടെ Thunderbird പാസ്സ്‌വേർഡുകൾ സംരക്ഷിക്കുക",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ml"
+    }
+  ]
+}

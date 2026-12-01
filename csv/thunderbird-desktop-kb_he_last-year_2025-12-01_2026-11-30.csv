@@ -1,0 +1,34 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,דחיסת תיקיות,https://support.mozilla.org/he/kb/compacting-folders,he,19,19,21,yes
+2,Filelink עבור קבצים מצורפים גדולים,https://support.mozilla.org/he/kb/filelink-large-attachments,he,13,13,14,yes
+3,חסימת שולח,https://support.mozilla.org/he/kb/blocking-sender,he,5,4,5,yes
+4,התעלמות משרשורים,https://support.mozilla.org/he/kb/ignore-threads,he,5,5,5,yes
+5,כיצד לבחור ערוץ הפצה של Thunderbird,https://support.mozilla.org/he/kb/choosing-thunderbird-release-channel,he,4,4,4,yes
+6,הגנה על ססמאות Thunderbird באמצעות ססמה ראשית,https://support.mozilla.org/he/kb/protect-your-thunderbird-passwords-primary-password,he,4,2,4,yes
+7,Thunderbird ופרוטוקולים של Microsoft‏ (Exchange ו־Graph),https://support.mozilla.org/he/kb/thunderbird-and-exchange,he,4,4,4,yes
+8,ייבוא הגדרות ונתונים אל Thunderbird for Android,https://support.mozilla.org/he/kb/thunderbird-android-import,he,4,4,4,yes
+9,תחילת העבודה עם Thunderbird Pro,https://support.mozilla.org/he/kb/getting-started-thunderbird-pro,he,3,3,3,yes
+10,חדש ב־Thunderbird למחשב השולחני,https://support.mozilla.org/he/kb/new-thunderbird-desktop,he,3,3,3,yes
+11,"אימות OAuth2 עבור Yahoo,‏ AOL ו־ATT",https://support.mozilla.org/he/kb/thunderbird-and-yahoo,he,3,3,4,yes
+12,Thunderbird Beta,https://support.mozilla.org/he/kb/thunderbird-beta,he,3,3,3,yes
+13,דחיסת תיקיות - סיבוכים אפשריים,https://support.mozilla.org/he/kb/compacting-folders-potential-complications,he,2,2,2,yes
+14,עורך התצורה,https://support.mozilla.org/he/kb/config-editor,he,2,2,2,yes
+15,אימות OAuth מותאם אישית למשתמשי קצה,https://support.mozilla.org/he/kb/custom-oauth-end-users,he,2,2,2,yes
+16,הגדרת חשבון ידנית,https://support.mozilla.org/he/kb/manual-account-configuration,he,2,2,2,yes
+17,Thunderbird Daily,https://support.mozilla.org/he/kb/thunderbird-daily,he,2,2,2,yes
+18,אחד את חשבונות הדוא״ל מסוג POP שלך באמצעות תיבת דואר נכנס גלובלית,https://support.mozilla.org/he/kb/unify-your-pop-email-accounts-global-inbox,he,2,2,2,yes
+19,מרכז החשבונות עבור Thunderbird לשולחן העבודה,https://support.mozilla.org/he/kb/account-hub-thunderbird-desktop,he,1,1,1,yes
+20,כיצד ליצור ולהשתמש ברשימות תפוצה ב־Thunderbird,https://support.mozilla.org/he/kb/how-create-and-use-mailing-lists-thunderbird,he,1,1,1,yes
+21,מעבר מ־Microsoft EWS ל־Graph באוקטובר 2026,https://support.mozilla.org/he/kb/microsoft-ews-graph-migration,he,1,1,1,yes
+22,התראות בתוך היישום,https://support.mozilla.org/he/kb/notifications-thunderbird,he,1,1,1,yes
+23,OAuth מותאם אישית עבור Thunderbird,https://support.mozilla.org/he/kb/tb-custom-oauth,he,1,1,1,yes
+24,"Thunderbird ודוא״ל של Microsoft‏ (Office365‏, Hotmail‏, outlook.com וכו׳)",https://support.mozilla.org/he/kb/thunderbird-and-hotmail,he,1,1,1,yes
+25,Thunderbird למחשבים שולחניים ו־Thundermail,https://support.mozilla.org/he/kb/thunderbird-desktop-and-thundermail,he,1,1,1,yes
+26,Thunderbird Release,https://support.mozilla.org/he/kb/thunderbird-release,he,1,1,1,yes
+27,הערות שחרור עבור Thunderbird - מה חדש ובעיות ידועות,https://support.mozilla.org/he/kb/thunderbird-release-notes-whats-new-and-known-issu,he,1,1,1,yes
+28,OAuth מותאם אישית למשתמשים מתקדמים,https://support.mozilla.org/he/kb/custom-oauth-advanced-users,he,0,0,0,no
+29,מציאת גרסת Thunderbird שבה נעשה שימוש,https://support.mozilla.org/he/kb/find-what-version-thunderbird-you-are-using,he,0,0,0,no
+30,כיצד ליצור צילום מסך של הבעיה שלי?,https://support.mozilla.org/he/kb/how-do-i-create-screenshot-my-problem,he,0,0,0,no
+31,התקנת Thunderbird על Linux,https://support.mozilla.org/he/kb/installing-thunderbird-linux,he,0,0,0,no
+32,כתובת דוא״ל חדשה,https://support.mozilla.org/he/kb/new-email-address,he,0,0,0,no
+33,מהו שירות התחזוקה של Mozilla?,https://support.mozilla.org/he/kb/what-mozilla-maintenance-service,he,0,0,0,no

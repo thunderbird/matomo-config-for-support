@@ -1,0 +1,1442 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "zh-CN",
+  "count": 179,
+  "articles": [
+    {
+      "slug": "什么是mozilla维护服务",
+      "title": "什么是 Mozilla 维护服务？",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "如何为我的问题截图",
+      "title": "如何为我的问题截图？",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "installing-thunderbird-windows",
+      "title": "在Windows中安装Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "filelink-large-attachments",
+      "title": "为大容量附件使用文件链接",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "thunderbird-crashes",
+      "title": "Thunderbird 崩溃了",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "compacting-folders",
+      "title": "压缩文件夹",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "cannot-send-messages",
+      "title": "无法发送邮件",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "将 Thunderbird 的数据迁移到另一台计算机",
+      "title": "将 Thunderbird 的数据迁移到另一台计算机",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "忽略话题功能",
+      "title": "忽略话题功能",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "TB的配置文件",
+      "title": "Thunderbird的配置文件",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "Thunderbird中配置签名",
+      "title": "Thunderbird中配置签名",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "手动帐号配置",
+      "title": "手动帐号配置",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "display-thunderbird-menus-and-toolbar",
+      "title": "显示 Thunderbird 的菜单和工具栏",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "消息中的远程内容",
+      "title": "消息中的远程内容",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "thunderbird-gmail",
+      "title": "Thunderbird 和 Gmail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "cannot-receive-messages",
+      "title": "无法接收邮件",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "switching-thunderbird",
+      "title": "切换到 Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "linux-thunderbird",
+      "title": "在 GNU 上安装 Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "新域名的电子邮件地址",
+      "title": "新域名的电子邮件地址",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "imap",
+      "title": "IMAP 同步",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "使用过滤器管理邮件",
+      "title": "使用过滤器管理邮件",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "设置主密码",
+      "title": "设置主密码",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "通过谷歌日历使用Lightning",
+      "title": "通过谷歌日历使用Lightning",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "thunderbird",
+      "title": "更新 Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "阻止特定的发件人",
+      "title": "阻止特定的发件人",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "打开搜索",
+      "title": "打开“搜索”",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "winmail.dat附件是什么",
+      "title": "winmail.dat 附件是什么？",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "账户配置项",
+      "title": "账户配置项",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "搜索快捷键",
+      "title": "搜索快捷键",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "避免技术支持诈骗并向 Mozilla 举报",
+      "title": "避免技术支持诈骗并向 Mozilla 举报",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "消息的归档",
+      "title": "消息的归档",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "Thunderbird的快捷键",
+      "title": "Thunderbird的快捷键",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "thunderbird和hotmail",
+      "title": "Thunderbird和Hotmail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "使用多个配置文件",
+      "title": "使用多个配置文件",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "Thunderbird和垃圾消息",
+      "title": "Thunderbird和垃圾消息",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "在Mac中安装Thunderbird",
+      "title": "在 Mac 中安装 Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "如何在WindowsXP或Vista上安装最新版本的Thunderbird",
+      "title": "如何在 Windows XP 或 Vista 上安装最新版本的 Thunderbird？",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "如何在Thunderbird中安装和使用其他语言字典",
+      "title": "如何在 Thunderbird 中安装和使用其他语言字典",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "如何在Thunderbird中创建和使用邮件列表",
+      "title": "如何在 Thunderbird 中创建和使用邮件列表",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "设置Lightning",
+      "title": "设置 Lightning",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "更改日历首选项",
+      "title": "更改日历首选项",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "更改事项的日期或时间",
+      "title": "更改事项的日期或时间",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "创建新的事项或任务",
+      "title": "创建新的事项或任务",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "创建重复性事项",
+      "title": "创建重复性事项",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "使用事项管理和工作",
+      "title": "使用事项管理和工作",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "邀请其他人加入事项",
+      "title": "邀请其他人加入事项",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "lightning用户界面",
+      "title": "Lightning 用户界面",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "导出并分享日历",
+      "title": "导出并分享日历",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "创建新的日历",
+      "title": "创建新的日历",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "添加假期日历",
+      "title": "添加假期日历",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "如何使用个人名片",
+      "title": "如何使用个人名片（vCard）",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "即时通讯和聊天",
+      "title": "即时通讯和聊天",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "自定义起始页",
+      "title": "自定义起始页",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "显示姓名但不显示电子邮件地址",
+      "title": "显示姓名但不显示电子邮件地址",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "Thunderbird无障碍功能",
+      "title": "Thunderbird 无障碍功能",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "创建新闻组帐户",
+      "title": "创建新闻组帐户",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "消息列表栏",
+      "title": "消息列表栏",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "Thunderbird和Logjam漏洞",
+      "title": "Thunderbird 和 Logjam 漏洞",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "使Thunderbird成为默认邮件客户端",
+      "title": "使 Thunderbird 成为默认邮件客户端",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "Thunderbird中的邮箱目录",
+      "title": "Thunderbird 中的 “邮箱目录”",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "身份的配置选项",
+      "title": "身份的配置选项",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "Thunderbird附加组件-常见问题",
+      "title": "Thunderbird 附加组件 - 常见问题",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "在Thunderbird中安装附加组件",
+      "title": "在 Thunderbird 中安装附加组件",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "如何自定义工具栏",
+      "title": "如何自定义工具栏",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "如何自定义新邮件提示音",
+      "title": "如何自定义新邮件提示音",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "数字签名和加密消息",
+      "title": "数字签名和加密消息",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "消息中的超链接不工作",
+      "title": "消息中的超链接不工作",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "无法删除消息",
+      "title": "无法删除消息",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "休假响应消息",
+      "title": "休假响应消息",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "thunderbird和雅虎",
+      "title": "Thunderbird 和雅虎",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "重建全局数据库",
+      "title": "重建全局数据库",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "配置附件选项",
+      "title": "配置附件选项",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "电子邮件寻址",
+      "title": "电子邮件寻址",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "用 Thunderbird 收发消息",
+      "title": "用 Thunderbird 收发消息",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "更改IMAP为POP",
+      "title": "更改 IMAP 为 POP",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "快速筛选工具",
+      "title": "快速筛选工具",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "pop-imap",
+      "title": "从 POP 账号到 IMAP 账号",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "imap-pop",
+      "title": "从 IMAP 账号转到 POP 账号的指南",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "从电脑卸载Thunderbird",
+      "title": "从电脑卸载 Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "Thunderbird和Comcast",
+      "title": "Thunderbird 和 Comcast",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "Thunderbird 常见问题",
+      "title": "Thunderbird 常见问题",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "Thunderbird 和 AT&T",
+      "title": "Thunderbird 和 AT&T",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "关于使用身份",
+      "title": "关于使用身份",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "如何订阅新闻收取点和博客",
+      "title": "如何订阅新闻收取点和博客",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "如何发送大附件？",
+      "title": "如何发送大附件？",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "配置编辑器",
+      "title": "配置编辑器",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "Thunderbird 的排障模式",
+      "title": "Thunderbird 的排障模式",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "关于全局搜索",
+      "title": "关于全局搜索",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "添加搜索引擎到打开搜索",
+      "title": "添加搜索引擎到打开搜索",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "切换文件夹面板视图",
+      "title": "切换文件夹面板视图",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "如何使用附件",
+      "title": "如何使用附件",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "邮件标签-在Thunderbird中分类邮件",
+      "title": "邮件标签-在 Thunderbird 中分类邮件",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "升级 Thunderbird 失败",
+      "title": "升级 Thunderbird 失败",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "Thunderbird 不再支持某些硬件",
+      "title": "Thunderbird 不再支持某些硬件",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "thunderbird-sympatico",
+      "title": "Thunderbird 和 Sympatico",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "高级面板——Thunderbird 的系统、网络、升级以及其他高级设置",
+      "title": "高级面板——Thunderbird 的系统、网络、升级以及其他高级设置",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "Thunderbird 的诈骗侦测",
+      "title": "Thunderbird 的诈骗侦测",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "针对 Thunderbird 的 Mozilla 崩溃报告",
+      "title": "针对 Thunderbird 的 Mozilla 崩溃报告",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "账号相关的术语",
+      "title": "账号相关的术语",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "using-saved-searches",
+      "title": "使用即时搜索",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "thunderbird-mac-os-x-106107108",
+      "title": "Thunderbird 停止支持 Mac OS X 10.6、10.7和10.8",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "Thunderbird 自己发起的网络连接",
+      "title": "Thunderbird 自己发起的网络连接",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "Thunderbird-密码-管理-记忆-删除-更改",
+      "title": "密码管理器 - 在 Thunderbird 中记忆，删除与更改密码",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "查找雷鸟程序版本号",
+      "title": "查找雷鸟程序版本号",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "隐私面板——Thunderbird远程内容和cookie的设置",
+      "title": "隐私面板——Thunderbird远程内容和cookie的设置",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "安全面板——Thunderbird的垃圾邮件、欺诈、反病毒和密码设置",
+      "title": "安全面板——Thunderbird的垃圾邮件、欺诈、反病毒和密码设置",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "表格-格式化-信息-行-列",
+      "title": "表格 - 用行、列格式化信息",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "thunderbird-结束-支持-xp-vista",
+      "title": "Thunderbird结束对XP和vista的支持",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "unify-your-pop-email-accounts-global-inbox",
+      "title": "把您的POP邮件帐户与全局收件箱统一起来",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "calendar-updates-issues-thunderbird",
+      "title": "Thunderbird 中日历升级后的问题",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "为配置成服务器端进行调度的CalDAV服务器设置邮件邀请功能",
+      "title": "为配置成服务器端进行调度的CalDAV服务器设置邮件邀请功能",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "改变Thunderbird的外观",
+      "title": "安装主题改变Thunderbird的外观",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "无法安装附加 扩展 主题 thunderbird",
+      "title": "在thunderbird无法安装附加扩展主题",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "如何更改 Thunderbird 的面板布局",
+      "title": "如何更改 Thunderbird 的面板布局",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "difference-between-imap-and-pop3",
+      "title": "IMAP和POP3有什么不同",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "开始使用Thunderbird主窗口",
+      "title": "开始使用Thunderbird主窗口",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "dangerous-directories-Thunderbird-account-settings",
+      "title": "不安全目录",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "thunderbird-beta",
+      "title": "Thunderbird Beta 版",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "dedicated-profile-thunderbird-installation",
+      "title": "为每份 Thunderbird 安装使用单独配置文件",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "unable-launch-older-version-profile",
+      "title": "无法在配置文件上启动旧版本",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "profile-manager-create-and-remove-thunderbird-prof",
+      "title": "配置文件管理器创建和删除 Thunderbird 配置文件",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "thunderbird-openpgp",
+      "title": "在 Thunderbird 中使用 OpenPGP —— 怎么做以及问题解答",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "thunderbird-78-faq-cn",
+      "title": "关于Thunderbird 78版的问答",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "调试 Thunderbird 的性能",
+      "title": "调试 Thunderbird 的性能",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "初级密码正在替换Thunderbird中的主密码",
+      "title": "初级密码正在替换Thunderbird中的主密码",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "无法卸载附加组件（扩展和主题）",
+      "title": "无法卸载附加组件（扩展和主题）",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "compacting-folders-potential-complications",
+      "title": "压缩文件夹 - 潜在的复杂问题",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "introduction-to-e2e-encryption",
+      "title": "Thunderbird 中的端到端加密介绍",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "customize-date-time-formats-thunderbird",
+      "title": "在 Thunderbird 中自定义日期和时间格式",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "managing-thunderbird-updates",
+      "title": "管理 Thunderbird 更新",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "Thunderbird 忽略 OpenPGP 密钥的不安全属性",
+      "title": "Thunderbird 忽略 OpenPGP 密钥的不安全属性",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "windows-thunderbird",
+      "title": "在 Windows 下定制安装 Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "thunderbird-102",
+      "title": "Thunderbird 102 的新功能",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "permission-request-messages-thunderbird-extensions",
+      "title": "Thunderbird 扩展的权限请求消息",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "thunderbird-help-setup-account-e2ee",
+      "title": "设置电子邮件账户以使用端到端加密技术",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "thunderbird-help-openpgp-counterfeit-key",
+      "title": "OpenPGP 密钥可能是真实的或是伪造的",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "雷鸟-协助-无法-加密",
+      "title": "发送加密电子邮件的先决条件",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "thunderbird-openpgp-alias",
+      "title": "Thunderbird 和 OpenPGP 别名钥",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "message-threading-thunderbird",
+      "title": "Thunderbird 的消息话题 - 将消息按对话分组",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "upgrading-older-version-thunderbird",
+      "title": "从旧版本的 Thunderbird 升级",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "thunderbird-export",
+      "title": "导出 Thunderbird 配置文件",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "microsoft-oauth-authentication-and-thunderbird-2023",
+      "title": "2024 年的 Microsoft OAuth 认证和 Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "雷鸟的诊断数据",
+      "title": "雷鸟的诊断数据",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "userchromecss-js-usercontent-unsupported",
+      "title": "我们不支持 userChrome.css、.js 和 userContent",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "下载 Thunderbird 电子邮件软件的知名站点",
+      "title": "下载 Thunderbird 电子邮件软件的知名站点",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "Thunderbird Matrix 聊天常见问题",
+      "title": "Thunderbird Matrix 聊天常见问题",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "thunderbird-115-supernova-faq",
+      "title": "Thunderbird 115 Supernova 常见问题",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "Thunderbird 115 Supernova 的新功能",
+      "title": "Thunderbird 115 Supernova 的新功能",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "了解 Thunderbird Supernova 的主窗口",
+      "title": "了解 Thunderbird Supernova 的主窗口",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "统一工具栏",
+      "title": "统一工具栏",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "恢复 Thunderbird 升级后缺失的用户数据",
+      "title": "恢复 Thunderbird 升级后缺失的用户数据",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "Thunderbird 入门",
+      "title": "Thunderbird 入门",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "导入设置和数据到 Thunderbird",
+      "title": "导入设置和数据到 Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "验证 Mozilla Thunderbird 安装包",
+      "title": "验证 Mozilla Thunderbird 安装包",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "将设置和数据导入到 Android 版 Thunderbird 中",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "thunderbird-daily",
+      "title": "Thunderbird 每日版",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "instructions-smime-certificate-using-csr",
+      "title": "通过创建 CSR 获取个人 S/MIME 证书的操作指南",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "choosing-thunderbird-release-channel",
+      "title": "选择 Thunderbird 版本发布渠道",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "Thunderbird 正式版",
+      "title": "Thunderbird 正式版",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "appearance-panel-layout-message-list-card-view-tab",
+      "title": "外观面板 - 布局、消息列表、卡片视图、表格视图、排序与主题对话设置",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Thunderbird 桌面版的新功能",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "new-thunderbird-128-nebula",
+      "title": "Thunderbird 128 Nebula 新版亮点",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Thunderbird 版本发布说明 - 新增功能与已知问题",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "thunderbird-esr",
+      "title": "Thunderbird 延长支持版（ESR）",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "new-email-notifications-thunderbird",
+      "title": "Thunderbird 中的新电子邮件通知",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "thunderbird-and-exchange",
+      "title": "Thunderbird 和 Exchange",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "thunderbird-128-nebula-faq",
+      "title": "Thunderbird 128 星云 常见问题",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "channel-choices-thunderbird-snap-and-flatpak",
+      "title": "Thunderbird Snap 和 Flatpak 的渠道选择",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "thunderbird-rosetta-macos",
+      "title": "修复 Thunderbird 因 Rosetta 在 macOS 上无法打开的问题",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "close-tray-starting-154",
+      "title": "从 154 版开始可关闭到系统托盘",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "tb-oauth",
+      "title": "Thunderbird 的 OAuth2",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "thunderbird-desktop-and-thundermail",
+      "title": "Thunderbird 桌面版和 Thundermail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "account-hub-thunderbird-desktop",
+      "title": "Thunderbird 桌面版账户中心",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "microsoft-ews-graph-migration",
+      "title": "微软 EWS 到 Graph 迁移（2026 年 10 月）",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "custom-oauth-end-users",
+      "title": "面向最终用户的自定义 OAuth",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "custom-oauth-advanced-users",
+      "title": "面向高级用户的自定义 OAuth",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "Thunderbird 的自定义 OAuth",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Thunderbird 专业版入门",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "应用内通知",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-CN"
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "no",
+  "count": 23,
+  "articles": [
+    {
+      "slug": "fillenke-store-vedlegg",
+      "title": "Fillenke for store vedlegg",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "no"
+    },
+    {
+      "slug": "installere-og-bruke-en-annen-ordbok",
+      "title": "installere og bruke en annen ordbok",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "no"
+    },
+    {
+      "slug": "forskjellen-mellom-imap-og-pop3",
+      "title": "Forskjellen mellom IMAP og POP3",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "no"
+    },
+    {
+      "slug": "thunderbird-og-gmail",
+      "title": "Thunderbird og Gmail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "no"
+    },
+    {
+      "slug": "profiler-hvor-thunderbird-lagrer-brukerdata",
+      "title": "Profiler - Hvor Thunderbird lagrer meldingene dine og andre brukerdata",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "no"
+    },
+    {
+      "slug": "samtidig-bruk-av-flere-profiler",
+      "title": "Samtidig bruk av flere profiler",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "no"
+    },
+    {
+      "slug": "tastatursnarveier-tb",
+      "title": "Tastatursnarveier TB",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "no"
+    },
+    {
+      "slug": "hvordan-lage-og-bruke-kontaktlister-i-thunderbird",
+      "title": "Hvordan lage og bruke kontaktlister i Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "no"
+    },
+    {
+      "slug": "unnga-rapporter-svindel-Mozilla-teknisk-støtte",
+      "title": "Unngå og rapporter svindel med Mozilla teknisk støtte",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "no"
+    },
+    {
+      "slug": "arkiverte-meldinger",
+      "title": "Arkiverte meldinger",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "no"
+    },
+    {
+      "slug": "bruk-av-identiteter",
+      "title": "Bruk av identiteter",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "no"
+    },
+    {
+      "slug": "thunderbird-og-yahoo",
+      "title": "Thunderbird og Yahoo",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "no"
+    },
+    {
+      "slug": "oss-endre-imap-til-pop",
+      "title": "OSS Endre IMAP til POP",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "no"
+    },
+    {
+      "slug": "ordliste-med-beskrivelse-av-kontotyper",
+      "title": "Ordliste med beskrivelse av kontotyper",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "no"
+    },
+    {
+      "slug": "hvordan-tar-jeg-et-skjermbilde-av-problemet-mitt",
+      "title": "Hvordan tar jeg et skjermbilde av problemet mitt?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "no"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird og Microsoft-e-post (Office365, Hotmail, outlook.com osv.)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "no"
+    },
+    {
+      "slug": "config-editor",
+      "title": "Konfigurasjonsredigering",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "no"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Nytt i Thunderbird Desktop",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "no"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "Varsler i appen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "no"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "Ignorere tråder",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "no"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "Egendefinert OAuth for Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "no"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "Manuell kontokonfigurasjon",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "no"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "Ny e-postadresse",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "no"
+    }
+  ]
+}

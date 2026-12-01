@@ -1,0 +1,9 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,Filelink สำหรับไฟล์แนบขนาดใหญ่,https://support.mozilla.org/th/kb/filelink-large-attachments,th,80,79,95,yes
+2,การเพิกเฉยต่อเธรด,https://support.mozilla.org/th/kb/ignore-threads,th,11,9,11,yes
+3,"Thunderbird และอีเมลของ Microsoft (Office365, Hotmail, outlook.com และอื่นๆ)",https://support.mozilla.org/th/kb/thunderbird-and-hotmail,th,4,4,6,yes
+4,การกำหนดค่าบัญชีด้วยตนเอง,https://support.mozilla.org/th/kb/manual-account-configuration,th,3,3,3,yes
+5,ที่อยู่อีเมลใหม่,https://support.mozilla.org/th/kb/new-email-address,th,3,3,3,yes
+6,ใหม่ใน Thunderbird สำหรับเดสก์ท็อป,https://support.mozilla.org/th/kb/new-thunderbird-desktop,th,1,1,1,yes
+7,ตัวแก้ไขค่ากำหนด,https://support.mozilla.org/th/kb/config-editor,th,0,0,0,no
+8,การแจ้งเตือนภายในแอป,https://support.mozilla.org/th/kb/notifications-thunderbird,th,0,0,0,no

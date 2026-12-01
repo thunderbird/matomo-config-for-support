@@ -1,0 +1,74 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "th",
+  "count": 8,
+  "articles": [
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird และอีเมลของ Microsoft (Office365, Hotmail, outlook.com และอื่นๆ)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "th"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "การกำหนดค่าบัญชีด้วยตนเอง",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "th"
+    },
+    {
+      "slug": "config-editor",
+      "title": "ตัวแก้ไขค่ากำหนด",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "th"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "ใหม่ใน Thunderbird สำหรับเดสก์ท็อป",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "th"
+    },
+    {
+      "slug": "filelink-large-attachments",
+      "title": "Filelink สำหรับไฟล์แนบขนาดใหญ่",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "th"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "ที่อยู่อีเมลใหม่",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "th"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "การแจ้งเตือนภายในแอป",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "th"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "การเพิกเฉยต่อเธรด",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "th"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,Thunderbird లో మెయిలింగ్ జాబితాలను సృష్టించడం మరియు ఉపయోగించడం ఎలా,https://support.mozilla.org/te/kb/how-create-and-use-mailing-lists-thunderbird,te,8,8,8,yes
+2,పంపినవారిని నిరోధించడం,https://support.mozilla.org/te/kb/blocking-sender,te,3,1,3,yes
+3,సంచయాల కుదింపు,https://support.mozilla.org/te/kb/compacting-folders,te,3,2,3,yes
+4,కొత్త ఈమెయిల్ చిరునామా,https://support.mozilla.org/te/kb/new-email-address,te,2,2,2,yes
+5,సంచయాలను కుదించడం - సంభావ్య సమస్యలు,https://support.mozilla.org/te/kb/compacting-folders-potential-complications,te,1,1,1,yes
+6,కాన్ఫిగ్ ఎడిటర్,https://support.mozilla.org/te/kb/config-editor,te,1,1,1,yes
+7,Linuxలో Thunderbirdని ఇన్‌స్టాల్ చేయండి,https://support.mozilla.org/te/kb/installing-thunderbird-linux,te,1,1,1,yes
+8,Thunderbird డెస్క్‌టాప్‌లో కొత్తవి,https://support.mozilla.org/te/kb/new-thunderbird-desktop,te,1,1,1,yes
+9,ఒక ప్రధాన సంకేతపదంతో మీ Thunderbird సంకేతపదాలను రక్షించుకోండి,https://support.mozilla.org/te/kb/protect-your-thunderbird-passwords-primary-password,te,1,1,1,yes
+10,Thunderbird for Android లోనికి అమరికలను మరియు డేటాను దిగుమతి చేయండి,https://support.mozilla.org/te/kb/thunderbird-android-import,te,1,1,1,yes
+11,Thunderbird Beta,https://support.mozilla.org/te/kb/thunderbird-beta,te,1,1,1,yes
+12,డెస్క్‌టాప్ కొరకు Thunderbird మరియు Thundermail,https://support.mozilla.org/te/kb/thunderbird-desktop-and-thundermail,te,1,1,1,yes
+13,Thunderbird విడుదల,https://support.mozilla.org/te/kb/thunderbird-release,te,1,1,1,yes
+14,డెస్క్‌టాప్ Thunderbird కోసం అకౌంట్ హబ్,https://support.mozilla.org/te/kb/account-hub-thunderbird-desktop,te,0,0,0,no
+15,Thunderbird Snap మరియు Flatpak ల కోసం ఛానెల్ ఎంపికలు,https://support.mozilla.org/te/kb/channel-choices-thunderbird-snap-and-flatpak,te,0,0,0,no
+16,Thunderbird విడుదల ఛానెల్‌ను ఎలా ఎంచుకోవాలి,https://support.mozilla.org/te/kb/choosing-thunderbird-release-channel,te,0,0,0,no
+17,154 నుండి ట్రేకి మూసివేయండి,https://support.mozilla.org/te/kb/close-tray-starting-154,te,0,0,0,no
+18,అధునాతన వినియోగదారుల కోసం అనుకూల OAuth,https://support.mozilla.org/te/kb/custom-oauth-advanced-users,te,0,0,0,no
+19,అంతిమ వినియోగదారుల కోసం అనుకూల OAuth,https://support.mozilla.org/te/kb/custom-oauth-end-users,te,0,0,0,no
+20,ప్రశ్నలు POP మార్చుకున్నాడు IMAP,https://support.mozilla.org/te/kb/faq మారిపోతున్న - IMAP పాప్,te,0,0,0,no
+21,మీరు Thunderbird యొక్క ఏ వెర్షన్‌ను ఉపయోగిస్తున్నారో తెలుసుకోండి,https://support.mozilla.org/te/kb/find-what-version-thunderbird-you-are-using,te,0,0,0,no
+22,Thunderbird Proతో ప్రారంభించడం,https://support.mozilla.org/te/kb/getting-started-thunderbird-pro,te,0,0,0,no
+23,నా సమస్య యొక్క స్క్రీన్‌షాట్‌ను నేను ఎలా సృష్టించగలను?,https://support.mozilla.org/te/kb/how-do-i-create-screenshot-my-problem,te,0,0,0,no
+24,అక్టోబర్ 2026లో Microsoft EWS నుండి Graphకు మైగ్రేషన్,https://support.mozilla.org/te/kb/microsoft-ews-graph-migration,te,0,0,0,no
+25,2026లో Microsoft OAuth ప్రమాణీకరణ మరియు Thunderbird,https://support.mozilla.org/te/kb/microsoft-oauth-authentication-and-thunderbird-202,te,0,0,0,no
+26,యాప్-లోని గమనింపులు,https://support.mozilla.org/te/kb/notifications-thunderbird,te,0,0,0,no
+27,Thunderbird కోసం అనుకూల OAuth,https://support.mozilla.org/te/kb/tb-custom-oauth,te,0,0,0,no
+28,Thunderbird కోసం OAuth2,https://support.mozilla.org/te/kb/tb-oauth,te,0,0,0,no
+29,Thunderbird మరియు మైక్రోసాఫ్ట్ ప్రోటోకాల్స్ (Exchange మరియు Graph),https://support.mozilla.org/te/kb/thunderbird-and-exchange,te,0,0,0,no
+30,"Thunderbird మరియు Microsoft ఇమెయిల్ (Office365, Hotmail, outlook.com, మొదలైనవి)",https://support.mozilla.org/te/kb/thunderbird-and-hotmail,te,0,0,0,no
+31,"Yahoo, AOL మరియు ATT కొరకు OAuth2 ప్రమాణీకరణ",https://support.mozilla.org/te/kb/thunderbird-and-yahoo,te,0,0,0,no
+32,Thunderbird రోజువారీ,https://support.mozilla.org/te/kb/thunderbird-daily,te,0,0,0,no
+33,Thunderbird విడుదల గమనికలు - కొత్తవేమిటి మరియు తెలిసిన సమస్యలు,https://support.mozilla.org/te/kb/thunderbird-release-notes-whats-new-and-known-issu,te,0,0,0,no
+34,ఒక గ్లోబల్ ఇన్‌బాక్స్‌తో మీ POP ఇమెయిల్ ఖాతాలను ఏకీకృతం చేయండి,https://support.mozilla.org/te/kb/unify-your-pop-email-accounts-global-inbox,te,0,0,0,no
+35,Mozilla మెయింటెనెన్స్ సర్వీస్ అంటే ఏమిటి?,https://support.mozilla.org/te/kb/what-mozilla-maintenance-service,te,0,0,0,no
+36,Windows న థండర్బర్డ్ ఇన్స్టాల్ చేస్తున్నది,https://support.mozilla.org/te/kb/ఇన్స్టాల్-థండర్బర్డ్-విండోస్,te,0,0,0,no
+37,మరో భాష నిఘంటువు ఇన్స్టాల్ మరియు ఉపయోగించి,https://support.mozilla.org/te/kb/ఇన్స్టాల్-మరియు-ఉపయోగించి-మరొక-భాషా-నిఘంటువు,te,0,0,0,no
+38,ఒక కొత్త కంప్యూటర్ కు థండర్బర్డ్ డేటాను మూవ్ చేయుట,https://support.mozilla.org/te/kb/ఒక-కొత్త-కంప్యూటర్-కు-థండర్బర్డ్-డేటాను-మూవ్-చేయుట,te,0,0,0,no
+39,థండర్బర్డ్ ని మీ కంప్యూటర్ నుండి అన్ఇన్స్టాల్  చేయండి,https://support.mozilla.org/te/kb/థండర్బర్డ్-అన్ఇన్స్టాల్,te,0,0,0,no
+40,Thunderbird మరియు వ్యర్థ / స్పామ్ సందేశాలు,https://support.mozilla.org/te/kb/థండర్బర్డ్-మరియు-జంక్ స్పామ్ సందేశాలను,te,0,0,0,no
+41,ప్రొఫైల్స్ TB,https://support.mozilla.org/te/kb/ప్రొఫైల్స్-TB,te,0,0,0,no
+42,ఫిల్టర్లు ఉపయోగించి మీ సందేశాలు నిర్వహించండి,https://support.mozilla.org/te/kb/ఫిల్టర్లు ఉపయోగించి మీ సందేశాలు నిర్వహించండి,te,0,0,0,no
+43,పెద్ద అటాచ్మెంట్ల కొరకు ఫైల్ లింక్,https://support.mozilla.org/te/kb/ఫైల్ లింక్-పెద్ద-అటాచ్మెంట్లు,te,0,0,0,no
+44,మాన్యువల్ ఖాతా ఆకృతీకరణ,https://support.mozilla.org/te/kb/మాన్యువల్ ఖాతా ఆకృతీకరణ,te,0,0,0,no
+45,సందేశాలను పంపలేరు,https://support.mozilla.org/te/kb/సందేశాలను పంపలేరు,te,0,0,0,no
+46,సెలవు రెస్పాన్స్,https://support.mozilla.org/te/kb/సెలవు రెస్పాన్స్,te,0,0,0,no

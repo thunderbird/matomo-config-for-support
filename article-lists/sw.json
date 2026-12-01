@@ -1,0 +1,290 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "sw",
+  "count": 35,
+  "articles": [
+    {
+      "slug": "nawezaje-kujenga-screenshot-ya-tatizo-langu",
+      "title": "Nawezaje kujenga screenshot ya tatizo langu?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "huwezi-kufuta-ujumbe",
+      "title": "Huwezi kufuta ujumbe",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "itikio-la-likizo",
+      "title": "Itikio la likizo",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "epuka-na-ripoti-ulaghai-wa-msaada-wa-kiufundi-mozilla",
+      "title": "Epuka na ripoti ulaghai wa msaada wa kiufundi Mozilla",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "config-editor",
+      "title": "Kihariri cha Usanidi",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Mpya katika Thunderbird Desktop",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "filelink-large-attachments",
+      "title": "Filelink kwa Viambatisho Vikubwa",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "Kupuuza mijadala",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "Arifa za Ndani ya Programu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "OAuth Maalum ya Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird na barua pepe ya Microsoft (Office365, Hotmail, outlook.com, n.k)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "thunderbird-and-yahoo",
+      "title": "Uthibitishaji wa OAuth2 kwa Yahoo, AOL na ATT",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "find-what-version-thunderbird-you-are-using",
+      "title": "Pata toleo gani la Thunderbird unalotumia",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "microsoft-ews-graph-migration",
+      "title": "Uhamishaji wa Microsoft EWS kwenda Graph Oktoba 2026",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "compacting-folders-potential-complications",
+      "title": "Kukandamiza folda - Matatizo yanayoweza kutokea",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Ingiza mipangilio na data kwenye Thunderbird for Android",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "Usanidi wa Akaunti kwa Mkono",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "unify-your-pop-email-accounts-global-inbox",
+      "title": "Unganisha akaunti zako za barua pepe za POP na kikasha cha ulimwengu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "Anwani Mpya ya Barua Pepe",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "thunderbird-and-exchange",
+      "title": "Thunderbird na itifaki za Microsoft (Exchange na Graph)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Kuanza Kutumia Thunderbird Pro",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "how-create-and-use-mailing-lists-thunderbird",
+      "title": "Jinsi ya kuunda na kutumia orodha za barua pepe kwenye Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "compacting-folders",
+      "title": "Kushindilia folda",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "thunderbird-daily",
+      "title": "Thunderbird Daily",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "thunderbird-beta",
+      "title": "Thunderbird Beta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "thunderbird-release",
+      "title": "Toleo la Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "choosing-thunderbird-release-channel",
+      "title": "Jinsi ya kuchagua njia ya toleo la Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "custom-oauth-end-users",
+      "title": "OAuth maalum kwa watumiaji wa mwisho",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "custom-oauth-advanced-users",
+      "title": "OAuth maalum kwa watumiaji waliobobea",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "account-hub-thunderbird-desktop",
+      "title": "Kitovu cha Akaunti kwa Thunderbird ya Kompyuta ya Mezani",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "thunderbird-desktop-and-thundermail",
+      "title": "Thunderbird ya Kompyuta ya Mezani na Thundermail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Maelezo ya toleo la Thunderbird - Mambo mapya na matatizo yanayojulikana",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "what-mozilla-maintenance-service",
+      "title": "Huduma ya Ukarabati ya Mozilla ni nini?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "installing-thunderbird-linux",
+      "title": "Sakinisha Thunderbird kwenye Linux",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "blocking-sender",
+      "title": "Kuzuia mtumaji",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sw"
+    }
+  ]
+}

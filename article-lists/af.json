@@ -1,0 +1,82 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "af",
+  "count": 9,
+  "articles": [
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird en Microsoft-e-pos (Office365, Hotmail, outlook.com, ens.)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "af"
+    },
+    {
+      "slug": "config-editor",
+      "title": "Opstelredigeerder",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "af"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Nuut in Thunderbird Desktop",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "af"
+    },
+    {
+      "slug": "filelink-large-attachments",
+      "title": "Filelink vir groot aanhegsels",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "af"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "Handmatige rekeningopstelling",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "af"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "Kennisgewings in die toepassing",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "af"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "Draad ignoreer",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "af"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "Pasgemaakte OAuth vir Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "af"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "Nuwe e-posadres",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "af"
+    }
+  ]
+}

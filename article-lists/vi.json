@@ -1,0 +1,362 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "vi",
+  "count": 44,
+  "articles": [
+    {
+      "slug": "hien-thi-thanh-menu-va-thanh-cong-cu-cua-thunderbird",
+      "title": "Hiển thị thanh menu và thanh công cụ của Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "dich-vu-bao-tri-mozilla-la-gi",
+      "title": "Dịch vụ bảo trì Mozilla (Mozilla Maintenance Service) là gì?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "tranh-bao-cao-lua-dao-ho-tro-cong-nghe-mozilla",
+      "title": "Tránh và báo cáo lừa đảo cho hỗ trợ công nghệ của Mozilla",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "filelink-cho-tep-tin-dinh-kem-lon",
+      "title": "Filelink cho tệp tin đính kèm lớn",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "noi-dung-tu-xa-trong-thu",
+      "title": "Nội dung từ xa trong tin nhắn",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "tao-anh-chup-man-hinh-ve-su-co-cua-toi",
+      "title": "Làm cách nào để tạo ảnh chụp màn hình về sự cố của tôi?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "chuyen-du-lieu-thunderbird-may-tinh",
+      "title": "Chuyển dữ liệu Thunderbird sang máy tính mới",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "thunderbird-va-tin-nhan-rac-thu-rac",
+      "title": "Thunderbird và tin nhắn rác / thư rác",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "thunderbird-rosetta-macos",
+      "title": "Khắc phục Thunderbird không mở được trên macOS do Rosetta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "installing-thunderbird-linux",
+      "title": "Cài đặt Thunderbird trên Linux",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "channel-choices-thunderbird-snap-and-flatpak",
+      "title": "Các lựa chọn kênh cho Thunderbird Snap và Flatpak",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Nhập cài đặt và dữ liệu vào Thunderbird for Android",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "tb-oauth",
+      "title": "OAuth2 cho Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "microsoft-oauth-authentication-and-thunderbird-202",
+      "title": "Xác thực Microsoft OAuth và Thunderbird vào năm 2026",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Tính năng mới trong Thunderbird Desktop",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "thunderbird-beta",
+      "title": "Thunderbird Beta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "protect-your-thunderbird-passwords-primary-password",
+      "title": "Bảo vệ mật khẩu Thunderbird của bạn bằng Mật khẩu chính",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Thunderbird ghi chú phát hành - Có gì mới và các vấn đề đã biết",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "thunderbird-desktop-and-thundermail",
+      "title": "Thunderbird dành cho máy tính để bàn và Thundermail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "account-hub-thunderbird-desktop",
+      "title": "Trung tâm tài khoản cho Thunderbird Desktop",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "compacting-folders",
+      "title": "Nén thư mục",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "how-create-and-use-mailing-lists-thunderbird",
+      "title": "Cách tạo và sử dụng danh sách gửi thư trên Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "thunderbird-and-exchange",
+      "title": "Thunderbird và giao thức Microsoft (Exchange và Graph)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "microsoft-ews-graph-migration",
+      "title": "Di chuyển Microsoft EWS sang Graph tháng 10 năm 2026",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "unify-your-pop-email-accounts-global-inbox",
+      "title": "Hợp nhất các tài khoản email POP của bạn với một hộp thư đến chung",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "close-tray-starting-154",
+      "title": "Đóng xuống khay bắt đầu từ 154",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird và email Microsoft (Office365, Hotmail, outlook.com, v.v.)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "thunderbird-and-yahoo",
+      "title": "Xác thực OAuth2 cho Yahoo, AOL và ATT",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "custom-oauth-end-users",
+      "title": "OAuth tùy chỉnh cho người dùng cuối",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "custom-oauth-advanced-users",
+      "title": "OAuth tùy chỉnh cho người dùng nâng cao",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "OAuth tùy chỉnh cho Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "Bỏ qua luồng",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "new-email-notifications-thunderbird",
+      "title": "Thông báo email mới trong Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "thunderbird-release",
+      "title": "Thunderbird Bản phát hành",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "choosing-thunderbird-release-channel",
+      "title": "Cách chọn kênh phát hành Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "thunderbird-daily",
+      "title": "Thunderbird Hàng ngày",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "dedicated-profile-thunderbird-installation",
+      "title": "Hồ sơ riêng biệt cho mỗi bản cài đặt Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Bắt đầu với Thunderbird Pro",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "find-what-version-thunderbird-you-are-using",
+      "title": "Tìm phiên bản Thunderbird bạn đang sử dụng",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "config-editor",
+      "title": "Trình chỉnh sửa cấu hình",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "compacting-folders-potential-complications",
+      "title": "Nén thư mục - Các vấn đề tiềm ẩn",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "Thông báo trong ứng dụng",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "Cấu hình tài khoản thủ công",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "Địa chỉ email mới",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "vi"
+    }
+  ]
+}

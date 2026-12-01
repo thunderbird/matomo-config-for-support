@@ -1,0 +1,986 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "sl",
+  "count": 122,
+  "articles": [
+    {
+      "slug": "preziranje-niti",
+      "title": "Preziranje niti",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "filelink-za-velike-priponke",
+      "title": "Filelink za velike priponke",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "prenos-thunderbirdovih-podatkov-na-nov-racunalnik",
+      "title": "Prenos Thunderbirdovih podatkov na nov računalnik",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "rocna-nastavitev-racuna",
+      "title": "Ročna nastavitev računa",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "thunderbird-gmail",
+      "title": "Thunderbird in Gmail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "podpisi",
+      "title": "Podpisi",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "prikazite-thunderbirdove-menije-orodno-vrstico",
+      "title": "Prikažite Thunderbirdove menije in orodno vrstico",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "uporaba-dodatka-lightning-z-google-koledarjem",
+      "title": "Uporaba dodatka Lightning z Google Koledarjem",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "sporocil-ni-mogoce-poslati",
+      "title": "Sporočil ni mogoče poslati",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "preklop-na-thunderbird",
+      "title": "Preklop na Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "namestitev-thunderbirda-v-linuxu",
+      "title": "Namestitev Thunderbirda v Linuxu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "prejemanje-sporocil-ni-mogoce",
+      "title": "Prejemanje sporočil ni mogoče",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "usklajevanje-imap",
+      "title": "Usklajevanje IMAP",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "naslavljanje-e-poste",
+      "title": "Naslavljanje e-pošte",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "glavno-geslo-thunderbird",
+      "title": "Glavno geslo - zaščita shranjenih gesel v Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "bliznjice-za-tipkovnico-tb",
+      "title": "Bližnjice za tipkovnico v Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "odgovor-ob-odsotnosti",
+      "title": "Odgovor ob odsotnosti",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "uporaba-vec-profilov",
+      "title": "Uporaba več profilov v Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "kaj-je-priponka-winmaildat",
+      "title": "Kaj je priponka winmail.dat?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "posodobite-thunderbird-na-najnovejso-razlicico",
+      "title": "Posodobite Thunderbird na najnovejšo različico",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "hiperpovezave-v-sporocilih-ne-delujejo",
+      "title": "Hiperpovezave v sporočilih ne delujejo",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "posiljanje-prejemanje-sporocil-v-thunderbirdu",
+      "title": "Pošiljanje in prejemanje sporočil v Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "profili-thunderbird",
+      "title": "Profili – kjer Thunderbird shranjuje uporabniške podatke",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "namestitev-thunderbirda-windows",
+      "title": "Namestitev Thunderbirda v Windows",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "oddaljena-vsebina-v-sporocilih",
+      "title": "Oddaljena vsebina v sporočilih",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "razvrstite-svoja-sporocila-z-uporabo-filtrov",
+      "title": "Razvrstite svoja sporočila z uporabo filtrov",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "thunderbird-nezelena-posta",
+      "title": "Thunderbird in neželena pošta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "blokiranje-posiljatelja",
+      "title": "Blokiranje pošiljatelja",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "arhivirana-sporocila",
+      "title": "Arhivirana sporočila",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "ponovna-izgradnja-splosne-podatkovne-zbirke",
+      "title": "Ponovna izgradnja splošne podatkovne zbirke",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "varni-nacin-tb",
+      "title": "Varni način - odpravljanje težav s Thunderbirdom",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "thunderbird-hotmail",
+      "title": "Thunderbird in Hotmail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "kako-uporabljati-navidezno-kartico-vcard",
+      "title": "Kako uporabljati Navidezno kartico (vCard)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "namestitev-thunderbirda-na-sistemu-mac",
+      "title": "Namestitev Thunderbirda na sistemu Mac",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "upravljanje-s-stolpci-seznama",
+      "title": "Upravljanje s stolpci seznama",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "ustvarjanje-novih-koledarjev",
+      "title": "Ustvarjanje novih koledarjev",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "uporabniski-vmesnik-dodatka-lightning",
+      "title": "Uporabniški vmesnik dodatka Lightning",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "digitalno-podpisovanje-sifriranje-sporocil",
+      "title": "Digitalno podpisovanje in šifriranje sporočil",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "nastavitev-lightninga",
+      "title": "Nastavitev Lightninga",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "preklop-s-pop-na-imap",
+      "title": "Preklop z računa POP na račun IMAP",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "kako-lahko-posljem-veliko-priponko",
+      "title": "Kako lahko pošljem veliko priponko",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "pogosto-zastavljena-vprasanja-prehod-z-imap-na-pop",
+      "title": "Pogosto zastavljena vprašanja – prehod z IMAP na POP",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "dodatki-za-thunderbird",
+      "title": "Dodatki za Thunderbird - pogosto zastavljena vprašanja",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "nastavite-thunderbird-za-privzetega-postnega-odjemalca",
+      "title": "Nastavite Thunderbird za privzetega poštnega odjemalca",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "strnjevanje-map",
+      "title": "Strnjevanje map",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "prilagodite-orodne-vrstice-v-thunderbirdu",
+      "title": "Prilagodite orodne vrstice v Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "thunderbird-pogosto-zastavljena-vprasanja",
+      "title": "Thunderbird – pogosto zastavljena vprašanja",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "thunderbird-yahoo",
+      "title": "Thunderbird in Yahoo",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "kako-uporabljati-priponke",
+      "title": "Kako uporabljati priponke",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "izvoz-dajanje-koledarja-v-skupno-rabo",
+      "title": "Izvoz in dajanje koledarja v skupno rabo",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "orodna-vrstica-hitrega-filtra",
+      "title": "Orodna vrstica hitrega filtra",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "tipkovne-bliznjice-za-iskanje",
+      "title": "Tipkovne bližnjice za iskanje",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "urejevalnik-nastavitev-za-thunderbird",
+      "title": "Urejevalnik nastavitev za Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "kako-se-narociti-na-vire-novic-bloge",
+      "title": "Kako se naročiti na vire novic in bloge",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "preklop-pogleda-podokna-map",
+      "title": "Preklop pogleda podokna map",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "kako-namestiti-uporabljati-preverjanje-crkovanja",
+      "title": "Kako v Thunderbirdu namestiti in uporabljati preverjanje črkovanja",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "neposredno-sporocanje-klepet",
+      "title": "Neposredno sporočanje in klepet",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "splosno-iskanje",
+      "title": "Splošno iskanje",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "odprto-iskanje",
+      "title": "Odprto iskanje",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "moznosti-za-nastavitev-priponk",
+      "title": "Možnosti za nastavitev priponk",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "spreminjanje-nastavitev-koledarja",
+      "title": "Spreminjanje nastavitev koledarja",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "uporaba-identitet",
+      "title": "Uporaba identitet",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "sesutja-thunderbirda",
+      "title": "Sesutja Thunderbirda",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "dodajanje-iskalnika-odprtemu-iskanju",
+      "title": "Dodajanje iskalnika odprtemu iskanju",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "porocevalec-o-sesutju-thunderbird",
+      "title": "Poročevalec o sesutju programske opreme Mozilla (Thunderbird)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "izbris-sporocil-ni-mogoc",
+      "title": "Izbris sporočil ni mogoč",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "ustvarjanje-novicarskega-racuna",
+      "title": "Ustvarjanje novičarskega računa",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "besednjak-izrazov-vkljucno-z-vrstami-racunov",
+      "title": "Besednjak izrazov, vključno z vrstami računov",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "kako-ustvarim-zaslonski-posnetek-svoje-tezave",
+      "title": "Kako ustvarim zaslonski posnetek svoje težave",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "povabilo-drugih-ljudi-na-dogodek",
+      "title": "Povabilo drugih ljudi na dogodek",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "ustvarjanje-novega-dogodka-ali-opravila",
+      "title": "Ustvarjanje novega dogodka ali opravila",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "ustvarjanje-ponavljajocega-se-dogodka",
+      "title": "Ustvarjanje ponavljajočega se dogodka",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "spreminjanje-datuma-casa-dogodka",
+      "title": "Spreminjanje datuma in časa dogodka",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "delo-z-dogodki",
+      "title": "Delo z dogodki",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "prikazana-so-samo-imena-brez-e-postnih-naslovov",
+      "title": "Prikazana so samo imena brez e-poštnih naslovov",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "posodobitev-thunderbirda-je-spodletela",
+      "title": "Posodobitev Thunderbirda je spodletela",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "kako-prilagoditi-zvok-ob-novi-posti",
+      "title": "Kako prilagoditi zvok ob novi pošti",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "odstranitev-thunderbirda-iz-vasega-racunalnika",
+      "title": "Odstranitev Thunderbirda iz vašega računalnika",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "thunderbirdovo-odkrivanje-prevar",
+      "title": "Thunderbirdovo odkrivanje prevar",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "uporaba-shranjenih-iskanj",
+      "title": "Uporaba shranjenih iskanj",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "moznosti-za-nastavitev-identitet",
+      "title": "Možnosti za nastavitev identitet",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "preklop-iz-imap-na-pop",
+      "title": "Preklop iz IMAP na POP",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "thunderbird-dela-nezahtevane-povezave",
+      "title": "Thunderbird dela nezahtevane povezave",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "kako-ustvariti-uporabljati-dopisne-sezname",
+      "title": "Kako ustvariti in uporabljati dopisne sezname",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "kaj-je-mozillina-storitev-za-vzdrzevanje",
+      "title": "Kaj je Mozillina storitev za vzdrževanje?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "maildir-v-thunderbirdu",
+      "title": "Maildir v Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "izognite-se-prijavite-prevarantsko-podporo-mozilla",
+      "title": "Izognite se in prijavite prevarantsko tehnično podporo za Mozillo",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "thunderbirdove-moznosti-za-dostopnost",
+      "title": "Thunderbirdove možnosti za dostopnost",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "kako-namestim-najnovejso-razlicico-thunderbirda-xp",
+      "title": "Kako namestim najnovejšo različico Thunderbirda na Windows XP ali Vista?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "oznake-sporocil",
+      "title": "Oznake sporočil – razporedite sporočila po kategorijah v Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "plosca-napredno-moznosti-v-thunderbirdu",
+      "title": "Plošča Napredno – sistem, omrežje, posodobitve in druge napredne možnosti v Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "namescanje-dodatkov-v-thunderbirdu",
+      "title": "Nameščanje dodatkov v Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "vasa-strojna-oprema-ni-vec-podprta-thunderbird",
+      "title": "Thunderbird ne podpira vaše strojne opreme",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "thunderbird-ne-podpira-vec-os-x-106-107-108",
+      "title": "Thunderbird ne podpira več OS X 10.6, 10.7 in 10.8",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "katero-razlicico-thunderbirda-uporabljate",
+      "title": "Kako ugotovite, katero različico Thunderbirda uporabljate",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "upravitelj-gesel-thunderbird",
+      "title": "Upravitelj gesel: shranjujte, izbrišite in spreminjajte gesla v Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "thunderbird-koncuje-podporo-za-windows-xp-vista",
+      "title": "Thunderbird končuje podporo za Windows XP in Vista",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "postavitev-thunderbirda",
+      "title": "Kako spremenite postavitev Thunderbirda",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "plosca-zasebnost-v-thunderbirdu",
+      "title": "Plošča Zasebnost – Oddaljena vsebina in nastavitve piškotkov v Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "plosca-varnost-v-thunderbirdu",
+      "title": "Plošča Varnost – Nastavitve neželene pošte, protivirusne zaščite in gesel v Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "thunderbird-rosetta-macos",
+      "title": "Odpravljanje težave z zagonom Thunderbirda v sistemu macOS zaradi Rosette",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "channel-choices-thunderbird-snap-and-flatpak",
+      "title": "Izbira kanalov za Thunderbird Snap in Flatpak",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "tb-oauth",
+      "title": "OAuth2 za Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "microsoft-oauth-authentication-and-thunderbird-202",
+      "title": "Avtentikacija Microsoft OAuth in Thunderbird v letu 2026",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "thunderbird-beta",
+      "title": "Thunderbird Beta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "thunderbird-desktop-and-thundermail",
+      "title": "Thunderbird za namizje in Thundermail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "account-hub-thunderbird-desktop",
+      "title": "Središče za račune za namizni Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "thunderbird-and-exchange",
+      "title": "Thunderbird in Microsoftovi protokoli (Exchange in Graph)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "microsoft-ews-graph-migration",
+      "title": "Prehod z Microsoft EWS na Graph, oktober 2026",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "unify-your-pop-email-accounts-global-inbox",
+      "title": "Združite svoje e-poštne račune POP v globalno mapo Prejeto.",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "close-tray-starting-154",
+      "title": "Zapiranje v sistemski pladenj od različice 154",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "custom-oauth-end-users",
+      "title": "OAuth po meri za končne uporabnike",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "custom-oauth-advanced-users",
+      "title": "Prilagojen OAuth za napredne uporabnike",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "OAuth po meri za Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "choosing-thunderbird-release-channel",
+      "title": "Kako izbrati kanal izdaj za Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "thunderbird-daily",
+      "title": "Thunderbird Daily",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "dedicated-profile-thunderbird-installation",
+      "title": "Namenski profil za vsako namestitev Thunderbirda",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Prvi koraki s Thunderbird Pro",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Novosti v namiznem Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "compacting-folders-potential-complications",
+      "title": "Stiskanje map – Možni zapleti",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "Obvestila v aplikaciji",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "Nov e-poštni naslov",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sl"
+    }
+  ]
+}

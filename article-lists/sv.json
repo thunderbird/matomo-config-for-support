@@ -1,0 +1,138 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "sv",
+  "count": 16,
+  "articles": [
+    {
+      "slug": "ignorera-tradar",
+      "title": "Ignorera trådar",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sv"
+    },
+    {
+      "slug": "filelink-stora-bilagor",
+      "title": "Filelink för stora bilagor",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sv"
+    },
+    {
+      "slug": "hur-bifogar-fil",
+      "title": "Hur man bifogar en fil",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sv"
+    },
+    {
+      "slug": "blockera-avsandare",
+      "title": "Blockera en avsändare",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sv"
+    },
+    {
+      "slug": "skapa-diskussionsgruppskonto",
+      "title": "Skapa ett diskussionsgruppskonto",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sv"
+    },
+    {
+      "slug": "installera-thunderbird-windows",
+      "title": "Installera Thunderbird på Windows",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sv"
+    },
+    {
+      "slug": "hur-man-anpassar-ljudet-nytt-meddelande",
+      "title": "Hur man anpassar ljudet för Nytt meddelande",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sv"
+    },
+    {
+      "slug": "uppdatera-thunderbird",
+      "title": "Uppdatera Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sv"
+    },
+    {
+      "slug": "flytta-thunderbird-data-till-en-ny-dator",
+      "title": "Flytta Thunderbird-data till en ny dator",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sv"
+    },
+    {
+      "slug": "hur-skapar-skarmdump-mitt-problem",
+      "title": "Hur skapar jag en skärmdump av mitt problem?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sv"
+    },
+    {
+      "slug": "imap-synkronisering",
+      "title": "IMAP synkronisering",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sv"
+    },
+    {
+      "slug": "enhetligt-verktygsfalt",
+      "title": "Enhetligt verktygsfält",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sv"
+    },
+    {
+      "slug": "nytt-thunderbird-115-supernova",
+      "title": "Nytt i Thunderbird 115 Supernova",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sv"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird och Microsoft-e-post (Office365, Hotmail, outlook.com, etc)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sv"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "Manuell kontokonfiguration",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sv"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "Nya e-postadresser",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sv"
+    }
+  ]
+}

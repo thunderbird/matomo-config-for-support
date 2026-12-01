@@ -1,0 +1,36 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,Kushindilia folda,https://support.mozilla.org/sw/kb/compacting-folders,sw,3,3,3,yes
+2,Mpya katika Thunderbird Desktop,https://support.mozilla.org/sw/kb/new-thunderbird-desktop,sw,3,3,3,yes
+3,"Uthibitishaji wa OAuth2 kwa Yahoo, AOL na ATT",https://support.mozilla.org/sw/kb/thunderbird-and-yahoo,sw,3,3,3,yes
+4,Thunderbird Beta,https://support.mozilla.org/sw/kb/thunderbird-beta,sw,3,3,3,yes
+5,Kuzuia mtumaji,https://support.mozilla.org/sw/kb/blocking-sender,sw,2,2,2,yes
+6,Jinsi ya kuchagua njia ya toleo la Thunderbird,https://support.mozilla.org/sw/kb/choosing-thunderbird-release-channel,sw,2,2,2,yes
+7,Filelink kwa Viambatisho Vikubwa,https://support.mozilla.org/sw/kb/filelink-large-attachments,sw,2,2,2,yes
+8,Sakinisha Thunderbird kwenye Linux,https://support.mozilla.org/sw/kb/installing-thunderbird-linux,sw,2,1,2,yes
+9,Maelezo ya toleo la Thunderbird - Mambo mapya na matatizo yanayojulikana,https://support.mozilla.org/sw/kb/thunderbird-release-notes-whats-new-and-known-issu,sw,2,2,2,yes
+10,Unganisha akaunti zako za barua pepe za POP na kikasha cha ulimwengu,https://support.mozilla.org/sw/kb/unify-your-pop-email-accounts-global-inbox,sw,2,2,2,yes
+11,Kukandamiza folda - Matatizo yanayoweza kutokea,https://support.mozilla.org/sw/kb/compacting-folders-potential-complications,sw,1,1,1,yes
+12,Kihariri cha Usanidi,https://support.mozilla.org/sw/kb/config-editor,sw,1,1,1,yes
+13,Jinsi ya kuunda na kutumia orodha za barua pepe kwenye Thunderbird,https://support.mozilla.org/sw/kb/how-create-and-use-mailing-lists-thunderbird,sw,1,1,1,yes
+14,Kupuuza mijadala,https://support.mozilla.org/sw/kb/ignore-threads,sw,1,1,1,yes
+15,Usanidi wa Akaunti kwa Mkono,https://support.mozilla.org/sw/kb/manual-account-configuration,sw,1,1,1,yes
+16,Anwani Mpya ya Barua Pepe,https://support.mozilla.org/sw/kb/new-email-address,sw,1,1,1,yes
+17,Thunderbird na itifaki za Microsoft (Exchange na Graph),https://support.mozilla.org/sw/kb/thunderbird-and-exchange,sw,1,1,1,yes
+18,Ingiza mipangilio na data kwenye Thunderbird for Android,https://support.mozilla.org/sw/kb/thunderbird-android-import,sw,1,1,1,yes
+19,Toleo la Thunderbird,https://support.mozilla.org/sw/kb/thunderbird-release,sw,1,1,1,yes
+20,Kitovu cha Akaunti kwa Thunderbird ya Kompyuta ya Mezani,https://support.mozilla.org/sw/kb/account-hub-thunderbird-desktop,sw,0,0,0,no
+21,OAuth maalum kwa watumiaji waliobobea,https://support.mozilla.org/sw/kb/custom-oauth-advanced-users,sw,0,0,0,no
+22,OAuth maalum kwa watumiaji wa mwisho,https://support.mozilla.org/sw/kb/custom-oauth-end-users,sw,0,0,0,no
+23,Epuka na ripoti ulaghai wa msaada wa kiufundi Mozilla,https://support.mozilla.org/sw/kb/epuka-na-ripoti-ulaghai-wa-msaada-wa-kiufundi-mozilla,sw,0,0,0,no
+24,Pata toleo gani la Thunderbird unalotumia,https://support.mozilla.org/sw/kb/find-what-version-thunderbird-you-are-using,sw,0,0,0,no
+25,Kuanza Kutumia Thunderbird Pro,https://support.mozilla.org/sw/kb/getting-started-thunderbird-pro,sw,0,0,0,no
+26,Huwezi kufuta ujumbe,https://support.mozilla.org/sw/kb/huwezi-kufuta-ujumbe,sw,0,0,0,no
+27,Itikio la likizo,https://support.mozilla.org/sw/kb/itikio-la-likizo,sw,0,0,0,no
+28,Uhamishaji wa Microsoft EWS kwenda Graph Oktoba 2026,https://support.mozilla.org/sw/kb/microsoft-ews-graph-migration,sw,0,0,0,no
+29,Nawezaje kujenga screenshot ya tatizo langu?,https://support.mozilla.org/sw/kb/nawezaje-kujenga-screenshot-ya-tatizo-langu,sw,0,0,0,no
+30,Arifa za Ndani ya Programu,https://support.mozilla.org/sw/kb/notifications-thunderbird,sw,0,0,0,no
+31,OAuth Maalum ya Thunderbird,https://support.mozilla.org/sw/kb/tb-custom-oauth,sw,0,0,0,no
+32,"Thunderbird na barua pepe ya Microsoft (Office365, Hotmail, outlook.com, n.k)",https://support.mozilla.org/sw/kb/thunderbird-and-hotmail,sw,0,0,0,no
+33,Thunderbird Daily,https://support.mozilla.org/sw/kb/thunderbird-daily,sw,0,0,0,no
+34,Thunderbird ya Kompyuta ya Mezani na Thundermail,https://support.mozilla.org/sw/kb/thunderbird-desktop-and-thundermail,sw,0,0,0,no
+35,Huduma ya Ukarabati ya Mozilla ni nini?,https://support.mozilla.org/sw/kb/what-mozilla-maintenance-service,sw,0,0,0,no

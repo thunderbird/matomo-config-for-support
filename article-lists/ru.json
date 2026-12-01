@@ -1,0 +1,1442 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "ru",
+  "count": 179,
+  "articles": [
+    {
+      "slug": "chto-takoe-sluzhba-podderzhki-mozilla",
+      "title": "Что такое Служба поддержки Mozilla?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "kak-sdelat-skrinshot-moej-problemy",
+      "title": "Как сделать скриншот моей проблемы?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "fajlovaya-ssylka-dlya-bolshih-vlozhenij",
+      "title": "Filelink для больших вложений",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "peremeshenie-dannyh-thunderbird-na-novyj-kompyuter",
+      "title": "Перемещение данных Thunderbird на новый компьютер",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "podpisi",
+      "title": "Подписи",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "chto-sluchilos-s-menyu-fajl-pravka-i-vid_",
+      "title": "Что случилось с меню Файл, Правка, и Вид?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "propustit-obsuzhdenie",
+      "title": "Пропустить обсуждение",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "thunderbird-i-gmail",
+      "title": "Thunderbird и Gmail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "nastrojka-uchyotnoj-zapisi-vruchnuyu",
+      "title": "Настройка учётной записи вручную",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "profili-gde-thunderbird-khranit-dannyje-polzovatelja",
+      "title": "Профили - где Thunderbird хранит ваши сообщения и другие пользовательские данные",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "ispolzovanie-thunderbird-s-kalendarem-google",
+      "title": "Использование Thunderbird с Календарем Google",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "perehod-na-thunderbird-s-drugih-pochtovyh-klientov",
+      "title": "Переход на Thunderbird с других почтовых клиентов",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "problemy-otpravki-i-polucheniya-soobshenij",
+      "title": "Проблемы с получением сообщений",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "ne-otpravlyayutsya-soobsheniya",
+      "title": "Не отправляются сообщения",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "novyj-adres-elektronnoj-pochty",
+      "title": "Новый адрес электронной почты",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "adresaciya-soobshenij-elektronnoj-pochty",
+      "title": "Адресация сообщений электронной почты",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "ustanovka-thunderbird-na-windows",
+      "title": "Установка Thunderbird на Windows",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "chto-oznachaet-vlozhenie-winmaildat",
+      "title": "Что означает вложение winmail.dat?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "zashitite-vashi-paroli-v-thunderbird-c-pomoshyu-os",
+      "title": "Защитите ваши пароли в Thunderbird c помощью Основного пароля",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "perestroenie-globalnoj-bazy-dannyh",
+      "title": "Перестроение глобальной базы данных",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "ustanovka-thunderbird-na-linux",
+      "title": "Установка Thunderbird на Linux",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "arhivnye-soobsheniya",
+      "title": "Архивные сообщения",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "upravlenie-vashimi-soobsheniyami-s-pomoshyu-filtro",
+      "title": "Управление вашими сообщениями с помощью фильтров",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "ispolzovanie-protokola-imap",
+      "title": "Использование протокола IMAP",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "blokirovka-otpravitelya",
+      "title": "Блокировка отправителя",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "kak-ya-mogu-otpravlyat-bolshie-vlozheniya",
+      "title": "Как я могу отправлять большие вложения?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "pochtovyj-avtootvetchik",
+      "title": "Почтовый автоответчик",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "cifrovaya-podpis-i-shifrovanie-soobshenij",
+      "title": "Цифровая подпись и шифрование сообщений",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "ispolzovanie-neskolkih-profilej",
+      "title": "Использование нескольких профилей",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "bezopasnyj-rezhim-thunderbird",
+      "title": "Безопасный режим Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "thunderbird-i-nezhelatelnye-spam-soobsheniya",
+      "title": "Thunderbird и Нежелательные / Спам-сообщения",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "goryachie-klavishi-thunderbird",
+      "title": "Горячие клавиши - быстрое выполнение обычных задач в Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "thunderbird-i-hotmail",
+      "title": "Thunderbird и Hotmail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "obnovlenie-thunderbird",
+      "title": "Обновление Thunderbird на последнюю версию",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "izmenenie-protokola-uchetnoj-zapisi-pop-na-imap",
+      "title": "Изменение протокола учетной записи POP на IMAP",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "ssylki-v-soobsheniyah-ne-rabotayut",
+      "title": "Ссылки в сообщениях не работают",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "nastrojka-lightning",
+      "title": "Настройка Lightning",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "polzovatelskij-interfejs-lightning",
+      "title": "Пользовательский интерфейс Lightning",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "izmenenie-nastroek-kalendarya",
+      "title": "Изменение настроек календаря",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "faq-izmenenie-protokola-imap-na-pop",
+      "title": "FAQ Изменение протокола IMAP на POP",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "utanovka-thunderbird-klientom-pochty-po-umolchaniy",
+      "title": "Установка Thunderbird в качестве почтового клиента по умолчанию",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "ustanovka-thunderbird-na-mac",
+      "title": "Установка Thunderbird на Mac",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "szhatie-papok",
+      "title": "Сжатие папок",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "mgnovennye-soobsheniya-i-chat",
+      "title": "Мгновенные сообщения и чат",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "kak-otklyuchit-ili-izmenit-startovuyu-stranicu-thu",
+      "title": "Как отключить или изменить стартовую страницу Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "kak-nastroit-panel-instrumentov",
+      "title": "Как настроить панели инструментов Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "thunderbird-chastyje-voprosy",
+      "title": "Частые вопросы о Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "dopolneniya-thunderbird-chasto-zadavaemye-voprosy",
+      "title": "Дополнения Thunderbird - часто задаваемые вопросы",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "eksport-i-obmen-kalendarem",
+      "title": "Экспорт и обмен календарем",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "thunderbird-i-yahoo",
+      "title": "Thunderbird и Yahoo",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "kak-ispolzovat-vlozheniya",
+      "title": "Как использовать вложения",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "otkrytyj-poisk",
+      "title": "Открытый Поиск",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "panel-bystryj-filtr",
+      "title": "Панель Быстрый фильтр",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "udalennoe-soderzhimoe-v-soobsheniyah",
+      "title": "Содержимое из Интернета в сообщениях",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "globalnyj-poisk",
+      "title": "Глобальный поиск",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "kak-ispolzovat-elektronnuyu-vizitnuyu-kartochku-vc",
+      "title": "Как использовать электронную визитную карточку (vCard)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "redaktor-konfiguracij",
+      "title": "Редактор настроек",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "kak-nastroit-novyj-zvuk-pochty",
+      "title": "Как настроить звук Новой почты",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "kak-podpisatsya-na-novostnye-rassylki-i-blogi",
+      "title": "Как подписаться на ленты новостей и блоги",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "otpravka-i-poluchenie-soobshenij-v-thunderbird",
+      "title": "Отправка и получение сообщений в Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "sochetaniya-klavish-dlya-poiska",
+      "title": "Сочетания клавиш для поиска",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "kak-ustanovit-i-ispolzovat-drugoj-yazyk-v-slovare-",
+      "title": "Как установить и использовать другой язык в словаре на Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "oshibka-pri-obnovlenii-thunderbird",
+      "title": "Ошибка при обновлении Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "kak-dobavit-kalendar-prazdnikov",
+      "title": "Как добавить календарь праздников",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "moshennichestvo-tehpodderjki",
+      "title": "Избегайте мошенничеств с \"техподдержкой\" Mozilla и сообщайте о них",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "sozdanie-novyh-kalendarej",
+      "title": "Создание новых календарей",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "kak-sozdat-i-ispolzovat-v-thunderbird-spiski-rassy",
+      "title": "Как создать и использовать в Thunderbird списки рассылок",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "maildir-v-thunderbird",
+      "title": "Maildir в Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "pereklyuchenie-vida-paneli-papok",
+      "title": "Переключение вида панели папок",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "nastrojka-konfiguracii-dlya-vlozhenij",
+      "title": "Настройка конфигурации для вложений",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "kolonki-spiska-soobshenij",
+      "title": "Колонки списка сообщений",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "priglashenie-drugih-lyudej-na-meropriyatiya",
+      "title": "Приглашение других людей на мероприятия",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "izmenenie-imap-na-pop",
+      "title": "Изменение IMAP на POP",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "thunderbird-padaet",
+      "title": "Падения Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "sozdanie-novogo-sobytiya-ili-zadachi",
+      "title": "Создание нового события или задачи",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "udalenie-thunderbird-s-vashego-kompyutera",
+      "title": "Удаление Thunderbird с вашего компьютера",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "otobrazhayutsya-imena-ne-adresa-elektronnoj-pochty",
+      "title": "Отображаются имена, а не адреса электронной почты",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "dobavlenie-poiska-v-open-search",
+      "title": "Добавление поисковых сервисов в Open Search",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "nastrojki-konfiguracii-dlya-uchyotnyh-zapisej",
+      "title": "Настройки конфигурации для учётных записей",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "glossarij-terminov-vklyuchaya-tipy-uchyotnyh-zapis",
+      "title": "Глоссарий терминов, включая типы учётных записей",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "thunderbird-i-logjam",
+      "title": "Thunderbird и Logjam",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "opredelenie-moshennicheskih-pisem-v-thunderbird",
+      "title": "Определение мошеннических писем в Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "ispolzovanie-identifikacij",
+      "title": "Использование идентификаций",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "generator-otchyotov-o-padeniyah-mozilla-tb",
+      "title": "Генератор сообщений о падениях Mozilla TB",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "thunderbird-i-comcast",
+      "title": "Thunderbird и Comcast",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "nastrojki-konfiguracii-dlya-identifikacii",
+      "title": "Настройки конфигурации для идентификации",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "ispolzovanie-virtualnyh-papok",
+      "title": "Использование виртуальных папок",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "sozdanie-uchyotnoj-zapisi-gruppy-novostej",
+      "title": "Создание учётной записи группы новостей",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "rabota-s-sobytiyami",
+      "title": "Работа с событиями",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "izmenenie-daty-i-vremeni-sobytiya",
+      "title": "Изменение даты и времени события",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "thunderbird-i-t",
+      "title": "Thunderbird и AT&T",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "thunderbird-i-sympatico",
+      "title": "Thunderbird и Sympatico",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "sozdanie-povtoryayushegosya-sobytiya",
+      "title": "Создание повторяющегося события",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "thunderbird-sovershaet-nezaprashivaemye-soedineniy",
+      "title": "Thunderbird совершает незапрашиваемые соединения",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "poslednyaya-versiya-Thunderbird-na-Windows-XP-Vista",
+      "title": "Как я могу получить последнюю версию Thunderbird на Windows XP или Vista?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "nevozmozhno-udalit-soobsheniya",
+      "title": "Невозможно удалить сообщения",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "funkcii-dostupnosti-v-thunderbird",
+      "title": "Функции доступности в Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "ustanovka-dopolnenij-v-thunderbird",
+      "title": "Установка дополнений в Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "soobsheniya-s-metkami-v-Thunderbird",
+      "title": "Метки сообщений - Группируйте вашу электронную почту в Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "panel-dopolnitelnye-nastrojki-sistemy-seti-obnovle",
+      "title": "Панель Дополнительные - настройки системы, сети, обновлений и другие расширенные настройки в Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "vashe-oborudovanie-bolshe-ne-podderzhivaet-thunder",
+      "title": "Ваше оборудование больше не поддерживает Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "zakanchivaetsya-podderzhka-thunderbird-dlya-mac-os",
+      "title": "Заканчивается поддержка Thunderbird для Mac OS X 10.6, 10.7 и 10.8",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "upravlenie-parolyami-zapominanie-udalenie-izmenenie-tb",
+      "title": "Управление паролями — Запоминание, удаление и изменение паролей в Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "kak-opredelit-versiyu-thunderbird-kotoruyu-vy-ispo",
+      "title": "Как определить версию Thunderbird, которую вы используете?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "panel-zashita-nastrojki-anti-spama-dejstvij-s-mosh",
+      "title": "Панель Защита - настройки анти-спама, действий с мошенническими письмами и паролей в Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "panel-privatnost-nastrojki-soderzhimogo-iz-interne",
+      "title": "Панель Приватность - настройки содержимого из Интернета и куки в Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "tablicy-formatirujte-soobsheniya-s-pomoshyu-strok-",
+      "title": "Таблицы - Форматируйте сообщения с помощью строк и столбцов",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "obedinenie-uchyotnyh-zapisej-elektronnoj-pochty-po",
+      "title": "Объединение учётных записей электронной почты POP в общую папку Входящие",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "problemy-pri-obnovlenii-kalendarya-v-thunderbird",
+      "title": "Проблемы при обновлении календаря в Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "zavershenie-podderzhki-thunderbird-dlya-windows-xp",
+      "title": "Завершение поддержки Thunderbird для Windows XP и Vista",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "vklyuchenie-pochtovyh-priglashenij-dlya-caldav-ser",
+      "title": "Включение почтовых приглашений для CalDAV-серверов, сконфигурированных на расписание на стороне сервера",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "kak-ustanovit-temy-dlya-izmeneniya-vneshnego-vida-",
+      "title": "Как установить темы, для изменения внешнего вида Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "nevozmozhno-ustanovit-dopolneniya-rasshireniya-ili",
+      "title": "Невозможно установить дополнения (расширения или темы) в Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "kak-izmenit-vneshnij-vid-thunderbird",
+      "title": "Как изменить внешний вид Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "raznica-mezhdu-imap-i-pop3",
+      "title": "Разница между IMAP и POP3",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "nachnite-rabotu-s-glavnym-oknom-thunderbird",
+      "title": "Начните работу с главным окном Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "nevozmozhno-ispolzovat-profil-pri-zapuske-staroj-v",
+      "title": "Невозможно использовать профиль при запуске старой версии Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "opasnye-katalogi",
+      "title": "Опасные каталоги",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "thunderbird-beta",
+      "title": "Thunderbird Бета",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "vydelennyj-profil-dlya-kazhdoj-ustanovki-thunderbi",
+      "title": "Выделенный профиль для каждой установки Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "menedzher-profilej-sozdanie-i-udalenie-profilej-th",
+      "title": "Менеджер профилей: создание и удаление профилей Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "openpgp-v-thunderbird-instrukcii-po-ispolzovaniyu-",
+      "title": "OpenPGP в Thunderbird — инструкции по использованию и ответы на частые вопросы",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "chastye-voprosy-o-thunderbird-78",
+      "title": "Частые вопросы о Thunderbird 78",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "profilirovanie-proizvoditelnosti-thunderbird",
+      "title": "Профилирование производительности Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "osnovnoj-parol-zamenyaet-master-parol-v-thunderbir",
+      "title": "Основной пароль заменяет мастер-пароль в Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "nevozmozhno-udalit-dopolneniya-rasshireniya-ili-te",
+      "title": "Невозможно удалить дополнения (расширения или темы)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "szhatie-papok-potencialnye-trudnosti",
+      "title": "Сжатие папок — потенциальные трудности",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "vvedenie-v-skvoznoe-shifrovanie-thunderbird",
+      "title": "Введение в сквозное шифрование Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "nastrojka-formatov-daty-i-vremeni-v-thunderbird",
+      "title": "Настройка форматов даты и времени в Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "upravlenie-obnovleniyami-thunderbird",
+      "title": "Управление обновлениями Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "novoe-v-thunderbird-102",
+      "title": "Новое в Thunderbird 102",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "soobsheniya-s-zaprosami-razreshenij-dlya-rasshiren",
+      "title": "Сообщения с запросами разрешений для расширений Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "nastrojka-uchyotnoj-zapisi-pochty-dlya-ispolzovani",
+      "title": "Настройка учётной записи почты для использования Сквозного шифрования",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "predvaritelnye-usloviya-dlya-otpravki-zashifrovann",
+      "title": "Предварительные условия для отправки зашифрованных почтовых сообщений",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "polzovatelskaya-ustanovka-thunderbird-v-windows",
+      "title": "Пользовательская установка Thunderbird в Windows",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "nebezopasnye-svojstva-klyuchej-openpgp-mogut-ignor",
+      "title": "Небезопасные свойства ключей OpenPGP могут игнорироваться",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "thunderbird-i-klyuchi-psevdonimov-openpgp",
+      "title": "Thunderbird и ключи псевдонимов OpenPGP",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "potoki-soobshenij-v-thunderbird-gruppirujte-soobsh",
+      "title": "Потоки сообщений в Thunderbird - группируйте сообщения по обсуждениям",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "klyuchi-openpgp-mogut-byt-podlinnymi-ili-poddelnym",
+      "title": "Ключи OpenPGP могут быть подлинными или поддельными",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "eksport-profilya-thunderbird",
+      "title": "Экспорт профиля Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "obnovlenie-so-staroj-versii-thunderbird",
+      "title": "Обновление со старой версии Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "autentifikaciya-microsoft-oauth-i-thunderbird-v-2026",
+      "title": "Аутентификация Microsoft OAuth и Thunderbird в 2026-ом году",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "userchromecss-js-usercontent-ne-podderjivajutsja",
+      "title": "userChrome.css, .js и userContent не поддерживаются",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "chastyje-voprosy-o-chate-matrix-v-thunderbird",
+      "title": "Частые вопросы о чате Matrix в Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "khorosho-izvestnyje-istochniki-dlja-zagruzki-thunderbird",
+      "title": "Хорошо известные источники для загрузки почтового клиента Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "novoje-thunderbird-115-supernova",
+      "title": "Новое в Thunderbird 115 Supernova",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "chastyje-voprosy-thunderbird-115-supernova",
+      "title": "Частые вопросы о Thunderbird 115 Supernova",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "nachalo-raboty-thunderbird-glavnoje-okno-supernova",
+      "title": "Начало работы с главным окном Thunderbird (Supernova и новее)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "jedinaja-panel-instrumentov",
+      "title": "Единая панель инструментов",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "vosstanovlenije-dannyh-posle-obnovlenija-thunderbird",
+      "title": "Восстановление пользовательских данных, утраченных после обновления Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "nachalo-raboty-v-thunderbird",
+      "title": "Начало работы в Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "telemetija-thunderbird",
+      "title": "Телеметрия Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "thunderbird-import",
+      "title": "Импорт настроек и данных в Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "proverka-paketa-programmnogo-obespechenija-thunderbird",
+      "title": "Проверка установочного пакета Mozilla Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Импорт настроек и данных в Thunderbird для Android",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "thunderbird-daily",
+      "title": "Thunderbird Daily",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "instrukcii-smime-sertifikat-s-pomoschju-csr",
+      "title": "Инструкции по получению персонального сертификата S/MIME путём создания CSR",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "reliz-thunderbird",
+      "title": "Релиз Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "kak-vybrat-kanal-vypuskov-thunderbird",
+      "title": "Как выбрать канал выпусков Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "panel-vneshnij-vid-maket-okna-spisok-soobschenij-vid-kart",
+      "title": "Панель Внешний вид - настройки Макета окна, Списка сообщений, Вида карт, Табличного вида, Сортировки и Переписок",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "novoje-thunderbird-kompjuter",
+      "title": "Новое в Thunderbird для ПК",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "novoje-thunderbird-128-nebula",
+      "title": "Новое в Thunderbird 128 Nebula",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "primechanija-vypusk-thunderbird-chto-novogo-problemy",
+      "title": "Примечания к выпуску Thunderbird - Что нового и известные проблемы",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "thunderbird-esr",
+      "title": "Thunderbird ESR",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "novyje-uvedomlenija-elektronnoj-pochty-thunderbird",
+      "title": "Новые уведомления электронной почты в Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "thunderbird-i-exchange",
+      "title": "Thunderbird и Exchange",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "thunderbird-128-nebula-faq",
+      "title": "Thunderbird 128 Nebula — Часто задаваемые вопросы",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "vybor-kanalov-dlja-thunderbird-snap-i-flatpak",
+      "title": "Выбор каналов для Thunderbird Snap и Flatpak",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "thunderbird-rosetta-macos",
+      "title": "Исправление проблемы с запуском Thunderbird в macOS из-за Rosetta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "tb-oauth",
+      "title": "OAuth2 для Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "thunderbird-dlja-nastolnykh-pk-i-thundermail",
+      "title": "Thunderbird для настольных ПК и Thundermail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "centr-uchjotnykh-zapisej-dlja-nastolnoj-versii-thunderbird",
+      "title": "Центр учётных записей для настольной версии Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "microsoft-ews-graph-migracija",
+      "title": "Миграция с Microsoft EWS на Graph, октябрь 2026 г.",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "zakrytije-v-trey-nachinaja-s-154",
+      "title": "Закрытие в трей, начиная с версии 154",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "nastraivajemyj-oauth-konechnyje-polzovateli",
+      "title": "Настраиваемый OAuth для конечных пользователей",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "nastraivajemyj-oauth-opytnyje-polzovaneli",
+      "title": "Настраиваемый OAuth для опытных пользователей",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "tb-polzovatelskyj-oauth",
+      "title": "Пользовательский OAuth для Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "nachalo-raboty-thunderbird-pro",
+      "title": "Начало работы с Thunderbird Pro",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "uvedomlenija-thunderbird",
+      "title": "Уведомления в приложении",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ru"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "bg",
+  "count": 11,
+  "articles": [
+    {
+      "slug": "filelink-za-golemi-prikacheni-fajlove",
+      "title": "Filelink за големи прикачени файлове",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bg"
+    },
+    {
+      "slug": "password-manager-remember-delete-change-tb",
+      "title": "Мениджър на пароли - запомняне, изтриване и промяна на пароли в Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bg"
+    },
+    {
+      "slug": "display-thunderbird-menus-and-toolbar",
+      "title": "Показване на менютата и лентите с инструменти на Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bg"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird и електронна поща на Microsoft (Office365, Hotmail, outlook.com и др.)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bg"
+    },
+    {
+      "slug": "config-editor",
+      "title": "Редактор на настройките",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bg"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Ново в настолната версия на Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bg"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "Известия в приложението",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bg"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "Ръчно конфигуриране на профил",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bg"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "Игнориране на нишки",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bg"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "Персонализиран OAuth за Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bg"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "Нов имейл адрес",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bg"
+    }
+  ]
+}

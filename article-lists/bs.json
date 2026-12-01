@@ -1,0 +1,42 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "bs",
+  "count": 4,
+  "articles": [
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird i Microsoft e-pošta (Office365, Hotmail, outlook.com, itd.)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bs"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "Ručna konfiguracija računa",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bs"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "Nova e-mail adresa",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bs"
+    },
+    {
+      "slug": "config-editor",
+      "title": "Uređivač konfiguracije",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bs"
+    }
+  ]
+}

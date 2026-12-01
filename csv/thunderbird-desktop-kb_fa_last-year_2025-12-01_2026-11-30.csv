@@ -1,0 +1,10 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,ویرایشگر پیکربندی,https://support.mozilla.org/fa/kb/config-editor,fa,10,10,10,yes
+2,آدرس ایمیل جدید,https://support.mozilla.org/fa/kb/new-email-address,fa,6,6,9,yes
+3,Filelink برای پیوست‌های حجیم,https://support.mozilla.org/fa/kb/filelink-large-attachments,fa,3,3,3,yes
+4,نادیده گرفتن رشته‌های گفت‌وگو,https://support.mozilla.org/fa/kb/ignore-threads,fa,3,3,3,yes
+5,پیکربندی دستی حساب کاربری,https://support.mozilla.org/fa/kb/manual-account-configuration,fa,2,2,2,yes
+6,جدید در نسخه دسکتاپ Thunderbird,https://support.mozilla.org/fa/kb/new-thunderbird-desktop,fa,2,2,2,yes
+7,OAuth سفارشی برای Thunderbird,https://support.mozilla.org/fa/kb/tb-custom-oauth,fa,1,1,1,yes
+8,Thunderbird و ایمیل مایکروسافت (Office365، Hotmail، outlook.com و غیره),https://support.mozilla.org/fa/kb/thunderbird-and-hotmail,fa,1,1,1,yes
+9,اعلان‌های درون‌برنامه‌ای,https://support.mozilla.org/fa/kb/notifications-thunderbird,fa,0,0,0,no

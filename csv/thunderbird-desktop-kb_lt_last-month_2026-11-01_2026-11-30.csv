@@ -1,0 +1,10 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,Filelink dideliems priedams,https://support.mozilla.org/lt/kb/filelink-large-attachments,lt,44,44,49,yes
+2,Gijų ignoravimas,https://support.mozilla.org/lt/kb/ignore-threads,lt,5,5,6,yes
+3,Naujas el. pašto adresas,https://support.mozilla.org/lt/kb/new-email-address,lt,1,1,1,yes
+4,Naujovės kompiuteriams skirtoje „Thunderbird“ versijoje,https://support.mozilla.org/lt/kb/new-thunderbird-desktop,lt,1,1,1,yes
+5,Pranešimai programėlėje,https://support.mozilla.org/lt/kb/notifications-thunderbird,lt,1,1,1,yes
+6,Pasirinktinis OAuth programai Thunderbird,https://support.mozilla.org/lt/kb/tb-custom-oauth,lt,1,1,1,yes
+7,"Thunderbird ir „Microsoft“ el. paštas („Office365“, „Hotmail“, „outlook.com“ ir kt.)",https://support.mozilla.org/lt/kb/thunderbird-and-hotmail,lt,1,1,2,yes
+8,Konfigūracijos redaktorius,https://support.mozilla.org/lt/kb/config-editor,lt,0,0,0,no
+9,Rankinis paskyros konfigūravimas,https://support.mozilla.org/lt/kb/manual-account-configuration,lt,0,0,0,no

@@ -1,0 +1,66 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,Як вибрати канал випуску Thunderbird,https://support.mozilla.org/uk/kb/choosing-thunderbird-release-channel,uk,25,25,31,yes
+2,Ігнорування ниток,https://support.mozilla.org/uk/kb/ignore-threads,uk,15,15,16,yes
+3,Ручне налаштування облікового запису,https://support.mozilla.org/uk/kb/manual-account-configuration,uk,7,7,7,yes
+4,Ущільнення папок - можливі ускладнення,https://support.mozilla.org/uk/kb/compacting-folders-potential-complications,uk,5,5,6,yes
+5,Настроюваний OAuth для Thunderbird,https://support.mozilla.org/uk/kb/tb-custom-oauth,uk,4,4,4,yes
+6,"Закриття в трей, починаючи з 154",https://support.mozilla.org/uk/kb/close-tray-starting-154,uk,3,3,3,yes
+7,"Автентифікація OAuth2 для Yahoo, AOL та ATT",https://support.mozilla.org/uk/kb/thunderbird-and-yahoo,uk,3,3,3,yes
+8,Нова адреса електронної пошти,https://support.mozilla.org/uk/kb/new-email-address,uk,2,2,2,yes
+9,Початок роботи з Thunderbird Pro,https://support.mozilla.org/uk/kb/getting-started-thunderbird-pro,uk,1,1,1,yes
+10,Сповіщення в застосунку,https://support.mozilla.org/uk/kb/notifications-thunderbird,uk,1,1,1,yes
+11,Thunderbird та протоколи Microsoft (Exchange та Graph),https://support.mozilla.org/uk/kb/thunderbird-and-exchange,uk,1,1,1,yes
+12,Thunderbird Випуск,https://support.mozilla.org/uk/kb/thunderbird-release,uk,1,1,1,yes
+13,Центр облікових записів для Thunderbird Desktop,https://support.mozilla.org/uk/kb/account-hub-thunderbird-desktop,uk,0,0,0,no
+14,Власне OAuth для просунутих користувачів,https://support.mozilla.org/uk/kb/custom-oauth-advanced-users,uk,0,0,0,no
+15,Власний OAuth для кінцевих користувачів,https://support.mozilla.org/uk/kb/custom-oauth-end-users,uk,0,0,0,no
+16,Окремий профіль для кожної установки Thunderbird,https://support.mozilla.org/uk/kb/dedicated-profile-thunderbird-installation,uk,0,0,0,no
+17,"Дізнайтеся, яку версію Thunderbird ви використовуєте",https://support.mozilla.org/uk/kb/diznaitesia-yaku-versiiu-thunderbird-vy-vykorystovuiete,uk,0,0,0,no
+18,Додати пошуковий рушій до відкритого пошуку,https://support.mozilla.org/uk/kb/dodaty-poshukovyi-rushii-vidkrytyi-poshuk,uk,0,0,0,no
+19,Гіперпосилання в повідомленнях не працюють,https://support.mozilla.org/uk/kb/hiperposylannia-v-povidomlenniakh-ne-pratsiuiut,uk,0,0,0,no
+20,Як створювати та використовувати списки розсилки в Thunderbird,https://support.mozilla.org/uk/kb/how-create-and-use-mailing-lists-thunderbird,uk,0,0,0,no
+21,Встановлення Thunderbird на Linux,https://support.mozilla.org/uk/kb/installing-thunderbird-linux,uk,0,0,0,no
+22,Комбінації клавіш - швидко виконуйте типові завдання Thunderbird,https://support.mozilla.org/uk/kb/kombinatsii-klavish-thunderbird,uk,0,0,0,no
+23,Параметри конфігурації для вкладень,https://support.mozilla.org/uk/kb/konfihuratsiia-optsii-vkladennia,uk,0,0,0,no
+24,Міграція з Microsoft EWS на Graph: жовтень 2026,https://support.mozilla.org/uk/kb/microsoft-ews-graph-migration,uk,0,0,0,no
+25,Автентифікація OAuth від Microsoft та Thunderbird у 2026 році,https://support.mozilla.org/uk/kb/microsoft-oauth-authentication-and-thunderbird-202,uk,0,0,0,no
+26,Mozilla Crash Reporter TB,https://support.mozilla.org/uk/kb/mozilla-crash-reporter-tb,uk,0,0,0,no
+27,Налаштування форматів дати та часу в Thunderbird,https://support.mozilla.org/uk/kb/nalashtuvaty-datu-chas-formaty-thunderbird,uk,0,0,0,no
+28,Небезпечні властивості ключів OpenPGP можна проігнорувати,https://support.mozilla.org/uk/kb/nebezpechni-vlastivosti-klyuchiv-openpgp-mozhna-pr,uk,0,0,0,no
+29,Неможливо видалити повідомлення,https://support.mozilla.org/uk/kb/nemozhlyvo-vydalyty-povidomlennia,uk,0,0,0,no
+30,Сповіщення про нові листи у Thunderbird,https://support.mozilla.org/uk/kb/new-email-notifications-thunderbird,uk,0,0,0,no
+31,Нове у Thunderbird для комп'ютера,https://support.mozilla.org/uk/kb/new-thunderbird-desktop,uk,0,0,0,no
+32,Об'єднайте свої POP-акаунти з глобальною поштовою скринькою,https://support.mozilla.org/uk/kb/obiednaite-svoi-pop-poshtovi-akaunty-hlobalnoi-skrynky,uk,0,0,0,no
+33,Оновлення зі старої версії Thunderbird,https://support.mozilla.org/uk/kb/onovlennia-staroi-versii-thunderbird,uk,0,0,0,no
+34,Переміщення даних Thunderbird на новий комп'ютер,https://support.mozilla.org/uk/kb/peremishennya-danih-thunderbird-na-novij-kompyuter,uk,0,0,0,no
+35,"Підтримку Thunderbird для Mac OS X 10.6, 10.7 та 10.8 завершено",https://support.mozilla.org/uk/kb/pidtrimku-thunderbird-dlya-mac-os-x-106-107-ta-108,uk,0,0,0,no
+36,Неможливо видалити доповнення (розширення або теми),https://support.mozilla.org/uk/kb/polityky-rozshyrennia-blokovano,uk,0,0,0,no
+37,Посилання на файл для великих вкладень,https://support.mozilla.org/uk/kb/posilannya-na-fayl-dlya-velikih-vkladen,uk,0,0,0,no
+38,Захистіть свої паролі Thunderbird за допомогою Головного пароля,https://support.mozilla.org/uk/kb/protect-your-thunderbird-passwords-primary-password,uk,0,0,0,no
+39,Редактор конфігурації,https://support.mozilla.org/uk/kb/redaktor-konfihuratsii,uk,0,0,0,no
+40,Створення облікового запису групи новин,https://support.mozilla.org/uk/kb/stvorennia-oblikovoho-zapysu-hrupy-novyn,uk,0,0,0,no
+41,Створення повторюваної події,https://support.mozilla.org/uk/kb/stvorennia-povtoriuvanoi-podii,uk,0,0,0,no
+42,OAuth2 для Thunderbird,https://support.mozilla.org/uk/kb/tb-oauth,uk,0,0,0,no
+43,Часті запитання щодо Thunderbird 78,https://support.mozilla.org/uk/kb/thunderbird-78-chasti-zapytannia,uk,0,0,0,no
+44,Імпортування налаштувань та даних до Thunderbird for Android,https://support.mozilla.org/uk/kb/thunderbird-android-import,uk,0,0,0,no
+45,Thunderbird Бета,https://support.mozilla.org/uk/kb/thunderbird-beta,uk,0,0,0,no
+46,Щоденний Thunderbird,https://support.mozilla.org/uk/kb/thunderbird-daily,uk,0,0,0,no
+47,Thunderbird для комп'ютерів та Thundermail,https://support.mozilla.org/uk/kb/thunderbird-desktop-and-thundermail,uk,0,0,0,no
+48,Ключі OpenPGP можуть бути справжніми або підробленими,https://support.mozilla.org/uk/kb/thunderbird-dovidka-openpgp-pidroblenyi-kliuch,uk,0,0,0,no
+49,Thunderbird примітки до випуску - Що нового та відомі проблеми,https://support.mozilla.org/uk/kb/thunderbird-release-notes-whats-new-and-known-issu,uk,0,0,0,no
+50,Виправлення проблеми з відкриттям Thunderbird у macOS через Rosetta,https://support.mozilla.org/uk/kb/thunderbird-rosetta-macos,uk,0,0,0,no
+51,Thunderbird та AT&T,https://support.mozilla.org/uk/kb/thunderbird-ta-att,uk,0,0,0,no
+52,Thunderbird та Hotmail,https://support.mozilla.org/uk/kb/thunderbird-ta-hotmail,uk,0,0,0,no
+53,Thunderbird та Сміття / Спам Повідомлення,https://support.mozilla.org/uk/kb/thunderbird-ta-smittia-spam-povidomlennia,uk,0,0,0,no
+54,Thunderbird завершив підтримку XP та Vista,https://support.mozilla.org/uk/kb/thunderbird-zavershiv-pidtrimku-xp-ta-vista,uk,0,0,0,no
+55,У англійській версії Thunderbird Primary Password замінює Master Password,https://support.mozilla.org/uk/kb/u-anglijskij-versiyi-thunderbird-primary-password-,uk,0,0,0,no
+56,Уникайте та повідомляйте про шахрайство з технічною підтримкою Mozilla,https://support.mozilla.org/uk/kb/unikajte-ta-povidomlyajte-pro-shahrajstvo-z-tehnic,uk,0,0,0,no
+57,Ущільнення папок,https://support.mozilla.org/uk/kb/ushchilnennia-papok,uk,0,0,0,no
+58,Варіанти каналів для Thunderbird Snap та Flatpak,https://support.mozilla.org/uk/kb/varianty-kanaliv-dlia-thunderbird-snap-ta-flatpak,uk,0,0,0,no
+59,Ваше обладнання більше не підтримується Thunderbird,https://support.mozilla.org/uk/kb/vashe-obladnannya-bilshe-ne-pidtrimuyetsya-thunder,uk,0,0,0,no
+60,Відкритий пошук,https://support.mozilla.org/uk/kb/vidkritij-poshuk,uk,0,0,0,no
+61,Відомі джерела для завантаження поштової програми Thunderbird,https://support.mozilla.org/uk/kb/vidomi-dzherela-dlia-zavantazhennia-thunderbird,uk,0,0,0,no
+62,Що таке Служба обслуговування Mozilla?,https://support.mozilla.org/uk/kb/what-mozilla-maintenance-service,uk,0,0,0,no
+63,Як налаштувати звук нової пошти,https://support.mozilla.org/uk/kb/yak-nalashtuvaty-zvuk-novoi-poshty,uk,0,0,0,no
+64,Як зробити знімок моєї проблеми?,https://support.mozilla.org/uk/kb/yak-zrobiti-znimok-moyeyi-problemi,uk,0,0,0,no
+65,Зміна дати або часу події,https://support.mozilla.org/uk/kb/zmina-daty-abo-chasu-podii,uk,0,0,0,no

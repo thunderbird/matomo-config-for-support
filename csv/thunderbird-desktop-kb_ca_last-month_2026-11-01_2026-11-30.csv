@@ -1,0 +1,34 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,Filelink per a fitxers adjunts grans,https://support.mozilla.org/ca/kb/filelink-large-attachments,ca,25,25,26,yes
+2,Compactar carpetes,https://support.mozilla.org/ca/kb/compacting-folders,ca,11,11,12,yes
+3,Instal·lació del Thunderbird en el Linux,https://support.mozilla.org/ca/kb/installing-thunderbird-linux,ca,3,3,4,yes
+4,Editor de configuració,https://support.mozilla.org/ca/kb/config-editor,ca,1,1,1,yes
+5,Configuració manual del compte,https://support.mozilla.org/ca/kb/manual-account-configuration,ca,1,1,1,yes
+6,OAuth personalitzat per al Thunderbird,https://support.mozilla.org/ca/kb/tb-custom-oauth,ca,1,1,1,yes
+7,"Thunderbird i el correu electrònic de Microsoft (Office365, Hotmail, outlook.com, etc.)",https://support.mozilla.org/ca/kb/thunderbird-and-hotmail,ca,1,1,1,yes
+8,Centre de comptes per al Thunderbird d'escriptori,https://support.mozilla.org/ca/kb/account-hub-thunderbird-desktop,ca,0,0,0,no
+9,Bloquejar un remitent,https://support.mozilla.org/ca/kb/blocking-sender,ca,0,0,0,no
+10,Com seleccionar un canal de llançament del Thunderbird,https://support.mozilla.org/ca/kb/choosing-thunderbird-release-channel,ca,0,0,0,no
+11,Compactar carpetes: possibles complicacions,https://support.mozilla.org/ca/kb/compacting-folders-potential-complications,ca,0,0,0,no
+12,OAuth personalitzat per a usuaris avançats,https://support.mozilla.org/ca/kb/custom-oauth-advanced-users,ca,0,0,0,no
+13,OAuth personalitzat per als usuaris finals,https://support.mozilla.org/ca/kb/custom-oauth-end-users,ca,0,0,0,no
+14,Esbrineu quina versió del Thunderbird esteu utilitzant,https://support.mozilla.org/ca/kb/find-what-version-thunderbird-you-are-using,ca,0,0,0,no
+15,Com començar amb el Thunderbird Pro,https://support.mozilla.org/ca/kb/getting-started-thunderbird-pro,ca,0,0,0,no
+16,Com crear i utilitzar llistes de correu en el Thunderbird,https://support.mozilla.org/ca/kb/how-create-and-use-mailing-lists-thunderbird,ca,0,0,0,no
+17,Com puc fer una captura de pantalla del meu problema?,https://support.mozilla.org/ca/kb/how-do-i-create-screenshot-my-problem,ca,0,0,0,no
+18,Ignorar els fils de conversa,https://support.mozilla.org/ca/kb/ignore-threads,ca,0,0,0,no
+19,Migració de Microsoft EWS a Graph l'octubre de 2026,https://support.mozilla.org/ca/kb/microsoft-ews-graph-migration,ca,0,0,0,no
+20,Nova adreça electrònica,https://support.mozilla.org/ca/kb/new-email-address,ca,0,0,0,no
+21,Novetats en el Thunderbird d'escriptori,https://support.mozilla.org/ca/kb/new-thunderbird-desktop,ca,0,0,0,no
+22,Notificacions en l'aplicació,https://support.mozilla.org/ca/kb/notifications-thunderbird,ca,0,0,0,no
+23,Protegiu les vostres contrasenyes del Thunderbird amb una contrasenya principal,https://support.mozilla.org/ca/kb/protect-your-thunderbird-passwords-primary-password,ca,0,0,0,no
+24,Thunderbird i els protocols de Microsoft (Exchange i Graph),https://support.mozilla.org/ca/kb/thunderbird-and-exchange,ca,0,0,0,no
+25,"Autenticació OAuth2 per a Yahoo, AOL i ATT",https://support.mozilla.org/ca/kb/thunderbird-and-yahoo,ca,0,0,0,no
+26,Importa paràmetres i dades al Thunderbird for Android,https://support.mozilla.org/ca/kb/thunderbird-android-import,ca,0,0,0,no
+27,Thunderbird Beta,https://support.mozilla.org/ca/kb/thunderbird-beta,ca,0,0,0,no
+28,Thunderbird Daily,https://support.mozilla.org/ca/kb/thunderbird-daily,ca,0,0,0,no
+29,Thunderbird per a ordinador i Thundermail,https://support.mozilla.org/ca/kb/thunderbird-desktop-and-thundermail,ca,0,0,0,no
+30,Thunderbird de llançament,https://support.mozilla.org/ca/kb/thunderbird-release,ca,0,0,0,no
+31,Notes de la versió del Thunderbird - Novetats i problemes coneguts,https://support.mozilla.org/ca/kb/thunderbird-release-notes-whats-new-and-known-issu,ca,0,0,0,no
+32,Unifiqueu els vostres comptes de correu electrònic POP amb una safata d'entrada global,https://support.mozilla.org/ca/kb/unify-your-pop-email-accounts-global-inbox,ca,0,0,0,no
+33,Què és el Servei de manteniment de Mozilla?,https://support.mozilla.org/ca/kb/what-mozilla-maintenance-service,ca,0,0,0,no

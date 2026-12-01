@@ -1,0 +1,82 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "fa",
+  "count": 9,
+  "articles": [
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird و ایمیل مایکروسافت (Office365، Hotmail، outlook.com و غیره)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fa"
+    },
+    {
+      "slug": "config-editor",
+      "title": "ویرایشگر پیکربندی",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fa"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "جدید در نسخه دسکتاپ Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fa"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "پیکربندی دستی حساب کاربری",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fa"
+    },
+    {
+      "slug": "filelink-large-attachments",
+      "title": "Filelink برای پیوست‌های حجیم",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fa"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "اعلان‌های درون‌برنامه‌ای",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fa"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "نادیده گرفتن رشته‌های گفت‌وگو",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fa"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "OAuth سفارشی برای Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fa"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "آدرس ایمیل جدید",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fa"
+    }
+  ]
+}

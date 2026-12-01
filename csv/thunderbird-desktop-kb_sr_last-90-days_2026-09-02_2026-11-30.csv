@@ -1,0 +1,37 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,Сажимање фасцикли,https://support.mozilla.org/sr/kb/compacting-folders,sr,87,84,97,yes
+2,Filelink за велике прилоге,https://support.mozilla.org/sr/kb/filelink-large-attachments,sr,68,68,77,yes
+3,Блокирање пошиљаоца,https://support.mozilla.org/sr/kb/blocking-sender,sr,6,6,7,yes
+4,Игнорисање нити,https://support.mozilla.org/sr/kb/ignore-threads,sr,6,6,6,yes
+5,OAuth2 за Thunderbird,https://support.mozilla.org/sr/kb/tb-oauth,sr,6,6,6,yes
+6,Почетак рада са Thunderbird Pro услугом,https://support.mozilla.org/sr/kb/getting-started-thunderbird-pro,sr,3,3,3,yes
+7,Како да креирате и користите дописне листе на програму Thunderbird,https://support.mozilla.org/sr/kb/how-create-and-use-mailing-lists-thunderbird,sr,3,3,3,yes
+8,Ручно подешавање налога,https://support.mozilla.org/sr/kb/manual-account-configuration,sr,3,3,3,yes
+9,Thunderbird за рачунаре и Thundermail,https://support.mozilla.org/sr/kb/thunderbird-desktop-and-thundermail,sr,3,3,3,yes
+10,Центар за налоге за десктоп верзију програма Thunderbird,https://support.mozilla.org/sr/kb/account-hub-thunderbird-desktop,sr,2,2,2,yes
+11,Microsoft OAuth аутентификација и Thunderbird у 2026. години,https://support.mozilla.org/sr/kb/microsoft-oauth-authentication-and-thunderbird-202,sr,2,2,2,yes
+12,Нова адреса е-поште,https://support.mozilla.org/sr/kb/new-email-address,sr,2,2,2,yes
+13,Thunderbird i Microsoft protokoli (Exchange i Graph),https://support.mozilla.org/sr/kb/thunderbird-and-exchange,sr,2,2,3,yes
+14,"Thunderbird и Microsoft е-пошта (Office365, Hotmail, outlook.com итд.)",https://support.mozilla.org/sr/kb/thunderbird-and-hotmail,sr,2,2,2,yes
+15,"OAuth2 аутентификација за Yahoo, AOL и ATT",https://support.mozilla.org/sr/kb/thunderbird-and-yahoo,sr,2,2,2,yes
+16,Увезите подешавања и податке у Thunderbird for Android,https://support.mozilla.org/sr/kb/thunderbird-android-import,sr,2,2,2,yes
+17,Thunderbird бета,https://support.mozilla.org/sr/kb/thunderbird-beta,sr,2,2,2,yes
+18,Уређивач конфигурације,https://support.mozilla.org/sr/kb/config-editor,sr,1,1,1,yes
+19,Прелазак са Microsoft EWS-а на Graph у октобру 2026.,https://support.mozilla.org/sr/kb/microsoft-ews-graph-migration,sr,1,1,1,yes
+20,Ново у Thunderbird-у за рачунар,https://support.mozilla.org/sr/kb/new-thunderbird-desktop,sr,1,1,1,yes
+21,Thunderbird Daily,https://support.mozilla.org/sr/kb/thunderbird-daily,sr,1,1,1,yes
+22,Thunderbird издање,https://support.mozilla.org/sr/kb/thunderbird-release,sr,1,1,1,yes
+23,Обједините своје POP налоге е-поште помоћу глобалног пријемног сандучета,https://support.mozilla.org/sr/kb/unify-your-pop-email-accounts-global-inbox,sr,1,1,1,yes
+24,Како одабрати канал издања за Thunderbird,https://support.mozilla.org/sr/kb/choosing-thunderbird-release-channel,sr,0,0,0,no
+25,Затварање у системску касету почев од верзије 154,https://support.mozilla.org/sr/kb/close-tray-starting-154,sr,0,0,0,no
+26,Сажимање фасцикли - Могуће компликације,https://support.mozilla.org/sr/kb/compacting-folders-potential-complications,sr,0,0,0,no
+27,Прилагођени OAuth за напредне кориснике,https://support.mozilla.org/sr/kb/custom-oauth-advanced-users,sr,0,0,0,no
+28,Прилагођени OAuth за крајње кориснике,https://support.mozilla.org/sr/kb/custom-oauth-end-users,sr,0,0,0,no
+29,Сазнајте коју верзију Thunderbird-а користите,https://support.mozilla.org/sr/kb/find-what-version-thunderbird-you-are-using,sr,0,0,0,no
+30,Избегните и пријавите преваре Mozilla техничке подршке,https://support.mozilla.org/sr/kb/izbegnite-i-prijavite-prevare-mozilla-tehnicke-podrske,sr,0,0,0,no
+31,Обавештења унутар апликације,https://support.mozilla.org/sr/kb/notifications-thunderbird,sr,0,0,0,no
+32,Заштитите своје Thunderbird лозинке помоћу главне лозинке,https://support.mozilla.org/sr/kb/protect-your-thunderbird-passwords-primary-password,sr,0,0,0,no
+33,Како да направим снимак екрана са мојим проблемом?,https://support.mozilla.org/sr/kb/snimak-ekrana-korisnickog-problema,sr,0,0,0,no
+34,Шта je Mozilla сервис за одржавање?,https://support.mozilla.org/sr/kb/sta-predstavlja-mozilla-servis-za-odrzavanje,sr,0,0,0,no
+35,Прилагођени OAuth за Thunderbird,https://support.mozilla.org/sr/kb/tb-custom-oauth,sr,0,0,0,no
+36,Напомене о издању за Thunderbird — Шта је ново и познати проблеми,https://support.mozilla.org/sr/kb/thunderbird-release-notes-whats-new-and-known-issu,sr,0,0,0,no

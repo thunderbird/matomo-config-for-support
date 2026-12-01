@@ -1,0 +1,258 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "az",
+  "count": 31,
+  "articles": [
+    {
+      "slug": "config-editor",
+      "title": "Quraşdırma Redaktoru",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "az"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Thunderbird Masaüstündə yeniliklər",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "az"
+    },
+    {
+      "slug": "filelink-large-attachments",
+      "title": "Böyük Qoşmalar üçün Filelink",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "az"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "Müzakirə zəncirlərinə məhəl qoymamaq",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "az"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "Tətbiqdaxili Bildirişlər",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "az"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "Thunderbird üçün fərdi OAuth",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "az"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird və Microsoft e-poçtu (Office365, Hotmail, outlook.com və s.)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "az"
+    },
+    {
+      "slug": "thunderbird-and-yahoo",
+      "title": "OAuth2 Təsdiqləməsi - Yahoo, AOL və ATT üçün",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "az"
+    },
+    {
+      "slug": "find-what-version-thunderbird-you-are-using",
+      "title": "İstifadə etdiyiniz Thunderbird versiyasını öyrənin",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "az"
+    },
+    {
+      "slug": "microsoft-ews-graph-migration",
+      "title": "Microsoft EWS-dən Graph-a keçid Oktyabr 2026",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "az"
+    },
+    {
+      "slug": "compacting-folders-potential-complications",
+      "title": "Qovluqların sıxışdırılması - Mümkün fəsadlar",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "az"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Tənzimləmələri və məlumatları Thunderbird for Android tətbiqinə idxal edin",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "az"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "Hesabın Əllə Tənzimlənməsi",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "az"
+    },
+    {
+      "slug": "unify-your-pop-email-accounts-global-inbox",
+      "title": "POP e-poçt hesablarınızı qlobal gələnlər qutusu ilə birləşdirin",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "az"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "Yeni E-poçt Ünvanı",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "az"
+    },
+    {
+      "slug": "thunderbird-and-exchange",
+      "title": "Thunderbird və Microsoft protokolları (Exchange və Graph)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "az"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Thunderbird Pro ilə işə başlamaq",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "az"
+    },
+    {
+      "slug": "how-create-and-use-mailing-lists-thunderbird",
+      "title": "Thunderbird üzərində poçt siyahılarını necə yaratmaq və istifadə etmək olar",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "az"
+    },
+    {
+      "slug": "compacting-folders",
+      "title": "Qovluqların sıxılması",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "az"
+    },
+    {
+      "slug": "thunderbird-daily",
+      "title": "Thunderbird Daily",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "az"
+    },
+    {
+      "slug": "thunderbird-beta",
+      "title": "Thunderbird Beta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "az"
+    },
+    {
+      "slug": "thunderbird-release",
+      "title": "Thunderbird Buraxılışı",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "az"
+    },
+    {
+      "slug": "choosing-thunderbird-release-channel",
+      "title": "Thunderbird buraxılış kanalını necə seçmək olar",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "az"
+    },
+    {
+      "slug": "custom-oauth-advanced-users",
+      "title": "Qabaqcıl istifadəçilər üçün fərdi OAuth",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "az"
+    },
+    {
+      "slug": "custom-oauth-end-users",
+      "title": "Son istifadəçilər üçün fərdi OAuth",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "az"
+    },
+    {
+      "slug": "account-hub-thunderbird-desktop",
+      "title": "Masaüstü Thunderbird üçün Hesab Mərkəzi",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "az"
+    },
+    {
+      "slug": "thunderbird-desktop-and-thundermail",
+      "title": "Masaüstü üçün Thunderbird və Thundermail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "az"
+    },
+    {
+      "slug": "how-do-i-create-screenshot-my-problem",
+      "title": "Probleminin ekran görüntüsünü necə yarada bilərəm?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "az"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Thunderbird buraxılış qeydləri - Yeniliklər və məlum problemlər",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "az"
+    },
+    {
+      "slug": "blocking-sender",
+      "title": "Göndərəni bloklamaq",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "az"
+    },
+    {
+      "slug": "what-mozilla-maintenance-service",
+      "title": "Mozilla Baxım Xidməti nədir?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "az"
+    }
+  ]
+}

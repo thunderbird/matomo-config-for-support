@@ -1,0 +1,82 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "lt",
+  "count": 9,
+  "articles": [
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird ir „Microsoft“ el. paštas („Office365“, „Hotmail“, „outlook.com“ ir kt.)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "lt"
+    },
+    {
+      "slug": "config-editor",
+      "title": "Konfigūracijos redaktorius",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "lt"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Naujovės kompiuteriams skirtoje „Thunderbird“ versijoje",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "lt"
+    },
+    {
+      "slug": "filelink-large-attachments",
+      "title": "Filelink dideliems priedams",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "lt"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "Rankinis paskyros konfigūravimas",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "lt"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "Pranešimai programėlėje",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "lt"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "Gijų ignoravimas",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "lt"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "Pasirinktinis OAuth programai Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "lt"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "Naujas el. pašto adresas",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "lt"
+    }
+  ]
+}

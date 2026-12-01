@@ -1,0 +1,30 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,Ofstjoerder blokkearje,https://support.mozilla.org/fy-NL/kb/blocking-sender,fy-NL,3,2,3,yes
+2,Konversaasjes negearje,https://support.mozilla.org/fy-NL/kb/ignore-threads,fy-NL,2,2,2,yes
+3,Mappen komprimearje,https://support.mozilla.org/fy-NL/kb/compacting-folders,fy-NL,1,0,1,yes
+4,Konfiguraasjebewurker,https://support.mozilla.org/fy-NL/kb/config-editor,fy-NL,1,1,1,yes
+5,Filelink foar grutte bylagen,https://support.mozilla.org/fy-NL/kb/filelink-large-attachments,fy-NL,1,1,1,yes
+6,Hânmjittige accountkonfiguraasje,https://support.mozilla.org/fy-NL/kb/manual-account-configuration,fy-NL,1,1,1,yes
+7,Account Hub foar Thunderbird Desktop,https://support.mozilla.org/fy-NL/kb/account-hub-thunderbird-desktop,fy-NL,0,0,0,no
+8,Hoe kinne jo in Thunderbird-útjeftekanaal selektearje,https://support.mozilla.org/fy-NL/kb/choosing-thunderbird-release-channel,fy-NL,0,0,0,no
+9,Mappen komprimearje - Mooglike komplikaasjes,https://support.mozilla.org/fy-NL/kb/compacting-folders-potential-complications,fy-NL,0,0,0,no
+10,Oanpaste OAuth foar avansearre brûkers,https://support.mozilla.org/fy-NL/kb/custom-oauth-advanced-users,fy-NL,0,0,0,no
+11,Oanpaste OAuth foar einbrûkers,https://support.mozilla.org/fy-NL/kb/custom-oauth-end-users,fy-NL,0,0,0,no
+12,Fyn út hokker ferzje fan Thunderbird jo brûke,https://support.mozilla.org/fy-NL/kb/find-what-version-thunderbird-you-are-using,fy-NL,0,0,0,no
+13,Begjinne mei Thunderbird Pro,https://support.mozilla.org/fy-NL/kb/getting-started-thunderbird-pro,fy-NL,0,0,0,no
+14,Hoe’t jo ferstjoerlisten oanmeitsje en brûke kinne yn Thunderbird,https://support.mozilla.org/fy-NL/kb/how-create-and-use-mailing-lists-thunderbird,fy-NL,0,0,0,no
+15,Hoe meitsje ik in skermôfdruk fan myn probleem?,https://support.mozilla.org/fy-NL/kb/how-do-i-create-screenshot-my-problem,fy-NL,0,0,0,no
+16,Microsoft EWS nei Graph-migraasje oktober 2026,https://support.mozilla.org/fy-NL/kb/microsoft-ews-graph-migration,fy-NL,0,0,0,no
+17,Nij e-mailadres,https://support.mozilla.org/fy-NL/kb/new-email-address,fy-NL,0,0,0,no
+18,Nij yn Thunderbird Desktop,https://support.mozilla.org/fy-NL/kb/new-thunderbird-desktop,fy-NL,0,0,0,no
+19,Yn-app-notifikaasjes,https://support.mozilla.org/fy-NL/kb/notifications-thunderbird,fy-NL,0,0,0,no
+20,Oanpaste OAuth foar Thunderbird,https://support.mozilla.org/fy-NL/kb/tb-custom-oauth,fy-NL,0,0,0,no
+21,Thunderbird en Microsoft-protokollen (Exchange en Graph),https://support.mozilla.org/fy-NL/kb/thunderbird-and-exchange,fy-NL,0,0,0,no
+22,"Thunderbird en Microsoft-e-mail (Office365, Hotmail, outlook.com, ensfh.)",https://support.mozilla.org/fy-NL/kb/thunderbird-and-hotmail,fy-NL,0,0,0,no
+23,"OAuth2-autentikaasje foar Yahoo, AOL en ATT",https://support.mozilla.org/fy-NL/kb/thunderbird-and-yahoo,fy-NL,0,0,0,no
+24,Ynstellingen en gegevens ymportearje yn Thunderbird for Android,https://support.mozilla.org/fy-NL/kb/thunderbird-android-import,fy-NL,0,0,0,no
+25,Thunderbird Beta,https://support.mozilla.org/fy-NL/kb/thunderbird-beta,fy-NL,0,0,0,no
+26,Thunderbird Daily,https://support.mozilla.org/fy-NL/kb/thunderbird-daily,fy-NL,0,0,0,no
+27,Thunderbird foar Desktop en Thundermail,https://support.mozilla.org/fy-NL/kb/thunderbird-desktop-and-thundermail,fy-NL,0,0,0,no
+28,Thunderbird-útjefte,https://support.mozilla.org/fy-NL/kb/thunderbird-release,fy-NL,0,0,0,no
+29,Kombinerje jo POP-e-mailaccounts yn in globale Postfek YN,https://support.mozilla.org/fy-NL/kb/unify-your-pop-email-accounts-global-inbox,fy-NL,0,0,0,no

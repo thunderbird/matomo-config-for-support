@@ -1,0 +1,130 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "tr",
+  "count": 15,
+  "articles": [
+    {
+      "slug": "buyuk-dosya-ekleri-icin-filelink",
+      "title": "Büyük Dosya Ekleri için Filelink",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "tr"
+    },
+    {
+      "slug": "thunderbird-verilerini-yeni-bir-bilgisayara-tasima",
+      "title": "Thunderbird Verilerini Yeni Bir Bilgisayara Taşıma",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "tr"
+    },
+    {
+      "slug": "xp-ve-vista-icin-thunderbird-destegi-sona-erdi",
+      "title": "XP ve Vista İçin Thunderbird Desteği Sona Erdi",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "tr"
+    },
+    {
+      "slug": "thunderbird-parolalarini-bir-ana-parola-ile-koru",
+      "title": "Thunderbird parolalarınızı bir ana parola ile koruyun",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "tr"
+    },
+    {
+      "slug": "google-takvim-icin-lightning-kullanimi",
+      "title": "Google Takvim için Lightning Kullanımı",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "tr"
+    },
+    {
+      "slug": "mozilla-teknik-destek-dolandiriciliklari",
+      "title": "Mozilla teknik destek dolandırıcılıklarından kaçınma",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "tr"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird ve Microsoft e-postası (Office365, Hotmail, outlook.com vb.)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "tr"
+    },
+    {
+      "slug": "thunderbird-gereksiz-spam-iletiler",
+      "title": "Thunderbird ve Gereksiz / Spam İletiler",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "tr"
+    },
+    {
+      "slug": "config-editor",
+      "title": "Yapılandırma Düzenleyicisi",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "tr"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Masaüstü için Thunderbird’deki yenilikler",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "tr"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "Uygulama İçi Bildirimler",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "tr"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "İleti dizilerini yok sayma",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "tr"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "Manuel Hesap Yapılandırması",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "tr"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "Thunderbird için özel OAuth",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "tr"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "Yeni E-posta Adresi",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "tr"
+    }
+  ]
+}

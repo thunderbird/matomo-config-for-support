@@ -1,0 +1,298 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "sr",
+  "count": 36,
+  "articles": [
+    {
+      "slug": "izbegnite-i-prijavite-prevare-mozilla-tehnicke-podrske",
+      "title": "Избегните и пријавите преваре Mozilla техничке подршке",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "sta-predstavlja-mozilla-servis-za-odrzavanje",
+      "title": "Шта je Mozilla сервис за одржавање?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "snimak-ekrana-korisnickog-problema",
+      "title": "Како да направим снимак екрана са мојим проблемом?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "config-editor",
+      "title": "Уређивач конфигурације",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Ново у Thunderbird-у за рачунар",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "filelink-large-attachments",
+      "title": "Filelink за велике прилоге",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "Игнорисање нити",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "Обавештења унутар апликације",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "Прилагођени OAuth за Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird и Microsoft е-пошта (Office365, Hotmail, outlook.com итд.)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "thunderbird-and-yahoo",
+      "title": "OAuth2 аутентификација за Yahoo, AOL и ATT",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "find-what-version-thunderbird-you-are-using",
+      "title": "Сазнајте коју верзију Thunderbird-а користите",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "microsoft-ews-graph-migration",
+      "title": "Прелазак са Microsoft EWS-а на Graph у октобру 2026.",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "compacting-folders-potential-complications",
+      "title": "Сажимање фасцикли - Могуће компликације",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Увезите подешавања и податке у Thunderbird for Android",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "unify-your-pop-email-accounts-global-inbox",
+      "title": "Обједините своје POP налоге е-поште помоћу глобалног пријемног сандучета",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "Ручно подешавање налога",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "thunderbird-and-exchange",
+      "title": "Thunderbird i Microsoft protokoli (Exchange i Graph)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Почетак рада са Thunderbird Pro услугом",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "how-create-and-use-mailing-lists-thunderbird",
+      "title": "Како да креирате и користите дописне листе на програму Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "Нова адреса е-поште",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "compacting-folders",
+      "title": "Сажимање фасцикли",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "thunderbird-daily",
+      "title": "Thunderbird Daily",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "thunderbird-beta",
+      "title": "Thunderbird бета",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "thunderbird-release",
+      "title": "Thunderbird издање",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "choosing-thunderbird-release-channel",
+      "title": "Како одабрати канал издања за Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "custom-oauth-end-users",
+      "title": "Прилагођени OAuth за крајње кориснике",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "custom-oauth-advanced-users",
+      "title": "Прилагођени OAuth за напредне кориснике",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "account-hub-thunderbird-desktop",
+      "title": "Центар за налоге за десктоп верзију програма Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "thunderbird-desktop-and-thundermail",
+      "title": "Thunderbird за рачунаре и Thundermail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Напомене о издању за Thunderbird — Шта је ново и познати проблеми",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "protect-your-thunderbird-passwords-primary-password",
+      "title": "Заштитите своје Thunderbird лозинке помоћу главне лозинке",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "microsoft-oauth-authentication-and-thunderbird-202",
+      "title": "Microsoft OAuth аутентификација и Thunderbird у 2026. години",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "tb-oauth",
+      "title": "OAuth2 за Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "close-tray-starting-154",
+      "title": "Затварање у системску касету почев од верзије 154",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    },
+    {
+      "slug": "blocking-sender",
+      "title": "Блокирање пошиљаоца",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sr"
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,Thunderbird i niechciane wiadomości,https://support.mozilla.org/pl/kb/thunderbird-i-niechciane-wiadomoci,pl,149561,149553,184184,yes
+2,Porządkowanie folderów,https://support.mozilla.org/pl/kb/porzadkowanie-folderow,pl,9234,9234,9982,yes
+3,Przenoszenie danych Thunderbirda na nowy komputer,https://support.mozilla.org/pl/kb/przenoszenie-danych-thunderbirda-na-nowy-komputer,pl,2713,2702,3015,yes
+4,Ignorowanie wątków,https://support.mozilla.org/pl/kb/ignorowanie-watkow,pl,2324,2324,2547,yes
+5,Blokowanie nadawcy,https://support.mozilla.org/pl/kb/blokowanie-nadawcy,pl,1039,1023,1160,yes
+6,Aktualizowanie Thunderbirda,https://support.mozilla.org/pl/kb/aktualizowanie-thunderbirda,pl,915,915,1128,yes
+7,Sygnatury,https://support.mozilla.org/pl/kb/sygnatury,pl,678,678,726,yes
+8,Archiwizowanie wiadomości,https://support.mozilla.org/pl/kb/archiwizowanie-wiadomosci,pl,587,587,632,yes
+9,Porządkowanie wiadomości za pomocą filtrów,https://support.mozilla.org/pl/kb/porzadkowanie-wiadomosci-za-pomoca-filtrow,pl,583,583,624,yes
+10,Thunderbird i Gmail,https://support.mozilla.org/pl/kb/thunderbird-i-gmail,pl,582,582,661,yes
+11,Co to jest załącznik winmail.dat?,https://support.mozilla.org/pl/kb/co-jest-zalacznik-winmaildat,pl,445,445,559,yes
+12,Opcje konfiguracyjne dla załączników,https://support.mozilla.org/pl/kb/opcje-konfiguracyjne-dla-zalacznikow,pl,428,428,504,yes
+13,Działania na załącznikach,https://support.mozilla.org/pl/kb/dzialania-na-zalacznikach,pl,353,353,380,yes
+14,Migracja poczty i kontaktów do Thunderbirda,https://support.mozilla.org/pl/kb/migracja-poczty-do-thunderbirda,pl,333,333,396,yes
+15,Umiejscowienie opcji konfiguracyjnych kont,https://support.mozilla.org/pl/kb/umiejscowienie-opcji-konfiguracyjnych-kont,pl,291,289,316,yes
+16,Ustawienie Thunderbirda domyślnym programem pocztowym,https://support.mozilla.org/pl/kb/thunderbird-domyslnym-programem-pocztowym,pl,279,279,313,yes
+17,Synchronizacja IMAP,https://support.mozilla.org/pl/kb/synchronizacja-imap,pl,256,256,261,yes
+18,Instalacja Thunderbirda w systemie Windows,https://support.mozilla.org/pl/kb/instalacja-thunderbirda-w-systemie-windows,pl,252,252,303,yes
+19,Automatyczna odpowiedź na czas nieobecności,https://support.mozilla.org/pl/kb/automatyczna-odpowiedz-na-czas-nieobecnosci,pl,250,250,287,yes
+20,Pasek szybkiego filtrowania,https://support.mozilla.org/pl/kb/pasek-szybkiego-filtrowania,pl,182,182,204,yes
+21,Często zadawane pytania dotyczące Thunderbirda,https://support.mozilla.org/pl/kb/czesto-zadawane-pytania-dotyczace-thunderbirda,pl,132,132,140,yes
+22,Jak subskrybować kanały informacyjne i blogi,https://support.mozilla.org/pl/kb/subskrybowanie-kanalow-informacyjnych-blogow,pl,98,98,104,yes
+23,Instalacja Thunderbirda na komputerze Mac,https://support.mozilla.org/pl/kb/instalacja-thunderbirda-na-komputerze-mac,pl,94,94,110,yes
+24,Nowy adres e-mail,https://support.mozilla.org/pl/kb/nowy-adres-e-mail,pl,93,93,103,yes
+25,Wyszukiwanie globalne,https://support.mozilla.org/pl/kb/wyszukiwanie-globalne,pl,92,92,98,yes
+26,Przebudowa globalnej bazy danych,https://support.mozilla.org/pl/kb/przebudowa-globalnej-bazy-danych,pl,90,88,103,yes
+27,Używanie folderu wyszukiwania,https://support.mozilla.org/pl/kb/uzywanie-folderu-wyszukiwania,pl,69,69,74,yes
+28,Cyfrowe podpisywanie i szyfrowanie wiadomości,https://support.mozilla.org/pl/kb/cyfrowe-podpisywanie-i-szyfrowanie-wiadomosci,pl,67,65,77,yes
+29,Odnośniki w wiadomościach nie działają,https://support.mozilla.org/pl/kb/odnosniki-w-wiadomosciach-nie-dzialaja,pl,64,64,76,yes
+30,Jak zmienić protokół IMAP na POP,https://support.mozilla.org/pl/kb/jak-zmieni-protok-imap-na-pop,pl,63,63,66,yes
+31,Jak korzystać z wizytówek (vCard),https://support.mozilla.org/pl/kb/jak-korzystac-z-vcard,pl,57,57,58,yes
+32,Korzystanie z tożsamości,https://support.mozilla.org/pl/kb/korzystanie-z-tozsamosci,pl,54,54,57,yes
+33,Aktualizacja oprogramowania się nie powiodła,https://support.mozilla.org/pl/kb/aktualizacja-oprogramowania-sie-nie-powiodla,pl,51,51,59,yes
+34,Jak ustawić własny dźwięk powiadomienia o nadejściu nowej wiadomości,https://support.mozilla.org/pl/kb/jak-ustawic-wlasny-dzwiek,pl,46,46,53,yes
+35,Jak można wysłać duży załącznik?,https://support.mozilla.org/pl/kb/wysylanie-duzych-zalacznikow,pl,44,44,46,yes
+36,Thunderbird i Hotmail,https://support.mozilla.org/pl/kb/thunderbird-i-hotmail,pl,39,39,40,yes
+37,Konfiguracja ustawień tożsamości,https://support.mozilla.org/pl/kb/konfiguracja-ustawien-tozsamosci,pl,35,35,35,yes
+38,Wiadomości błyskawiczne i czat,https://support.mozilla.org/pl/kb/wiadomosci-blyskawiczne-i-czat,pl,32,32,35,yes
+39,Eksportowanie i udostępnianie kalendarza,https://support.mozilla.org/pl/kb/eksportowanie-i-udostepnianie-kalendarza,pl,28,28,30,yes
+40,Kolumny w panelu z listą wiadomości,https://support.mozilla.org/pl/kb/kolumny-w-panelu-z-lista-wiadomosci,pl,28,28,30,yes
+41,Thunderbird i Yahoo,https://support.mozilla.org/pl/kb/thunderbird-i-yahoo,pl,28,28,29,yes
+42,Thunderbird wykonuje niepożądane połaczenia,https://support.mozilla.org/pl/kb/thunderbird-wykonuje-niepozadane-polaczenia,pl,26,26,28,yes
+43,Thunderbird ulega awariom,https://support.mozilla.org/pl/kb/thunderbird-ulega-awariom,pl,24,24,26,yes
+44,Obsługa wydarzeń,https://support.mozilla.org/pl/kb/obsluga-wydarzen,pl,20,20,21,yes
+45,Pierwsze kroki z Thunderbird Pro,https://support.mozilla.org/pl/kb/getting-started-thunderbird-pro,pl,18,18,19,yes
+46,Zmiana ustawień kalendarza,https://support.mozilla.org/pl/kb/zmiana-ustawien-kalendarza,pl,18,18,18,yes
+47,"Wyświetlają się imiona i nazwiska, ale nie e-maile",https://support.mozilla.org/pl/kb/wyswietlaja-sie-imiona-i-nazwiska-ale-nie-e-maile,pl,15,15,15,yes
+48,Dodawanie dni świątecznych do kalendarza,https://support.mozilla.org/pl/kb/dodawanie-dni-swiatecznych-do-kalendarza,pl,14,14,16,yes
+49,Tworzenie nowego wydarzenia lub zadania,https://support.mozilla.org/pl/kb/tworzenie-nowego-wydarzenia-lub-zadania,pl,12,12,12,yes
+50,Konfigurowanie kalendarza Lightning,https://support.mozilla.org/pl/kb/konfigurowanie-kalendarza-lightning,pl,11,11,11,yes
+51,Tworzenie konta grupy dyskusyjnej,https://support.mozilla.org/pl/kb/tworzenie-konta-grupy-dyskusyjnej,pl,11,11,24,yes
+52,Zapraszanie osób do wydarzenia,https://support.mozilla.org/pl/kb/zapraszanie-osob-do-wydarzenia,pl,10,10,15,yes
+53,Interfejs użytkownika w kalendarzu Lightning,https://support.mozilla.org/pl/kb/interfejs-uzytkownika-w-kalendarzu-lightning,pl,7,7,7,yes
+54,Thunderbird 128 Nebula – najczęściej zadawane pytania,https://support.mozilla.org/pl/kb/thunderbird-128-nebula-faq,pl,5,5,6,yes
+55,Thunderbird na komputery i Thundermail,https://support.mozilla.org/pl/kb/thunderbird-desktop-and-thundermail,pl,5,5,5,yes
+56,Powiadomienia w aplikacji,https://support.mozilla.org/pl/kb/notifications-thunderbird,pl,4,4,4,yes
+57,Thunderbird i Comcast,https://support.mozilla.org/pl/kb/thunderbird-i-comcast,pl,3,3,3,yes
+58,Zmiana daty lub czasu zdarzenia,https://support.mozilla.org/pl/kb/zmiana-daty-lub-czasu-zdarzenia,pl,3,3,3,yes
+59,Thunderbird i AT&T,https://support.mozilla.org/pl/kb/thunderbird-i-att,pl,2,2,2,yes
+60,Niestandardowy OAuth dla zaawansowanych użytkowników,https://support.mozilla.org/pl/kb/custom-oauth-advanced-users,pl,1,1,1,yes
+61,Migracja z Microsoft EWS na Graph – październik 2026,https://support.mozilla.org/pl/kb/microsoft-ews-graph-migration,pl,1,1,2,yes
+62,OAuth2 dla Thunderbirda,https://support.mozilla.org/pl/kb/tb-oauth,pl,1,1,1,yes
+63,Thunderbird i Sympatico,https://support.mozilla.org/pl/kb/thunderbird-i-sympatico,pl,1,1,1,yes
+64,Adresowanie wiadomości e-mail w Thunderbirdzie,https://support.mozilla.org/pl/kb/adresowanie-wiadomosci-email-thunderbird,pl,0,0,0,no
+65,Aktualizacja starej wersji Thunderbirda,https://support.mozilla.org/pl/kb/aktualizacja-starej-wersji-thunderbirda,pl,0,0,0,no
+66,Centrum kont programu Thunderbird,https://support.mozilla.org/pl/kb/centrum-kont-programu-thunderbird,pl,0,0,0,no
+67,Co to jest Mozilla Maintenance Service?,https://support.mozilla.org/pl/kb/co-jest-mozilla-maintenance-service,pl,0,0,0,no
+68,Dezinstalacja Thunderbirda,https://support.mozilla.org/pl/kb/dezinstalacja-thunderbirda,pl,0,0,0,no
+69,Dostosowywanie strony startowej Thunderbirda,https://support.mozilla.org/pl/kb/dostosowywanie-strony-startowej-thunderbirda,pl,0,0,0,no
+70,Edytor ustawień Thunderbirda,https://support.mozilla.org/pl/kb/edytor-ustawien-thunderbird,pl,0,0,0,no
+71,Eksport profilu Thunderbirda,https://support.mozilla.org/pl/kb/eksport-profilu-thunderbird,pl,0,0,0,no
+72,Etykiety wiadomości w Thunderbirdzie,https://support.mozilla.org/pl/kb/etykiety-wiadomosci-w-thunderbirdzie,pl,0,0,0,no
+73,Przesyłanie dużych załączników,https://support.mozilla.org/pl/kb/filelink-duze-zalaczniki-thunderbird,pl,0,0,0,no
+74,Format maildir w Thunderbirdzie,https://support.mozilla.org/pl/kb/format-maildir-w-thunderbirdzie,pl,0,0,0,no
+75,Główne okno Thunderbirda - podstawy,https://support.mozilla.org/pl/kb/glowne-okno-thunderbirda-podstawy,pl,0,0,0,no
+76,Informacje o wydaniach Thunderbirda – nowe i znane problemy,https://support.mozilla.org/pl/kb/informacje-o-wydaniach-thunderbirda-nowe-i-znane-problemy,pl,0,0,0,no
+77,Instalacja dodatków w Thunderbirdzie,https://support.mozilla.org/pl/kb/instalacja-dodatkow-w-thunderbirdzie,pl,0,0,0,no
+78,Instalacja Thunderbirda w systemie Linux,https://support.mozilla.org/pl/kb/instalacja-thunderbirda-w-systemie-linux,pl,0,0,0,no
+79,Instalowanie dodatku Thunderbird Pro w Thunderbirdzie na komputery,https://support.mozilla.org/pl/kb/instalowanie-dodatku-thunderbird-pro-w-thunderbirdzie-na-komputery,pl,0,0,0,no
+80,Jak dostosowywać paski narzędzi,https://support.mozilla.org/pl/kb/jak-dostosowywac-paski-narzedzi,pl,0,0,0,no
+81,Jak odszukać numer wersji Thunderbirda,https://support.mozilla.org/pl/kb/jak-odszukac-numer-wersji-thunderbirda,pl,0,0,0,no
+82,Jak tworzyć i używać list dystrybucyjnych,https://support.mozilla.org/pl/kb/jak-tworzyc-i-uzywac-list-dystrybucyjnych,pl,0,0,0,no
+83,Jak zainstalować motyw i zmienić wygląd Thunderbirda,https://support.mozilla.org/pl/kb/jak-zainstalowac-motyw-i-zmienic-wyglad-thunderbirda,pl,0,0,0,no
+84,Jak zainstalować najnowszą wersję Thunderbirda w systemie Windows XP lub Vista,https://support.mozilla.org/pl/kb/jak-zainstalowac-thunderbirda-w-winxp-vista,pl,0,0,0,no
+85,Jak zainstalować i używać inny słownik w Thunderbirdzie?,https://support.mozilla.org/pl/kb/jak-zainstalowac-uzywac-inny-slownik-thunderbird,pl,0,0,0,no
+86,Jak zmienić układ paneli Thunderbirda,https://support.mozilla.org/pl/kb/jak-zmienic-uklad-paneli-thunderbirda,pl,0,0,0,no
+87,Jak zrobić zrzut ekranu ilustrujący mój problem?,https://support.mozilla.org/pl/kb/jak-zrobic-zrzut-ekranu-ilustrujacy-moj-problem,pl,0,0,0,no
+88,Kanał Release Thunderbirda,https://support.mozilla.org/pl/kb/kanal-release-thunderbirda,pl,0,0,0,no
+89,Kanał Thunderbird Daily,https://support.mozilla.org/pl/kb/kanal-thunderbird-daily,pl,0,0,0,no
+90,Klucze OpenPGP mogą być autentyczne lub podrobione,https://support.mozilla.org/pl/kb/klucze-openpgp-moga-byc-autentyczne-lub-podrobione,pl,0,0,0,no
+91,Konfiguracja konta e-mail do korzystania z szyfrowania „end-to-end”,https://support.mozilla.org/pl/kb/konfiguracja-konta-e-mail-szyfrowanie-e2ee,pl,0,0,0,no
+92,Koniec wsparcia Thunderbirda dla systemów Windows XP i Vista,https://support.mozilla.org/pl/kb/koniec-wsparcia-thunderbirda-dla-systemow-windows-xp-vista,pl,0,0,0,no
+93,"Menedżer haseł - jak zapisywać, kasować i zmieniać hasła w Thunderbirdzie",https://support.mozilla.org/pl/kb/menedzer-hasel-jak-zapisywac-kasowac-i-zmieniac-hasla-thunderbird,pl,0,0,0,no
+94,Menedżer profili Thunderbirda - tworzenie i usuwanie profili,https://support.mozilla.org/pl/kb/menedzer-profili-thunderbirda,pl,0,0,0,no
+95,Narzędzie zgłaszania awarii Thunderbirda,https://support.mozilla.org/pl/kb/narzedzie-zglaszania-awarii-tb,pl,0,0,0,no
+96,Nie można odinstalować dodatków (rozszerzeń ani motywów),https://support.mozilla.org/pl/kb/nie-mozna-odinstalowac-dodatkow-thunderbird,pl,0,0,0,no
+97,Nie można uruchomić Thunderbirda ze starym profilem po cofnięciu wersji,https://support.mozilla.org/pl/kb/nie-mozna-uruchomic-thunderbirda-po-cofnieciu-wersji,pl,0,0,0,no
+98,Nie można usunąć wiadomości,https://support.mozilla.org/pl/kb/nie-mozna-usunac-wiadomosci,pl,0,0,0,no
+99,Nie można wysyłać wiadomości,https://support.mozilla.org/pl/kb/nie-mozna-wysylac-wiadomosci-thunderbird,pl,0,0,0,no
+100,Niestandardowa instalacja Thunderbirda na Windows,https://support.mozilla.org/pl/kb/niestandardowa-instalacja-thunderbird-windows,pl,0,0,0,no
+101,Niestandardowe ustawienia OAuth dla użytkowników końcowych,https://support.mozilla.org/pl/kb/niestandardowe-oauth-dla-uzytkownikow-koncowych,pl,0,0,0,no
+102,Nowości w Thunderbirdzie 115 Supernova,https://support.mozilla.org/pl/kb/nowosci-thunderbird-115-supernova,pl,0,0,0,no
+103,Nowości w Thunderbird 128 Nebula,https://support.mozilla.org/pl/kb/nowosci-thunderbird-128-nebula,pl,0,0,0,no
+104,Nowości w Thunderbird 102,https://support.mozilla.org/pl/kb/nowosci-w-thunderbird-102,pl,0,0,0,no
+105,Nowości w Thunderbirdzie na komputery stacjonarne,https://support.mozilla.org/pl/kb/nowosci-w-thunderbirdzie-na-komputery-stacjonarne,pl,0,0,0,no
+106,Ochrona haseł Thunderbirda za pomocą hasła głównego,https://support.mozilla.org/pl/kb/ochrona-hasel-thunderbirda-za-pomoca-hasla-glownego,pl,0,0,0,no
+107,Jak odzyskać dane utracone po aktualizacji Thunderbirda,https://support.mozilla.org/pl/kb/odzyskanie-utraconych-danych-aktualizacja-thunderbird,pl,0,0,0,no
+108,OpenPGP w Thunderbirdzie - HOWTO i FAQ,https://support.mozilla.org/pl/kb/openpgp-w-thunderbirdzie-howto-i-faq,pl,0,0,0,no
+109,Osobne profile dla każdej instalacji Thunderbirda,https://support.mozilla.org/pl/kb/osobne-profile-dla-kazdej-instalacji-thunderbirda,pl,0,0,0,no
+110,"Panel Bezpieczeństwo w ustawieniach Thunderbirda - Niechciana poczta, Fałszywe wiadomości, Ochrona antywirusowa, Hasła",https://support.mozilla.org/pl/kb/panel-bezpieczenstwo-w-ustawieniach-thunderbirda,pl,0,0,0,no
+111,Panel Prywatność - zdalna zawartość i ustawienia ciasteczek w Thunderbirdzie,https://support.mozilla.org/pl/kb/panel-prywatnosc-ustawienia-thunderbird,pl,0,0,0,no
+112,"Panel Wygląd – ustawienia układu, listy wiadomości, widoku wizytówki, widoku tabeli, sortowania i wątków",https://support.mozilla.org/pl/kb/panel-wyglad-uklad-lista-wiadomosci-widok-wizytowek-tabeli,pl,0,0,0,no
+113,"Panel Zaawansowane - ustawienia systemu, sieci, aktualizacji",https://support.mozilla.org/pl/kb/panel-zaawansowane-ustawienia-system-siec-aktualizacja,pl,0,0,0,no
+114,Główne okno Thunderbirda (Supernova i nowsze) - podstawy,https://support.mozilla.org/pl/kb/pierwsze-kroki-glowne-okno-thunderbird-supernova,pl,0,0,0,no
+115,Połączenie wszystkich skrzynek POP w Globalną skrzynkę odbiorczą,https://support.mozilla.org/pl/kb/polaczenie-wszystkich-skrzynek-pop-globalna-skrzynka-odbiorcza,pl,0,0,0,no
+116,Popularne źródła pobierania Thunderbirda,https://support.mozilla.org/pl/kb/popularne-zrodla-pobierania-thunderbirda,pl,0,0,0,no
+117,Porządkowanie folderów - potencjalne komplikacje,https://support.mozilla.org/pl/kb/porzadkowanie-folderow-potencjalne-komplikacje,pl,0,0,0,no
+118,Powiadomienia o nowych wiadomościach,https://support.mozilla.org/pl/kb/powiadomienia-o-nowych-wiadomosciach,pl,0,0,0,no
+119,"Określenie ""Primary Password"" zastępuje ""Master password"" w Thunderbirdzie",https://support.mozilla.org/pl/kb/primary-password-zastepuje-master-password-thunderbird,pl,0,0,0,no
+120,Problemy z instalacją rozszerzeń lub motywów w Thunderbirdzie,https://support.mozilla.org/pl/kb/problemy-z-instalacja-rozszerzen-motywow-thunderbird,pl,0,0,0,no
+121,Problemy z kalendarzem Lightning po aktualizacji Thunderbirda,https://support.mozilla.org/pl/kb/problemy-z-kalendarzem-lightning-po-aktualizacji-thunderbirda,pl,0,0,0,no
+122,Problemy z odbieraniem wiadomości,https://support.mozilla.org/pl/kb/problemy-z-odbieraniem-wiadomosci,pl,0,0,0,no
+123,Profile Thunderbirda,https://support.mozilla.org/pl/kb/profile-thunderbirda,pl,0,0,0,no
+124,Profilowanie wydajności Thunderbirda,https://support.mozilla.org/pl/kb/profilowanie-wydajnosci-thunderbirda,pl,0,0,0,no
+125,Przełączanie widoku panelu folderów,https://support.mozilla.org/pl/kb/przelaczanie-widoku-panelu-folderow,pl,0,0,0,no
+126,Ręczna konfiguracja konta,https://support.mozilla.org/pl/kb/reczna-konfiguracja-konta,pl,0,0,0,no
+127,Różnice pomiędzy IMAP i POP3,https://support.mozilla.org/pl/kb/roznice-pomiedzy-imap-i-pop3,pl,0,0,0,no
+128,Skróty klawiaturowe w Thunderbirdzie,https://support.mozilla.org/pl/kb/skroty-klawiaturowe-thunderbird,pl,0,0,0,no
+129,Skróty klawiaturowe wyszukiwania,https://support.mozilla.org/pl/kb/skroty-klawiaturowe-wyszukiwania-thunderbird,pl,0,0,0,no
+130,Słabo szyfrowane właściwości kluczy OpenPGP mogą być ignorowane,https://support.mozilla.org/pl/kb/slabo-szyfrowane-wlasciwosci-kluczy-openpgp-thunderbird,pl,0,0,0,no
+131,Tabele – tworzenie tabel w wiadomościach,https://support.mozilla.org/pl/kb/tabele-tworzenie-tabel-w-wiadomosciach,pl,0,0,0,no
+132,Niestandardowe ustawienia OAuth dla Thunderbirda,https://support.mozilla.org/pl/kb/tb-niestandardowe-oauth,pl,0,0,0,no
+133,Telemetria w Thunderbirdzie,https://support.mozilla.org/pl/kb/telemetria-thunderbird,pl,0,0,0,no
+134,Thunderbird 115 Supernova - często zadawane pytania,https://support.mozilla.org/pl/kb/thunderbird-115-supernova-faq,pl,0,0,0,no
+135,Thunderbird 78 FAQ,https://support.mozilla.org/pl/kb/thunderbird-78-faq,pl,0,0,0,no
+136,Import ustawień i danych do Thunderbirda dla Androida,https://support.mozilla.org/pl/kb/thunderbird-android-import-ustawien,pl,0,0,0,no
+137,Thunderbird Beta,https://support.mozilla.org/pl/kb/thunderbird-beta,pl,0,0,0,no
+138,Dodatki w Thunderbirdzie – często zadawane pytania,https://support.mozilla.org/pl/kb/thunderbird-dodatki-faq,pl,0,0,0,no
+139,Dodawanie wyszukiwarki do funkcji szukania w internecie,https://support.mozilla.org/pl/kb/thunderbird-dodawanie-wyszukiwarki-do-funkcji-szukania-w-internecie,pl,0,0,0,no
+140,Thunderbird ESR,https://support.mozilla.org/pl/kb/thunderbird-esr,pl,0,0,0,no
+141,Thunderbird i Exchange,https://support.mozilla.org/pl/kb/thunderbird-i-exchange,pl,0,0,0,no
+142,Thunderbird i Logjam,https://support.mozilla.org/pl/kb/thunderbird-i-logjam,pl,0,0,0,no
+143,Importowanie ustawień i danych do Thunderbirda,https://support.mozilla.org/pl/kb/thunderbird-import,pl,0,0,0,no
+144,Thunderbird i klucze aliasu OpenPGP,https://support.mozilla.org/pl/kb/thunderbird-klucze-aliasu-openpgp,pl,0,0,0,no
+145,Konfiguracja konta POP zamiast IMAP,https://support.mozilla.org/pl/kb/thunderbird-konfiguracja-konta-pop-zamiast-imap,pl,0,0,0,no
+146,Konfiguracja czatu Matrix w Thunderbirdzie - FAQ,https://support.mozilla.org/pl/kb/thunderbird-matrix-chat-faq,pl,0,0,0,no
+147,Warunki konieczne do wysłania zaszyfrowanej wiadomości e-mail,https://support.mozilla.org/pl/kb/thunderbird-nie-moze-wyslac-zaszyfrowanej-wiadomosci,pl,0,0,0,no
+148,"Thunderbird nie obsługuje Mac OS X 10.6, 10.7 i 10.8",https://support.mozilla.org/pl/kb/thunderbird-nie-obsluguje-mac-os-x-106-107-i-108,pl,0,0,0,no
+149,Thunderbird nie obsługuje twojego sprzętu,https://support.mozilla.org/pl/kb/thunderbird-nie-obsluguje-twojego-sprzetu,pl,0,0,0,no
+150,Słowniczek typów kont i innych pojęć,https://support.mozilla.org/pl/kb/thunderbird-niektore-pojecia-i-typy-kont,pl,0,0,0,no
+151,Rozwiązanie problemu z otwieraniem programu Thunderbird w systemie macOS z powodu Rosetty,https://support.mozilla.org/pl/kb/thunderbird-rosetta-macos,pl,0,0,0,no
+152,Thunderbird - szukanie w internecie i Open Search,https://support.mozilla.org/pl/kb/thunderbird-szukanie-w-internecie-i-open-search,pl,0,0,0,no
+153,Tworzenie nowych kalendarzy,https://support.mozilla.org/pl/kb/thunderbird-tworzenie-nowych-kalendarzy,pl,0,0,0,no
+154,Thunderbird a uwierzytelnianie za pomocą Microsoft OAuth w 2024 roku,https://support.mozilla.org/pl/kb/thunderbird-uwierzytelnianie-microsoft-oauth,pl,0,0,0,no
+155,Używanie wielu profili,https://support.mozilla.org/pl/kb/thunderbird-uzywanie-wielu-profili,pl,0,0,0,no
+156,Zakazane katalogi,https://support.mozilla.org/pl/kb/thunderbird-zakazane-katalogi,pl,0,0,0,no
+157,Tryb rozwiązywania problemów Thunderbirda,https://support.mozilla.org/pl/kb/tryb-rozwiazywania-problemow-thunderbirda,pl,0,0,0,no
+158,Tworzenie cyklicznego wydarzenia,https://support.mozilla.org/pl/kb/tworzenie-cyklicznego-wydarzenia-thunderbird,pl,0,0,0,no
+159,Tworzenie wątków wiadomości w Thunderbirdzie - grupowanie wiadomości według konwersacji,https://support.mozilla.org/pl/kb/tworzenie-watkow-wiadomosci-thunderbird,pl,0,0,0,no
+160,Ujednolicony pasek narzędzi,https://support.mozilla.org/pl/kb/ujednolicony-pasek-narzedzi-thunderbird,pl,0,0,0,no
+161,Ułatwienia dostępu w Thunderbirdzie,https://support.mozilla.org/pl/kb/ulatwienia-dostepu-thunderbird,pl,0,0,0,no
+162,Unikanie i zgłaszanie oszustw do pomocy technicznej Mozilli,https://support.mozilla.org/pl/kb/unikanie-i-zglaszanie-oszustw-do-pomocy-technicznej-mozilli,pl,0,0,0,no
+163,Uprawnienia dla rozszerzeń Thunderbirda,https://support.mozilla.org/pl/kb/uprawnienia-rozszerzen-thunderbirda,pl,0,0,0,no
+164,Modyfikacje userChrome/userContent nie są wspierane,https://support.mozilla.org/pl/kb/userchrome-usercontent-niewspierane-thunderbird,pl,0,0,0,no
+165,Ustawienia formatów daty i czasu w Thunderbirdzie,https://support.mozilla.org/pl/kb/ustawienia-formatow-daty-czasu-thunderbird,pl,0,0,0,no
+166,Uzyskanie osobistego certyfikatu S/MIME poprzez utworzenie CSR,https://support.mozilla.org/pl/kb/uzyskiwanie=osobistego-certyfikatu-smime,pl,0,0,0,no
+167,Używanie Thunderbirda z kalendarzem Google,https://support.mozilla.org/pl/kb/uzywanie-lightninga-z-kalendarzem-google,pl,0,0,0,no
+168,Weryfikacja paczki instalacyjnej Thunderbirda,https://support.mozilla.org/pl/kb/weryfikacja-paczki-instalacyjnej-thunderbird,pl,0,0,0,no
+169,Włączenie zaproszeń e-mail dla serwerów CalDAV skonfigurowanych do planowania po stronie serwera,https://support.mozilla.org/pl/kb/wlaczenie-zaproszen-e-mail-dla-serwerow-caldav-sko,pl,0,0,0,no
+170,Wprowadzenie do szyfrowania end-to-end w Thunderbirdzie,https://support.mozilla.org/pl/kb/wprowadzenie-do-szyfrowania-end-end-w-thunderbird,pl,0,0,0,no
+171,Wprowadzenie do programu Thunderbird,https://support.mozilla.org/pl/kb/wprowadzenie-thunderbird,pl,0,0,0,no
+172,Kanały wydania Thunderbirda dostępne dla Snap i Flatpak,https://support.mozilla.org/pl/kb/wybor-kanalow-thunderbird-snap-flatpak,pl,0,0,0,no
+173,Wybór kanału wydawniczego Thunderbirda,https://support.mozilla.org/pl/kb/wybor-kanalu-wydawniczego-thunderbirda,pl,0,0,0,no
+174,Wykrywanie oszustw typu „scam”,https://support.mozilla.org/pl/kb/wykrywanie-oszustw-typu-scam,pl,0,0,0,no
+175,Wyświetlanie paska menu i narzędzi w Thunderbirdzie,https://support.mozilla.org/pl/kb/wyswietlanie-paska-menu-narzedzi-w-thunderbirdzie,pl,0,0,0,no
+176,Wysyłanie i odbieranie wiadomości w Thunderbirdzie,https://support.mozilla.org/pl/kb/wysylanie-i-odbieranie-wiadomosci-w-thunderbirdzie,pl,0,0,0,no
+177,Zamykanie do zasobnika systemowego począwszy od Thunderbirda 154,https://support.mozilla.org/pl/kb/zamykanie-do-zasobnika-systemowego-poczawszy-od-wersji-tb-154,pl,0,0,0,no
+178,Zarządzanie aktualizacjami Thunderbirda,https://support.mozilla.org/pl/kb/zarzadzanie-aktualizacjami-thunderbirda,pl,0,0,0,no
+179,Zdalna treść w wiadomościach,https://support.mozilla.org/pl/kb/zdalna-tresc-w-wiadomosciach,pl,0,0,0,no
+180,Zmiana konta POP na IMAP,https://support.mozilla.org/pl/kb/zmiana-konta-pop-na-imap,pl,0,0,0,no

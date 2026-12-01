@@ -1,0 +1,34 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,"Yahoo, AOL, ATT എന്നിവയ്ക്കായുള്ള OAuth2 ഓതന്റിക്കേഷൻ",https://support.mozilla.org/ml/kb/thunderbird-and-yahoo,ml,2,2,2,yes
+2,ഒരു Thunderbird റിലീസ് ചാനൽ എങ്ങനെ തിരഞ്ഞെടുക്കാം,https://support.mozilla.org/ml/kb/choosing-thunderbird-release-channel,ml,1,1,1,yes
+3,ഫോൾഡറുകൾ കോംപാക്ട് ചെയ്യുക,https://support.mozilla.org/ml/kb/compacting-folders,ml,1,1,1,yes
+4,Thunderbird-ൽ എങ്ങനെ മെയിലിംഗ് ലിസ്റ്റുകൾ സൃഷ്ടിക്കുകയും ഉപയോഗിക്കുകയും ചെയ്യാം,https://support.mozilla.org/ml/kb/how-create-and-use-mailing-lists-thunderbird,ml,1,1,1,yes
+5,മാനുവൽ അക്കൗണ്ട് ക്രമീകരണം,https://support.mozilla.org/ml/kb/manual-account-configuration,ml,1,1,1,yes
+6,Thunderbird ബീറ്റ,https://support.mozilla.org/ml/kb/thunderbird-beta,ml,1,1,1,yes
+7,Thunderbird ഡെസ്ക്ടോപ്പിനുള്ള അക്കൗണ്ട് ഹബ്,https://support.mozilla.org/ml/kb/account-hub-thunderbird-desktop,ml,0,0,0,no
+8,അയച്ചയാളെ തടയുന്നു,https://support.mozilla.org/ml/kb/blocking-sender,ml,0,0,0,no
+9,ഫോൾഡറുകൾ ചുരുക്കൽ - സാധ്യതയുള്ള സങ്കീർണ്ണതകൾ,https://support.mozilla.org/ml/kb/compacting-folders-potential-complications,ml,0,0,0,no
+10,കോൺഫിഗ് എഡിറ്റർ,https://support.mozilla.org/ml/kb/config-editor,ml,0,0,0,no
+11,വിദഗ്ദ്ധ ഉപയോക്താക്കൾക്കായുള്ള ഇഷ്‌ടാനുസൃത OAuth,https://support.mozilla.org/ml/kb/custom-oauth-advanced-users,ml,0,0,0,no
+12,ഉപയോക്താക്കൾക്കായുള്ള ഇഷ്ടാനുസൃത OAuth,https://support.mozilla.org/ml/kb/custom-oauth-end-users,ml,0,0,0,no
+13,വലിയ അറ്റാച്ച്മെന്റുകൾക്കുള്ള ഫയൽലിങ്ക്,https://support.mozilla.org/ml/kb/filelink-large-attachments,ml,0,0,0,no
+14,നിങ്ങൾ ഉപയോഗിക്കുന്നത് Thunderbird-ന്റെ ഏത് പതിപ്പാണെന്ന് കണ്ടെത്തുക,https://support.mozilla.org/ml/kb/find-what-version-thunderbird-you-are-using,ml,0,0,0,no
+15,Thunderbird Pro ഉപയോഗിച്ചുതുടങ്ങാം,https://support.mozilla.org/ml/kb/getting-started-thunderbird-pro,ml,0,0,0,no
+16,എന്റെ പ്രശ്നത്തിന്റെ സ്ക്രീൻഷോട്ട് എങ്ങനെ എടുക്കാം?,https://support.mozilla.org/ml/kb/how-do-i-create-screenshot-my-problem,ml,0,0,0,no
+17,ത്രെഡുകൾ അവഗണിക്കുന്നു,https://support.mozilla.org/ml/kb/ignore-threads,ml,0,0,0,no
+18,ലിനക്സിൽ Thunderbird ഇൻസ്റ്റാൾ ചെയ്യുക,https://support.mozilla.org/ml/kb/installing-thunderbird-linux,ml,0,0,0,no
+19,ഒക്ടോബർ 2026-ലെ Microsoft EWS-ൽ നിന്ന് Graph-ലേക്കുള്ള മൈഗ്രേഷൻ,https://support.mozilla.org/ml/kb/microsoft-ews-graph-migration,ml,0,0,0,no
+20,പുതിയ ഇമെയിൽ വിലാസം,https://support.mozilla.org/ml/kb/new-email-address,ml,0,0,0,no
+21,Thunderbird ഡെസ്ക്ടോപ്പിൽ പുതിയത്,https://support.mozilla.org/ml/kb/new-thunderbird-desktop,ml,0,0,0,no
+22,ആപ്പിനുള്ളിലെ അറിയിപ്പുകൾ,https://support.mozilla.org/ml/kb/notifications-thunderbird,ml,0,0,0,no
+23,ഒരു പ്രൈമറി പാസ്സ്‌വേർഡ് ഉപയോഗിച്ച് നിങ്ങളുടെ Thunderbird പാസ്സ്‌വേർഡുകൾ സംരക്ഷിക്കുക,https://support.mozilla.org/ml/kb/protect-your-thunderbird-passwords-primary-password,ml,0,0,0,no
+24,Thunderbird-നായുള്ള ഇഷ്ടാനുസൃത OAuth,https://support.mozilla.org/ml/kb/tb-custom-oauth,ml,0,0,0,no
+25,"Thunderbird-ഉം മൈക്രോസോഫ്റ്റ് പ്രോട്ടോക്കോളുകളും (Exchange, Graph)",https://support.mozilla.org/ml/kb/thunderbird-and-exchange,ml,0,0,0,no
+26,"Thunderbird-ഉം മൈക്രോസോഫ്റ്റ് ഇമെയിലും (Office365, Hotmail, outlook.com, മുതലായവ)",https://support.mozilla.org/ml/kb/thunderbird-and-hotmail,ml,0,0,0,no
+27,Thunderbird for Android-ലേക്ക് ക്രമീകരണങ്ങളും വിവരങ്ങളും ഇറക്കുമതി ചെയ്യുക,https://support.mozilla.org/ml/kb/thunderbird-android-import,ml,0,0,0,no
+28,Thunderbird ഡെയ്‌ലി,https://support.mozilla.org/ml/kb/thunderbird-daily,ml,0,0,0,no
+29,ഡെസ്ക്ടോപ്പിനായുള്ള Thunderbird-ഉം Thundermail-ഉം,https://support.mozilla.org/ml/kb/thunderbird-desktop-and-thundermail,ml,0,0,0,no
+30,Thunderbird റിലീസ്,https://support.mozilla.org/ml/kb/thunderbird-release,ml,0,0,0,no
+31,Thunderbird റിലീസ് നോട്ടുകൾ - പുതിയ സവിശേഷതകളും അറിയപ്പെടുന്ന പ്രശ്നങ്ങളും,https://support.mozilla.org/ml/kb/thunderbird-release-notes-whats-new-and-known-issu,ml,0,0,0,no
+32,ഒരു ആഗോള ഇൻബോക്സ് ഉപയോഗിച്ച് നിങ്ങളുടെ POP ഇമെയിൽ അക്കൗണ്ടുകൾ ഏകീകരിക്കുക,https://support.mozilla.org/ml/kb/unify-your-pop-email-accounts-global-inbox,ml,0,0,0,no
+33,എന്താണ് Mozilla മെയിന്റനൻസ് സർവീസ്?,https://support.mozilla.org/ml/kb/what-mozilla-maintenance-service,ml,0,0,0,no

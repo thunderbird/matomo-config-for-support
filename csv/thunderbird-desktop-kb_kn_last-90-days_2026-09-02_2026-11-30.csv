@@ -1,0 +1,32 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,ಕಳುಹಿಸುವವರನ್ನು ನಿರ್ಬಂಧಿಸುವುದು,https://support.mozilla.org/kn/kb/blocking-sender,kn,2,2,2,yes
+2,Thunderbird ಬೀಟಾ,https://support.mozilla.org/kn/kb/thunderbird-beta,kn,2,2,2,yes
+3,Thunderbird ಬಿಡುಗಡೆ ಚಾನೆಲ್ ಅನ್ನು ಆಯ್ಕೆ ಮಾಡುವುದು ಹೇಗೆ,https://support.mozilla.org/kn/kb/choosing-thunderbird-release-channel,kn,1,1,1,yes
+4,ಕಡತಕೋಶಗಳನ್ನು ಸಂಕ್ಷೇಪಿಸುವುದು - ಸಂಭಾವ್ಯ ತೊಡಕುಗಳು,https://support.mozilla.org/kn/kb/compacting-folders-potential-complications,kn,1,1,1,yes
+5,ಕಾನ್ಫಿಗ್ ಸಂಪಾದಕ,https://support.mozilla.org/kn/kb/config-editor,kn,1,1,1,yes
+6,Thunderbird ನಲ್ಲಿ ಮೇಲಿಂಗ್ ಪಟ್ಟಿಗಳನ್ನು ರಚಿಸುವುದು ಮತ್ತು ಬಳಸುವುದು ಹೇಗೆ,https://support.mozilla.org/kn/kb/how-create-and-use-mailing-lists-thunderbird,kn,1,1,1,yes
+7,ಎಳೆಗಳನ್ನು ನಿರ್ಲಕ್ಷಿಸುವುದು,https://support.mozilla.org/kn/kb/ignore-threads,kn,1,1,1,yes
+8,ಮಾನವೀಯ ಖಾತೆ ಸಂರಚನೆ,https://support.mozilla.org/kn/kb/manual-account-configuration,kn,1,1,1,yes
+9,ಹೊಸ ಇಮೇಲ್ ವಿಳಾಸ,https://support.mozilla.org/kn/kb/new-email-address,kn,1,1,1,yes
+10,Thunderbird for Android ಗೆ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಮತ್ತು ಡೇಟಾವನ್ನು ಆಮದು ಮಾಡಿಕೊಳ್ಳಿ,https://support.mozilla.org/kn/kb/thunderbird-android-import,kn,1,1,1,yes
+11,Thunderbird ಬಿಡುಗಡೆ,https://support.mozilla.org/kn/kb/thunderbird-release,kn,1,1,1,yes
+12,ಜಾಗತಿಕ ಇನ್‌ಬಾಕ್ಸ್‌ನೊಂದಿಗೆ ನಿಮ್ಮ POP ಇಮೇಲ್ ಖಾತೆಗಳನ್ನು ಏಕೀಕರಿಸಿ,https://support.mozilla.org/kn/kb/unify-your-pop-email-accounts-global-inbox,kn,1,1,1,yes
+13,Thunderbird ಡೆಸ್ಕ್‌ಟಾಪ್‌ಗಾಗಿ ಖಾತೆ ಹಬ್,https://support.mozilla.org/kn/kb/account-hub-thunderbird-desktop,kn,0,0,0,no
+14,ಕಡತಕೋಶಗಳನ್ನು ಕಿರಿದಾಗಿಸುವುದು,https://support.mozilla.org/kn/kb/compacting-folders,kn,0,0,0,no
+15,ಪ್ರೌಢ ಬಳಕೆದಾರರಿಗಾಗಿ ಕಸ್ಟಮ್ OAuth,https://support.mozilla.org/kn/kb/custom-oauth-advanced-users,kn,0,0,0,no
+16,ಅಂತಿಮ ಬಳಕೆದಾರರಿಗಾಗಿ ಕಸ್ಟಮ್ OAuth,https://support.mozilla.org/kn/kb/custom-oauth-end-users,kn,0,0,0,no
+17,ದೊಡ್ಡ ಲಗತ್ತುಗಳಿಗಾಗಿ Filelink,https://support.mozilla.org/kn/kb/filelink-large-attachments,kn,0,0,0,no
+18,ನೀವು ಬಳಸುತ್ತಿರುವ Thunderbird ನ ಆವೃತ್ತಿ ಯಾವುದು ಎಂದು ತಿಳಿಯಿರಿ,https://support.mozilla.org/kn/kb/find-what-version-thunderbird-you-are-using,kn,0,0,0,no
+19,Thunderbird Pro ನೊಂದಿಗೆ ಪ್ರಾರಂಭಿಸುವುದು,https://support.mozilla.org/kn/kb/getting-started-thunderbird-pro,kn,0,0,0,no
+20,ನನ್ನ ಸಮಸ್ಯೆಯ ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಅನ್ನು ನಾನು ಹೇಗೆ ರಚಿಸುವುದು?,https://support.mozilla.org/kn/kb/how-do-i-create-screenshot-my-problem,kn,0,0,0,no
+21,Microsoft EWS ನಿಂದ Graph ಗೆ ವಲಸೆ ಅಕ್ಟೋಬರ್ 2026,https://support.mozilla.org/kn/kb/microsoft-ews-graph-migration,kn,0,0,0,no
+22,Thunderbird ಡೆಸ್ಕ್‌ಟಾಪ್‌ನಲ್ಲಿ ಹೊಸದೇನಿದೆ,https://support.mozilla.org/kn/kb/new-thunderbird-desktop,kn,0,0,0,no
+23,ಆಪ್-ಒಳಗಿನ ಸೂಚನೆಗಳು,https://support.mozilla.org/kn/kb/notifications-thunderbird,kn,0,0,0,no
+24,Thunderbird ಗಾಗಿ ಕಸ್ಟಮ್ OAuth,https://support.mozilla.org/kn/kb/tb-custom-oauth,kn,0,0,0,no
+25,Thunderbird ಮತ್ತು ಮೈಕ್ರೋಸಾಫ್ಟ್ ಪ್ರೋಟೋಕಾಲ್‌ಗಳು (Exchange ಮತ್ತು Graph),https://support.mozilla.org/kn/kb/thunderbird-and-exchange,kn,0,0,0,no
+26,"Thunderbird ಮತ್ತು Microsoft ಇಮೇಲ್ (Office365, Hotmail, outlook.com, ಇತ್ಯಾದಿ)",https://support.mozilla.org/kn/kb/thunderbird-and-hotmail,kn,0,0,0,no
+27,"Yahoo, AOL ಮತ್ತು ATT ಗಾಗಿ OAuth2 ದೃಢೀಕರಣ",https://support.mozilla.org/kn/kb/thunderbird-and-yahoo,kn,0,0,0,no
+28,Thunderbird ಡೈಲಿ,https://support.mozilla.org/kn/kb/thunderbird-daily,kn,0,0,0,no
+29,ಡೆಸ್ಕ್‌ಟಾಪ್‌ಗಾಗಿ Thunderbird ಮತ್ತು Thundermail,https://support.mozilla.org/kn/kb/thunderbird-desktop-and-thundermail,kn,0,0,0,no
+30,Thunderbird ಬಿಡುಗಡೆ ಟಿಪ್ಪಣಿಗಳು - ಹೊಸದೇನಿದೆ ಮತ್ತು ತಿಳಿದಿರುವ ಸಮಸ್ಯೆಗಳು,https://support.mozilla.org/kn/kb/thunderbird-release-notes-whats-new-and-known-issu,kn,0,0,0,no
+31,Mozilla Maintenance Service ಎಂದರೇನು?,https://support.mozilla.org/kn/kb/what-mozilla-maintenance-service,kn,0,0,0,no

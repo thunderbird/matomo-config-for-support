@@ -1,0 +1,74 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,Kanalvalg for Thunderbird Snap og Flatpak,https://support.mozilla.org/da/kb/channel-choices-thunderbird-snap-and-flatpak,da,86,86,88,yes
+2,Sådan vælger du en Thunderbird udgivelseskanal,https://support.mozilla.org/da/kb/choosing-thunderbird-release-channel,da,29,29,36,yes
+3,Luk til systembakke fra og med 154,https://support.mozilla.org/da/kb/close-tray-starting-154,da,20,20,21,yes
+4,Thunderbird-udgivelse,https://support.mozilla.org/da/kb/thunderbird-release,da,14,14,16,yes
+5,Importer indstillinger og data til Thunderbird for Android,https://support.mozilla.org/da/kb/thunderbird-android-import,da,13,13,14,yes
+6,Kom i gang med Thunderbird Pro,https://support.mozilla.org/da/kb/getting-started-thunderbird-pro,da,9,9,9,yes
+7,Thunderbird og Microsoft-protokoller (Exchange og Graph),https://support.mozilla.org/da/kb/thunderbird-and-exchange,da,5,5,5,yes
+8,Nye e-mail-notifikationer i Thunderbird,https://support.mozilla.org/da/kb/new-email-notifications-thunderbird,da,4,4,4,yes
+9,Komprimering af mapper - Mulige komplikationer,https://support.mozilla.org/da/kb/compacting-folders-potential-complications,da,2,2,2,yes
+10,Særskilt profil pr. Thunderbird-installation,https://support.mozilla.org/da/kb/dedicated-profile-thunderbird-installation,da,2,2,2,yes
+11,Brugerdefineret OAuth til Thunderbird,https://support.mozilla.org/da/kb/tb-custom-oauth,da,2,2,4,yes
+12,"OAuth2-autentificering for Yahoo, AOL og ATT",https://support.mozilla.org/da/kb/thunderbird-and-yahoo,da,2,2,2,yes
+13,Thunderbird Beta,https://support.mozilla.org/da/kb/thunderbird-beta,da,2,2,2,yes
+14,Thunderbird Daglig,https://support.mozilla.org/da/kb/thunderbird-daily,da,2,2,3,yes
+15,Kontocenter til Thunderbird Desktop,https://support.mozilla.org/da/kb/account-hub-thunderbird-desktop,da,1,1,1,yes
+16,Brugerdefineret OAuth for avancerede brugere,https://support.mozilla.org/da/kb/custom-oauth-advanced-users,da,1,1,1,yes
+17,Find hvilken version af Thunderbird du bruger,https://support.mozilla.org/da/kb/find-what-version-thunderbird-you-are-using,da,1,1,1,yes
+18,Saml dine POP-mailkonti i en global indbakke,https://support.mozilla.org/da/kb/unify-your-pop-email-accounts-global-inbox,da,1,1,1,yes
+19,"Adgangskodemanager - Husk, slet og ændr gemte adgangskoder i Thunderbird",https://support.mozilla.org/da/kb/adgangskodemanager-husk-slet-og-aendr-gemte-adgangangskoder-i-tb,da,0,0,0,no
+20,Angiv en eller flere modtagere af meddelelsen,https://support.mozilla.org/da/kb/angiv-en-eller-flere-modtagere-af-meddelelsen,da,0,0,0,no
+21,Angiv Thunderbird som standardprogram til mails,https://support.mozilla.org/da/kb/angiv-thunderbird-som-standardprogram-til-mails,da,0,0,0,no
+22,Arkiverede meddelelser,https://support.mozilla.org/da/kb/arkiverede-meddelelser,da,0,0,0,no
+23,Beskyt dine adgangskoder i Thunderbird med en hovedadgangskode,https://support.mozilla.org/da/kb/beskyt-dine-adgangskoder-i-thunderbird-med-en-hove,da,0,0,0,no
+24,Blokér en afsender,https://support.mozilla.org/da/kb/bloker-en-afsender,da,0,0,0,no
+25,Brug af flere profiler i Thunderbird,https://support.mozilla.org/da/kb/brug-af-flere-profiler-i-thunderbird,da,0,0,0,no
+26,Brug af meddelelsesfiltre,https://support.mozilla.org/da/kb/brug-af-meddelelsesfiltre,da,0,0,0,no
+27,Brugerdefineret OAuth for slutbrugere,https://support.mozilla.org/da/kb/custom-oauth-end-users,da,0,0,0,no
+28,Digital signatur og kryptering,https://support.mozilla.org/da/kb/digital-signatur-og-kryptering,da,0,0,0,no
+29,Eksternt indhold i meddelelser,https://support.mozilla.org/da/kb/eksternt-indhold-i-meddelelser,da,0,0,0,no
+30,Filelink til store vedhæftede filer,https://support.mozilla.org/da/kb/filelink-til-store-vedhaeftede-filer,da,0,0,0,no
+31,Flyt Thunderbird-data til en ny computer,https://support.mozilla.org/da/kb/flyt-thunderbird-data-til-en-ny-computer,da,0,0,0,no
+32,Hvad er den vedhæftede fil winmail.dat?,https://support.mozilla.org/da/kb/hvad-er-den-vedhaeftede-fil-winmaildat,da,0,0,0,no
+33,Hvad er Mozilla vedligeholdelsesservice?,https://support.mozilla.org/da/kb/hvad-er-mozilla-vedligeholdelsesservice,da,0,0,0,no
+34,Hvis links i meddelelser ikke virker,https://support.mozilla.org/da/kb/hvis-links-i-meddelelser-ikke-virker,da,0,0,0,no
+35,Hvordan tager jeg et skærmbillede af mit problem?,https://support.mozilla.org/da/kb/hvordan-tager-jeg-et-skaermbillede-af-mit-problem,da,0,0,0,no
+36,Ignorer tråde,https://support.mozilla.org/da/kb/ignorer-traade,da,0,0,0,no
+37,Installér Thunderbird i Windows,https://support.mozilla.org/da/kb/installer-thunderbird-i-windows,da,0,0,0,no
+38,Installér Thunderbird på en Mac,https://support.mozilla.org/da/kb/installer-thunderbird-paa-en-mac,da,0,0,0,no
+39,Jeg kan ikke installere tilføjelser i Thunderbird,https://support.mozilla.org/da/kb/jeg-kan-ikke-installere-tilfoejelser-i-thunderbird,da,0,0,0,no
+40,Kan ikke modtage meddelelser,https://support.mozilla.org/da/kb/kan-ikke-modtage-meddelelser,da,0,0,0,no
+41,Kan ikke sende meddelelser,https://support.mozilla.org/da/kb/kan-ikke-sende-meddelelser,da,0,0,0,no
+42,Kan ikke slette meddelelser,https://support.mozilla.org/da/kb/kan-ikke-slette-meddelelser,da,0,0,0,no
+43,Konfigurationseditor,https://support.mozilla.org/da/kb/konfigurationseditor,da,0,0,0,no
+44,Manuel konfiguration af konto,https://support.mozilla.org/da/kb/manuel-konfiguration-af-konto,da,0,0,0,no
+45,Microsoft EWS til Graph-migrering oktober 2026,https://support.mozilla.org/da/kb/microsoft-ews-graph-migration,da,0,0,0,no
+46,Microsoft OAuth-autentificering og Thunderbird i 2026,https://support.mozilla.org/da/kb/microsoft-oauth-authentication-and-thunderbird-202,da,0,0,0,no
+47,Nyt i Thunderbird Desktop,https://support.mozilla.org/da/kb/new-thunderbird-desktop,da,0,0,0,no
+48,Notifikationer i appen,https://support.mozilla.org/da/kb/notifications-thunderbird,da,0,0,0,no
+49,Ny mailadresse,https://support.mozilla.org/da/kb/ny-mailadresse,da,0,0,0,no
+50,Opdatering af Thunderbird,https://support.mozilla.org/da/kb/opdatering-af-thunderbird,da,0,0,0,no
+51,Opret og brug mailinglister i Thunderbird,https://support.mozilla.org/da/kb/opret-og-brug-mailinglister-i-thunderbird,da,0,0,0,no
+52,Optimering af mapper,https://support.mozilla.org/da/kb/optimering-af-mapper,da,0,0,0,no
+53,Out of office-besked,https://support.mozilla.org/da/kb/out-office-besked,da,0,0,0,no
+54,Problemer med opdatering af Lightning sammen med Thunderbird,https://support.mozilla.org/da/kb/problemer-med-opdatering-af-kalenderen-lightning,da,0,0,0,no
+55,Profiler i Thunderbird,https://support.mozilla.org/da/kb/profiler-i-thunderbird,da,0,0,0,no
+56,Sådan installerer du Thunderbird på Linux,https://support.mozilla.org/da/kb/saadan-installerer-du-thunderbird-paa-linux,da,0,0,0,no
+57,Send og modtag meddelelser i Thunderbird,https://support.mozilla.org/da/kb/send-og-modtag-meddelelser-i-thunderbird,da,0,0,0,no
+58,Signaturer,https://support.mozilla.org/da/kb/signaturer,da,0,0,0,no
+59,Skift fra en POP- til en IMAP-konto,https://support.mozilla.org/da/kb/skift-fra-en-pop-til-en-imap-konto,da,0,0,0,no
+60,Skift til Thunderbird,https://support.mozilla.org/da/kb/skift-til-thunderbird,da,0,0,0,no
+61,Synkronisering med IMAP,https://support.mozilla.org/da/kb/synkronisering-med-imap,da,0,0,0,no
+62,Tastaturgenveje i Thunderbird,https://support.mozilla.org/da/kb/tastaturgenveje-i-thunderbird,da,0,0,0,no
+63,Tastaturgenveje til søgninger,https://support.mozilla.org/da/kb/tastaturgenveje-til-soegninger,da,0,0,0,no
+64,OAuth2 for Thunderbird,https://support.mozilla.org/da/kb/tb-oauth,da,0,0,0,no
+65,Thunderbird til computer og Thundermail,https://support.mozilla.org/da/kb/thunderbird-computer-og-thundermail,da,0,0,0,no
+66,Thunderbird i fejlsøgnings-tilstand,https://support.mozilla.org/da/kb/thunderbird-i-fejlsoegnings-tilstand,da,0,0,0,no
+67,Thunderbird-nedbrud,https://support.mozilla.org/da/kb/thunderbird-nedbrud,da,0,0,0,no
+68,Thunderbird og Gmail,https://support.mozilla.org/da/kb/thunderbird-og-gmail,da,0,0,0,no
+69,Udgivelsesnoter til Thunderbird - Nyheder og kendte problemer,https://support.mozilla.org/da/kb/thunderbird-release-notes-whats-new-and-known-issu,da,0,0,0,no
+70,"Løs problemet med Thunderbird, der ikke åbner på macOS på grund af Rosetta",https://support.mozilla.org/da/kb/thunderbird-rosetta-macos,da,0,0,0,no
+71,Thunderbird sammen med Hotmail,https://support.mozilla.org/da/kb/thunderbird-sammen-med-hotmail,da,0,0,0,no
+72,Thunderbirds spamfilter,https://support.mozilla.org/da/kb/thunderbirds-spamfilter,da,0,0,0,no
+73,Vis menuer og værktøjslinjer i Thunderbird,https://support.mozilla.org/da/kb/vis-menuer-og-vaerktojslinjer-i-thunderbird,da,0,0,0,no

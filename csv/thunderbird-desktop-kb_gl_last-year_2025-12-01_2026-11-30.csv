@@ -1,0 +1,33 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,Filelink para anexos grandes,https://support.mozilla.org/gl/kb/filelink-large-attachments,gl,44,44,49,yes
+2,Compactar cartafoles,https://support.mozilla.org/gl/kb/compacting-folders,gl,7,7,7,yes
+3,Novo enderezo de correo electrónico,https://support.mozilla.org/gl/kb/new-email-address,gl,3,3,3,yes
+4,Editor de configuración,https://support.mozilla.org/gl/kb/config-editor,gl,2,2,2,yes
+5,Instalar Thunderbird en Linux,https://support.mozilla.org/gl/kb/installing-thunderbird-linux,gl,2,2,2,yes
+6,Configuración manual da conta,https://support.mozilla.org/gl/kb/manual-account-configuration,gl,2,2,2,yes
+7,Bloquear un remitente,https://support.mozilla.org/gl/kb/blocking-sender,gl,1,1,1,yes
+8,OAuth personalizado para Thunderbird,https://support.mozilla.org/gl/kb/tb-custom-oauth,gl,1,1,1,yes
+9,"Autenticación OAuth2 para Yahoo, AOL e ATT",https://support.mozilla.org/gl/kb/thunderbird-and-yahoo,gl,1,1,1,yes
+10,Centro de contas para Thunderbird para escritorio,https://support.mozilla.org/gl/kb/account-hub-thunderbird-desktop,gl,0,0,0,no
+11,Como seleccionar unha canle de lanzamento de Thunderbird,https://support.mozilla.org/gl/kb/choosing-thunderbird-release-channel,gl,0,0,0,no
+12,Compactación de cartafoles - Posibles complicacións,https://support.mozilla.org/gl/kb/compacting-folders-potential-complications,gl,0,0,0,no
+13,OAuth personalizado para usuarios avanzados,https://support.mozilla.org/gl/kb/custom-oauth-advanced-users,gl,0,0,0,no
+14,OAuth personalizado para usuarios finais,https://support.mozilla.org/gl/kb/custom-oauth-end-users,gl,0,0,0,no
+15,Descubre que versión de Thunderbird estás a usar,https://support.mozilla.org/gl/kb/find-what-version-thunderbird-you-are-using,gl,0,0,0,no
+16,Comezar con Thunderbird Pro,https://support.mozilla.org/gl/kb/getting-started-thunderbird-pro,gl,0,0,0,no
+17,Como crear e usar listas de correo en Thunderbird,https://support.mozilla.org/gl/kb/how-create-and-use-mailing-lists-thunderbird,gl,0,0,0,no
+18,Como fago unha captura de pantalla do meu problema?,https://support.mozilla.org/gl/kb/how-do-i-create-screenshot-my-problem,gl,0,0,0,no
+19,Ignorar fíos de conversa,https://support.mozilla.org/gl/kb/ignore-threads,gl,0,0,0,no
+20,Migración de Microsoft EWS a Graph en outubro de 2026,https://support.mozilla.org/gl/kb/microsoft-ews-graph-migration,gl,0,0,0,no
+21,Novidades no Thunderbird para computador,https://support.mozilla.org/gl/kb/new-thunderbird-desktop,gl,0,0,0,no
+22,Notificacións na aplicación,https://support.mozilla.org/gl/kb/notifications-thunderbird,gl,0,0,0,no
+23,Thunderbird e protocolos de Microsoft (Exchange e Graph),https://support.mozilla.org/gl/kb/thunderbird-and-exchange,gl,0,0,0,no
+24,"Thunderbird e o correo electrónico de Microsoft (Office365, Hotmail, outlook.com, etc)",https://support.mozilla.org/gl/kb/thunderbird-and-hotmail,gl,0,0,0,no
+25,Importar a configuración e os datos en Thunderbird for Android,https://support.mozilla.org/gl/kb/thunderbird-android-import,gl,0,0,0,no
+26,Thunderbird Beta,https://support.mozilla.org/gl/kb/thunderbird-beta,gl,0,0,0,no
+27,Thunderbird Daily,https://support.mozilla.org/gl/kb/thunderbird-daily,gl,0,0,0,no
+28,Thunderbird para escritorio e Thundermail,https://support.mozilla.org/gl/kb/thunderbird-desktop-and-thundermail,gl,0,0,0,no
+29,Versión de Thunderbird,https://support.mozilla.org/gl/kb/thunderbird-release,gl,0,0,0,no
+30,Notas da versión de Thunderbird - Novidades e problemas coñecidos,https://support.mozilla.org/gl/kb/thunderbird-release-notes-whats-new-and-known-issu,gl,0,0,0,no
+31,Unifique as súas contas de correo POP cunha caixa de entrada global,https://support.mozilla.org/gl/kb/unify-your-pop-email-accounts-global-inbox,gl,0,0,0,no
+32,Que é o servizo de mantemento de Mozilla (Mozilla Maintenance Service)?,https://support.mozilla.org/gl/kb/what-mozilla-maintenance-service,gl,0,0,0,no

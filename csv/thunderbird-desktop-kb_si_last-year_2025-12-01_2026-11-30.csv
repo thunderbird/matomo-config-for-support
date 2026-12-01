@@ -1,0 +1,10 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,වින්‍යාස සංස්කාරකය,https://support.mozilla.org/si/kb/config-editor,si,3,3,3,yes
+2,විශාල ඇමුණුම් සඳහා Filelink,https://support.mozilla.org/si/kb/filelink-large-attachments,si,2,2,2,yes
+3,සංවාද නොසලකන්න,https://support.mozilla.org/si/kb/ignore-threads,si,2,2,2,yes
+4,ගිණුම අතින් හැඩගැසීම,https://support.mozilla.org/si/kb/manual-account-configuration,si,2,2,2,yes
+5,යෙදුම-තුළ දැනුම්දීම්,https://support.mozilla.org/si/kb/notifications-thunderbird,si,2,2,2,yes
+6,Thunderbird සඳහා අභිරුචි OAuth,https://support.mozilla.org/si/kb/tb-custom-oauth,si,2,2,4,yes
+7,නව විද්‍යුත්තැපැල් ලිපිනය,https://support.mozilla.org/si/kb/new-email-address,si,1,1,1,yes
+8,Thunderbird වැඩතලයෙහි නව දෑ,https://support.mozilla.org/si/kb/new-thunderbird-desktop,si,1,1,1,yes
+9,"Thunderbird සහ Microsoft විද්‍යුත් තැපෑල (Office365, Hotmail, outlook.com, ආදිය)",https://support.mozilla.org/si/kb/thunderbird-and-hotmail,si,1,1,1,yes

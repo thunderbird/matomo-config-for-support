@@ -1,0 +1,266 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "gl",
+  "count": 32,
+  "articles": [
+    {
+      "slug": "config-editor",
+      "title": "Editor de configuración",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Novidades no Thunderbird para computador",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "filelink-large-attachments",
+      "title": "Filelink para anexos grandes",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "Ignorar fíos de conversa",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "Notificacións na aplicación",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "OAuth personalizado para Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird e o correo electrónico de Microsoft (Office365, Hotmail, outlook.com, etc)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "thunderbird-and-yahoo",
+      "title": "Autenticación OAuth2 para Yahoo, AOL e ATT",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "find-what-version-thunderbird-you-are-using",
+      "title": "Descubre que versión de Thunderbird estás a usar",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "microsoft-ews-graph-migration",
+      "title": "Migración de Microsoft EWS a Graph en outubro de 2026",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "compacting-folders-potential-complications",
+      "title": "Compactación de cartafoles - Posibles complicacións",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Importar a configuración e os datos en Thunderbird for Android",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "Configuración manual da conta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "unify-your-pop-email-accounts-global-inbox",
+      "title": "Unifique as súas contas de correo POP cunha caixa de entrada global",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "Novo enderezo de correo electrónico",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "thunderbird-and-exchange",
+      "title": "Thunderbird e protocolos de Microsoft (Exchange e Graph)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Comezar con Thunderbird Pro",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "how-create-and-use-mailing-lists-thunderbird",
+      "title": "Como crear e usar listas de correo en Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "compacting-folders",
+      "title": "Compactar cartafoles",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "thunderbird-daily",
+      "title": "Thunderbird Daily",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "thunderbird-beta",
+      "title": "Thunderbird Beta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "thunderbird-release",
+      "title": "Versión de Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "choosing-thunderbird-release-channel",
+      "title": "Como seleccionar unha canle de lanzamento de Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "custom-oauth-advanced-users",
+      "title": "OAuth personalizado para usuarios avanzados",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "custom-oauth-end-users",
+      "title": "OAuth personalizado para usuarios finais",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "account-hub-thunderbird-desktop",
+      "title": "Centro de contas para Thunderbird para escritorio",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "thunderbird-desktop-and-thundermail",
+      "title": "Thunderbird para escritorio e Thundermail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "how-do-i-create-screenshot-my-problem",
+      "title": "Como fago unha captura de pantalla do meu problema?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Notas da versión de Thunderbird - Novidades e problemas coñecidos",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "what-mozilla-maintenance-service",
+      "title": "Que é o servizo de mantemento de Mozilla (Mozilla Maintenance Service)?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "installing-thunderbird-linux",
+      "title": "Instalar Thunderbird en Linux",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "blocking-sender",
+      "title": "Bloquear un remitente",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gl"
+    }
+  ]
+}

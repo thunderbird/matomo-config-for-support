@@ -1,0 +1,35 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,Sažimanje mapa,https://support.mozilla.org/hr/kb/compacting-folders,hr,61,61,70,yes
+2,Filelink za velike privitke,https://support.mozilla.org/hr/kb/filelink-large-attachments,hr,47,47,53,yes
+3,Zanemarivanje rasprava,https://support.mozilla.org/hr/kb/ignore-threads,hr,8,8,8,yes
+4,Blokiranje pošiljatelja,https://support.mozilla.org/hr/kb/blocking-sender,hr,2,1,2,yes
+5,Kako odabrati kanal izdanja za Thunderbird,https://support.mozilla.org/hr/kb/choosing-thunderbird-release-channel,hr,1,1,1,yes
+6,Ručno konfiguriranje računa,https://support.mozilla.org/hr/kb/manual-account-configuration,hr,1,1,1,yes
+7,Nova e-mail adresa,https://support.mozilla.org/hr/kb/new-email-address,hr,1,1,1,yes
+8,"Thunderbird i Microsoft e-pošta (Office365, Hotmail, outlook.com, itd.)",https://support.mozilla.org/hr/kb/thunderbird-and-hotmail,hr,1,1,1,yes
+9,Uvoz postavki i podataka u Thunderbird for Android,https://support.mozilla.org/hr/kb/thunderbird-android-import,hr,1,1,1,yes
+10,Centar računa za Thunderbird na računalu,https://support.mozilla.org/hr/kb/account-hub-thunderbird-desktop,hr,0,0,0,no
+11,Sažimanje mapa - Moguće komplikacije,https://support.mozilla.org/hr/kb/compacting-folders-potential-complications,hr,0,0,0,no
+12,Uređivač konfiguracije,https://support.mozilla.org/hr/kb/config-editor,hr,0,0,0,no
+13,Prilagođeni OAuth za napredne korisnike,https://support.mozilla.org/hr/kb/custom-oauth-advanced-users,hr,0,0,0,no
+14,Prilagođeni OAuth za krajnje korisnike,https://support.mozilla.org/hr/kb/custom-oauth-end-users,hr,0,0,0,no
+15,Saznajte koju verziju Thunderbirda koristite,https://support.mozilla.org/hr/kb/find-what-version-thunderbird-you-are-using,hr,0,0,0,no
+16,Početak rada s Thunderbird Pro,https://support.mozilla.org/hr/kb/getting-started-thunderbird-pro,hr,0,0,0,no
+17,Kako izraditi i koristiti liste primatelja u Thunderbirdu,https://support.mozilla.org/hr/kb/how-create-and-use-mailing-lists-thunderbird,hr,0,0,0,no
+18,Kako izraditi snimku zaslona mog problema?,https://support.mozilla.org/hr/kb/how-do-i-create-screenshot-my-problem,hr,0,0,0,no
+19,Instalirajte Thunderbird na Linux,https://support.mozilla.org/hr/kb/installing-thunderbird-linux,hr,0,0,0,no
+20,Migracija s Microsoft EWS-a na Graph u listopadu 2026.,https://support.mozilla.org/hr/kb/microsoft-ews-graph-migration,hr,0,0,0,no
+21,Microsoftova OAuth autentifikacija i Thunderbird u 2026.,https://support.mozilla.org/hr/kb/microsoft-oauth-authentication-and-thunderbird-202,hr,0,0,0,no
+22,Novo u Thunderbird za desktop računala,https://support.mozilla.org/hr/kb/new-thunderbird-desktop,hr,0,0,0,no
+23,Obavijesti unutar aplikacije,https://support.mozilla.org/hr/kb/notifications-thunderbird,hr,0,0,0,no
+24,Zaštitite svoje Thunderbird lozinke glavnom lozinkom,https://support.mozilla.org/hr/kb/protect-your-thunderbird-passwords-primary-password,hr,0,0,0,no
+25,Prilagođeni OAuth za Thunderbird,https://support.mozilla.org/hr/kb/tb-custom-oauth,hr,0,0,0,no
+26,Thunderbird i Microsoft protokoli (Exchange i Graph),https://support.mozilla.org/hr/kb/thunderbird-and-exchange,hr,0,0,0,no
+27,"OAuth2 autentifikacija za Yahoo, AOL i ATT",https://support.mozilla.org/hr/kb/thunderbird-and-yahoo,hr,0,0,0,no
+28,Thunderbird Beta,https://support.mozilla.org/hr/kb/thunderbird-beta,hr,0,0,0,no
+29,Thunderbird Daily,https://support.mozilla.org/hr/kb/thunderbird-daily,hr,0,0,0,no
+30,Thunderbird za desktop računala i Thundermail,https://support.mozilla.org/hr/kb/thunderbird-desktop-and-thundermail,hr,0,0,0,no
+31,Thunderbird izdanje,https://support.mozilla.org/hr/kb/thunderbird-release,hr,0,0,0,no
+32,Thunderbird napomene o izdanju - Što je novo i poznati problemi,https://support.mozilla.org/hr/kb/thunderbird-release-notes-whats-new-and-known-issu,hr,0,0,0,no
+33,Objedinite svoje POP račune e-pošte pomoću zajedničkog ulaznog spremnika,https://support.mozilla.org/hr/kb/unify-your-pop-email-accounts-global-inbox,hr,0,0,0,no
+34,Što je Mozilla Maintenance Service?,https://support.mozilla.org/hr/kb/what-mozilla-maintenance-service,hr,0,0,0,no

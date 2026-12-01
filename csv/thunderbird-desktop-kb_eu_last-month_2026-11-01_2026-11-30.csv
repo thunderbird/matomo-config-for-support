@@ -1,0 +1,33 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,Karpetak trinkotzea,https://support.mozilla.org/eu/kb/compacting-folders,eu,8,8,8,yes
+2,Filelink eranskin handietarako,https://support.mozilla.org/eu/kb/filelink-large-attachments,eu,8,8,9,yes
+3,Bidaltzaile bat blokeatzea,https://support.mozilla.org/eu/kb/blocking-sender,eu,1,1,1,yes
+4,Instalatu Thunderbird Linuxen,https://support.mozilla.org/eu/kb/installing-thunderbird-linux,eu,1,1,1,yes
+5,Helbide elektroniko berria,https://support.mozilla.org/eu/kb/new-email-address,eu,1,1,1,yes
+6,Aplikazio barneko jakinarazpenak,https://support.mozilla.org/eu/kb/notifications-thunderbird,eu,1,1,1,yes
+7,Mahaigaineko Thunderbirden kontuen gunea,https://support.mozilla.org/eu/kb/account-hub-thunderbird-desktop,eu,0,0,0,no
+8,Nola hautatu Thunderbird-en argitalpen-kanal bat,https://support.mozilla.org/eu/kb/choosing-thunderbird-release-channel,eu,0,0,0,no
+9,Karpetak trinkotzea - Balizko arazoak,https://support.mozilla.org/eu/kb/compacting-folders-potential-complications,eu,0,0,0,no
+10,Konfigurazio-editorea,https://support.mozilla.org/eu/kb/config-editor,eu,0,0,0,no
+11,OAuth pertsonalizatua erabiltzaile aurreratuentzat,https://support.mozilla.org/eu/kb/custom-oauth-advanced-users,eu,0,0,0,no
+12,OAuth pertsonalizatua azken erabiltzaileentzat,https://support.mozilla.org/eu/kb/custom-oauth-end-users,eu,0,0,0,no
+13,Aurkitu darabilzun Thunderbird bertsioa zein den,https://support.mozilla.org/eu/kb/find-what-version-thunderbird-you-are-using,eu,0,0,0,no
+14,Thunderbird Pro-rekin lehen urratsak,https://support.mozilla.org/eu/kb/getting-started-thunderbird-pro,eu,0,0,0,no
+15,Nola sortu eta erabili posta-zerrendak Thunderbird-en,https://support.mozilla.org/eu/kb/how-create-and-use-mailing-lists-thunderbird,eu,0,0,0,no
+16,Nola sortu nire arazoaren pantaila-argazki bat?,https://support.mozilla.org/eu/kb/how-do-i-create-screenshot-my-problem,eu,0,0,0,no
+17,Hariak ezikusiarena egitea,https://support.mozilla.org/eu/kb/ignore-threads,eu,0,0,0,no
+18,Kontuaren eskuzko konfigurazioa,https://support.mozilla.org/eu/kb/manual-account-configuration,eu,0,0,0,no
+19,Microsoft EWS-tik Graph-era migrazioa (2026ko urria),https://support.mozilla.org/eu/kb/microsoft-ews-graph-migration,eu,0,0,0,no
+20,Thunderbird mahaigainerako bertsioan berria,https://support.mozilla.org/eu/kb/new-thunderbird-desktop,eu,0,0,0,no
+21,OAuth pertsonalizatua Thunderbird-erako,https://support.mozilla.org/eu/kb/tb-custom-oauth,eu,0,0,0,no
+22,Thunderbird eta Microsoft protokoloak (Exchange eta Graph),https://support.mozilla.org/eu/kb/thunderbird-and-exchange,eu,0,0,0,no
+23,"Thunderbird eta Microsoft posta elektronikoa (Office365, Hotmail, outlook.com, etab.)",https://support.mozilla.org/eu/kb/thunderbird-and-hotmail,eu,0,0,0,no
+24,"Yahoo, AOL eta ATT kontuetarako OAuth2 autentifikazioa",https://support.mozilla.org/eu/kb/thunderbird-and-yahoo,eu,0,0,0,no
+25,Inportatu ezarpenak eta datuak Thunderbird for Android-era,https://support.mozilla.org/eu/kb/thunderbird-android-import,eu,0,0,0,no
+26,Thunderbird Beta,https://support.mozilla.org/eu/kb/thunderbird-beta,eu,0,0,0,no
+27,Thunderbird Daily,https://support.mozilla.org/eu/kb/thunderbird-daily,eu,0,0,0,no
+28,Mahaigainerako Thunderbird eta Thundermail,https://support.mozilla.org/eu/kb/thunderbird-desktop-and-thundermail,eu,0,0,0,no
+29,Thunderbird-en bertsio egonkorra,https://support.mozilla.org/eu/kb/thunderbird-release,eu,0,0,0,no
+30,Thunderbird bertsio-oharrak - Zer berri eta arazo ezagunak,https://support.mozilla.org/eu/kb/thunderbird-release-notes-whats-new-and-known-issu,eu,0,0,0,no
+31,Batu zure POP posta-kontuak sarrera-ontzi orokor batekin,https://support.mozilla.org/eu/kb/unify-your-pop-email-accounts-global-inbox,eu,0,0,0,no
+32,Zer da Mozilla Maintenance Service?,https://support.mozilla.org/eu/kb/what-mozilla-maintenance-service,eu,0,0,0,no

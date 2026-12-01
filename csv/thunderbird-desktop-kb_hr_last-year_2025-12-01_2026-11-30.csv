@@ -1,0 +1,35 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,Filelink za velike privitke,https://support.mozilla.org/hr/kb/filelink-large-attachments,hr,533,533,664,yes
+2,Sažimanje mapa,https://support.mozilla.org/hr/kb/compacting-folders,hr,307,306,343,yes
+3,Nova e-mail adresa,https://support.mozilla.org/hr/kb/new-email-address,hr,80,80,84,yes
+4,Zanemarivanje rasprava,https://support.mozilla.org/hr/kb/ignore-threads,hr,36,36,38,yes
+5,Ručno konfiguriranje računa,https://support.mozilla.org/hr/kb/manual-account-configuration,hr,30,30,36,yes
+6,Uvoz postavki i podataka u Thunderbird for Android,https://support.mozilla.org/hr/kb/thunderbird-android-import,hr,21,21,21,yes
+7,Blokiranje pošiljatelja,https://support.mozilla.org/hr/kb/blocking-sender,hr,10,6,11,yes
+8,Zaštitite svoje Thunderbird lozinke glavnom lozinkom,https://support.mozilla.org/hr/kb/protect-your-thunderbird-passwords-primary-password,hr,8,7,8,yes
+9,Thunderbird izdanje,https://support.mozilla.org/hr/kb/thunderbird-release,hr,8,8,8,yes
+10,Thunderbird i Microsoft protokoli (Exchange i Graph),https://support.mozilla.org/hr/kb/thunderbird-and-exchange,hr,6,6,6,yes
+11,Kako odabrati kanal izdanja za Thunderbird,https://support.mozilla.org/hr/kb/choosing-thunderbird-release-channel,hr,5,5,8,yes
+12,Prilagođeni OAuth za Thunderbird,https://support.mozilla.org/hr/kb/tb-custom-oauth,hr,5,5,5,yes
+13,"Thunderbird i Microsoft e-pošta (Office365, Hotmail, outlook.com, itd.)",https://support.mozilla.org/hr/kb/thunderbird-and-hotmail,hr,4,4,4,yes
+14,Sažimanje mapa - Moguće komplikacije,https://support.mozilla.org/hr/kb/compacting-folders-potential-complications,hr,3,3,3,yes
+15,Uređivač konfiguracije,https://support.mozilla.org/hr/kb/config-editor,hr,3,3,3,yes
+16,Instalirajte Thunderbird na Linux,https://support.mozilla.org/hr/kb/installing-thunderbird-linux,hr,3,3,3,yes
+17,Thunderbird Beta,https://support.mozilla.org/hr/kb/thunderbird-beta,hr,3,3,3,yes
+18,Thunderbird za desktop računala i Thundermail,https://support.mozilla.org/hr/kb/thunderbird-desktop-and-thundermail,hr,2,2,2,yes
+19,Centar računa za Thunderbird na računalu,https://support.mozilla.org/hr/kb/account-hub-thunderbird-desktop,hr,1,1,1,yes
+20,Početak rada s Thunderbird Pro,https://support.mozilla.org/hr/kb/getting-started-thunderbird-pro,hr,1,1,1,yes
+21,Kako izraditi i koristiti liste primatelja u Thunderbirdu,https://support.mozilla.org/hr/kb/how-create-and-use-mailing-lists-thunderbird,hr,1,1,1,yes
+22,Migracija s Microsoft EWS-a na Graph u listopadu 2026.,https://support.mozilla.org/hr/kb/microsoft-ews-graph-migration,hr,1,1,3,yes
+23,Microsoftova OAuth autentifikacija i Thunderbird u 2026.,https://support.mozilla.org/hr/kb/microsoft-oauth-authentication-and-thunderbird-202,hr,1,1,1,yes
+24,Novo u Thunderbird za desktop računala,https://support.mozilla.org/hr/kb/new-thunderbird-desktop,hr,1,1,1,yes
+25,"OAuth2 autentifikacija za Yahoo, AOL i ATT",https://support.mozilla.org/hr/kb/thunderbird-and-yahoo,hr,1,1,1,yes
+26,Thunderbird Daily,https://support.mozilla.org/hr/kb/thunderbird-daily,hr,1,1,1,yes
+27,Objedinite svoje POP račune e-pošte pomoću zajedničkog ulaznog spremnika,https://support.mozilla.org/hr/kb/unify-your-pop-email-accounts-global-inbox,hr,1,1,1,yes
+28,Prilagođeni OAuth za napredne korisnike,https://support.mozilla.org/hr/kb/custom-oauth-advanced-users,hr,0,0,0,no
+29,Prilagođeni OAuth za krajnje korisnike,https://support.mozilla.org/hr/kb/custom-oauth-end-users,hr,0,0,0,no
+30,Saznajte koju verziju Thunderbirda koristite,https://support.mozilla.org/hr/kb/find-what-version-thunderbird-you-are-using,hr,0,0,0,no
+31,Kako izraditi snimku zaslona mog problema?,https://support.mozilla.org/hr/kb/how-do-i-create-screenshot-my-problem,hr,0,0,0,no
+32,Obavijesti unutar aplikacije,https://support.mozilla.org/hr/kb/notifications-thunderbird,hr,0,0,0,no
+33,Thunderbird napomene o izdanju - Što je novo i poznati problemi,https://support.mozilla.org/hr/kb/thunderbird-release-notes-whats-new-and-known-issu,hr,0,0,0,no
+34,Što je Mozilla Maintenance Service?,https://support.mozilla.org/hr/kb/what-mozilla-maintenance-service,hr,0,0,0,no

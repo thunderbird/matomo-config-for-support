@@ -1,0 +1,98 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "ar",
+  "count": 11,
+  "articles": [
+    {
+      "slug": "تجنب-وقدم-تقرير-بعمليات-الاحتيال-بالدعم-التقني-لموزيلا",
+      "title": "تجنب وقدم تقرير بعمليات الاحتيال بالدعم التقني لموزيلا",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ar"
+    },
+    {
+      "slug": "كيف يمكنني إنشاء لقطة شاشة لمشكلتي؟",
+      "title": "كيف يمكنني إنشاء لقطة شاشة لمشكلتي؟",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ar"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird وبريد مايكروسوفت الإلكتروني (Office365، وHotmail، وoutlook.com، إلخ)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ar"
+    },
+    {
+      "slug": "config-editor",
+      "title": "محرّر الإعدادات",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ar"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "الجديد في Thunderbird لسطح المكتب",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ar"
+    },
+    {
+      "slug": "filelink-large-attachments",
+      "title": "Filelink للمرفقات الكبيرة",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ar"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "الإشعارات داخل التطبيق",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ar"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "تجاهل سلاسل الرسائل",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ar"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "OAuth مخصص لبرنامج Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ar"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "الإعداد اليدوي للحساب",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ar"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "عنوان بريد إلكتروني جديد",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ar"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,Nytt i Thunderbird Desktop,https://support.mozilla.org/no/kb/new-thunderbird-desktop,no,8,8,8,yes
+2,Ignorere tråder,https://support.mozilla.org/no/kb/ignore-threads,no,7,7,7,yes
+3,Konfigurasjonsredigering,https://support.mozilla.org/no/kb/config-editor,no,2,2,2,yes
+4,"Thunderbird og Microsoft-e-post (Office365, Hotmail, outlook.com osv.)",https://support.mozilla.org/no/kb/thunderbird-and-hotmail,no,2,2,2,yes
+5,Manuell kontokonfigurasjon,https://support.mozilla.org/no/kb/manual-account-configuration,no,1,1,1,yes
+6,Egendefinert OAuth for Thunderbird,https://support.mozilla.org/no/kb/tb-custom-oauth,no,1,1,1,yes
+7,Arkiverte meldinger,https://support.mozilla.org/no/kb/arkiverte-meldinger,no,0,0,0,no
+8,Bruk av identiteter,https://support.mozilla.org/no/kb/bruk-av-identiteter,no,0,0,0,no
+9,Fillenke for store vedlegg,https://support.mozilla.org/no/kb/fillenke-store-vedlegg,no,0,0,0,no
+10,Forskjellen mellom IMAP og POP3,https://support.mozilla.org/no/kb/forskjellen-mellom-imap-og-pop3,no,0,0,0,no
+11,Hvordan lage og bruke kontaktlister i Thunderbird,https://support.mozilla.org/no/kb/hvordan-lage-og-bruke-kontaktlister-i-thunderbird,no,0,0,0,no
+12,Hvordan tar jeg et skjermbilde av problemet mitt?,https://support.mozilla.org/no/kb/hvordan-tar-jeg-et-skjermbilde-av-problemet-mitt,no,0,0,0,no
+13,installere og bruke en annen ordbok,https://support.mozilla.org/no/kb/installere-og-bruke-en-annen-ordbok,no,0,0,0,no
+14,Ny e-postadresse,https://support.mozilla.org/no/kb/new-email-address,no,0,0,0,no
+15,Varsler i appen,https://support.mozilla.org/no/kb/notifications-thunderbird,no,0,0,0,no
+16,Ordliste med beskrivelse av kontotyper,https://support.mozilla.org/no/kb/ordliste-med-beskrivelse-av-kontotyper,no,0,0,0,no
+17,OSS Endre IMAP til POP,https://support.mozilla.org/no/kb/oss-endre-imap-til-pop,no,0,0,0,no
+18,Profiler - Hvor Thunderbird lagrer meldingene dine og andre brukerdata,https://support.mozilla.org/no/kb/profiler-hvor-thunderbird-lagrer-brukerdata,no,0,0,0,no
+19,Samtidig bruk av flere profiler,https://support.mozilla.org/no/kb/samtidig-bruk-av-flere-profiler,no,0,0,0,no
+20,Tastatursnarveier TB,https://support.mozilla.org/no/kb/tastatursnarveier-tb,no,0,0,0,no
+21,Thunderbird og Gmail,https://support.mozilla.org/no/kb/thunderbird-og-gmail,no,0,0,0,no
+22,Thunderbird og Yahoo,https://support.mozilla.org/no/kb/thunderbird-og-yahoo,no,0,0,0,no
+23,Unngå og rapporter svindel med Mozilla teknisk støtte,https://support.mozilla.org/no/kb/unnga-rapporter-svindel-Mozilla-teknisk-støtte,no,0,0,0,no

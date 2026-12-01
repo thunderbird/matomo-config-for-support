@@ -1,0 +1,114 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "dsb",
+  "count": 13,
+  "articles": [
+    {
+      "slug": "filelink-za-wjelike-psidanki",
+      "title": "Filelink za wjelike pśidanki",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "dsb"
+    },
+    {
+      "slug": "thunderbird-aktualizerowas",
+      "title": "Thunderbird aktualizěrowaś",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "dsb"
+    },
+    {
+      "slug": "co-jo-wotwardowanska-sluzba-maintenance-service-mozilla",
+      "title": "Co jo wótwardowańska słužba (Maintenance Service) Mozilla?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "dsb"
+    },
+    {
+      "slug": "kak-mozoso-drugu-rec-w-slowniku-w-thunderbird-inst",
+      "title": "Kak móžośo drugu rěc w słowniku w Thunderbird instalěrowaś a wužywaś",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "dsb"
+    },
+    {
+      "slug": "daty-thunderbird-na-nowe-licadlo-psemestnis",
+      "title": "Daty Thunderbird na nowe licadło pśeměstniś",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "dsb"
+    },
+    {
+      "slug": "menije-symbolowu-redku-thunderbird-pokazas",
+      "title": "Menije a symbolowu rědku Thunderbird pokazaś",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "dsb"
+    },
+    {
+      "slug": "profile-zo-thunderbird-wase-powesci-druge-wuzywask",
+      "title": "Profile - źo Thunderbird waše powěsći a druge wužywaŕske daty składujo",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "dsb"
+    },
+    {
+      "slug": "tastowe-skrotconki-ceste-psikaze-thunderbird-malsn",
+      "title": "Tastowe skrotconki - ceste pśikaze Thunderbird malsnje wuwjasć",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "dsb"
+    },
+    {
+      "slug": "thunderbird-gmail",
+      "title": "Thunderbird a Gmail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "dsb"
+    },
+    {
+      "slug": "manuelna-kontowa-konfiguracija",
+      "title": "Manuelna kontowa konfiguracija",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "dsb"
+    },
+    {
+      "slug": "rozdzel-mjazy-imap-pop3",
+      "title": "Rozdźěl mjazy IMAP a POP3",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "dsb"
+    },
+    {
+      "slug": "imap-synchronizacija",
+      "title": "IMAP-synchronizacija",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "dsb"
+    },
+    {
+      "slug": "kalender-swezenjow-psidas",
+      "title": "Kalender swěźenjow pśidaś",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "dsb"
+    }
+  ]
+}

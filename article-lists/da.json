@@ -1,0 +1,594 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "da",
+  "count": 73,
+  "articles": [
+    {
+      "slug": "filelink-til-store-vedhaeftede-filer",
+      "title": "Filelink til store vedhæftede filer",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "manuel-konfiguration-af-konto",
+      "title": "Manuel konfiguration af konto",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "out-office-besked",
+      "title": "Out of office-besked",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "angiv-thunderbird-som-standardprogram-til-mails",
+      "title": "Angiv Thunderbird som standardprogram til mails",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "thunderbird-i-fejlsoegnings-tilstand",
+      "title": "Thunderbird i fejlsøgnings-tilstand",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "signaturer",
+      "title": "Signaturer",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "profiler-i-thunderbird",
+      "title": "Profiler i Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "skift-til-thunderbird",
+      "title": "Skift til Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "ignorer-traade",
+      "title": "Ignorer tråde",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "flyt-thunderbird-data-til-en-ny-computer",
+      "title": "Flyt Thunderbird-data til en ny computer",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "vis-menuer-og-vaerktojslinjer-i-thunderbird",
+      "title": "Vis menuer og værktøjslinjer i Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "hvad-er-den-vedhaeftede-fil-winmaildat",
+      "title": "Hvad er den vedhæftede fil winmail.dat?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "thunderbird-og-gmail",
+      "title": "Thunderbird og Gmail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "send-og-modtag-meddelelser-i-thunderbird",
+      "title": "Send og modtag meddelelser i Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "hvad-er-mozilla-vedligeholdelsesservice",
+      "title": "Hvad er Mozilla vedligeholdelsesservice?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "bloker-en-afsender",
+      "title": "Blokér en afsender",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "tastaturgenveje-i-thunderbird",
+      "title": "Tastaturgenveje i Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "installer-thunderbird-i-windows",
+      "title": "Installér Thunderbird i Windows",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "kan-ikke-slette-meddelelser",
+      "title": "Kan ikke slette meddelelser",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "brug-af-flere-profiler-i-thunderbird",
+      "title": "Brug af flere profiler i Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "eksternt-indhold-i-meddelelser",
+      "title": "Eksternt indhold i meddelelser",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "thunderbird-nedbrud",
+      "title": "Thunderbird-nedbrud",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "arkiverede-meddelelser",
+      "title": "Arkiverede meddelelser",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "beskyt-dine-adgangskoder-i-thunderbird-med-en-hove",
+      "title": "Beskyt dine adgangskoder i Thunderbird med en hovedadgangskode",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "opdatering-af-thunderbird",
+      "title": "Opdatering af Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "brug-af-meddelelsesfiltre",
+      "title": "Brug af meddelelsesfiltre",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "kan-ikke-modtage-meddelelser",
+      "title": "Kan ikke modtage meddelelser",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "kan-ikke-sende-meddelelser",
+      "title": "Kan ikke sende meddelelser",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "thunderbirds-spamfilter",
+      "title": "Thunderbirds spamfilter",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "synkronisering-med-imap",
+      "title": "Synkronisering med IMAP",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "hvis-links-i-meddelelser-ikke-virker",
+      "title": "Hvis links i meddelelser ikke virker",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "angiv-en-eller-flere-modtagere-af-meddelelsen",
+      "title": "Angiv en eller flere modtagere af meddelelsen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "opret-og-brug-mailinglister-i-thunderbird",
+      "title": "Opret og brug mailinglister i Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "thunderbird-sammen-med-hotmail",
+      "title": "Thunderbird sammen med Hotmail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "skift-fra-en-pop-til-en-imap-konto",
+      "title": "Skift fra en POP- til en IMAP-konto",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "digital-signatur-og-kryptering",
+      "title": "Digital signatur og kryptering",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "saadan-installerer-du-thunderbird-paa-linux",
+      "title": "Sådan installerer du Thunderbird på Linux",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "tastaturgenveje-til-soegninger",
+      "title": "Tastaturgenveje til søgninger",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "installer-thunderbird-paa-en-mac",
+      "title": "Installér Thunderbird på en Mac",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "adgangskodemanager-husk-slet-og-aendr-gemte-adgangangskoder-i-tb",
+      "title": "Adgangskodemanager - Husk, slet og ændr gemte adgangskoder i Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "hvordan-tager-jeg-et-skaermbillede-af-mit-problem",
+      "title": "Hvordan tager jeg et skærmbillede af mit problem?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "jeg-kan-ikke-installere-tilfoejelser-i-thunderbird",
+      "title": "Jeg kan ikke installere tilføjelser i Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "problemer-med-opdatering-af-kalenderen-lightning",
+      "title": "Problemer med opdatering af Lightning sammen med Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "thunderbird-rosetta-macos",
+      "title": "Løs problemet med Thunderbird, der ikke åbner på macOS på grund af Rosetta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "channel-choices-thunderbird-snap-and-flatpak",
+      "title": "Kanalvalg for Thunderbird Snap og Flatpak",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Importer indstillinger og data til Thunderbird for Android",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "tb-oauth",
+      "title": "OAuth2 for Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "microsoft-oauth-authentication-and-thunderbird-202",
+      "title": "Microsoft OAuth-autentificering og Thunderbird i 2026",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Nyt i Thunderbird Desktop",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "thunderbird-beta",
+      "title": "Thunderbird Beta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Udgivelsesnoter til Thunderbird - Nyheder og kendte problemer",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "thunderbird-computer-og-thundermail",
+      "title": "Thunderbird til computer og Thundermail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "account-hub-thunderbird-desktop",
+      "title": "Kontocenter til Thunderbird Desktop",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "optimering-af-mapper",
+      "title": "Optimering af mapper",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "thunderbird-and-exchange",
+      "title": "Thunderbird og Microsoft-protokoller (Exchange og Graph)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "microsoft-ews-graph-migration",
+      "title": "Microsoft EWS til Graph-migrering oktober 2026",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "unify-your-pop-email-accounts-global-inbox",
+      "title": "Saml dine POP-mailkonti i en global indbakke",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "close-tray-starting-154",
+      "title": "Luk til systembakke fra og med 154",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "thunderbird-and-yahoo",
+      "title": "OAuth2-autentificering for Yahoo, AOL og ATT",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "custom-oauth-end-users",
+      "title": "Brugerdefineret OAuth for slutbrugere",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "custom-oauth-advanced-users",
+      "title": "Brugerdefineret OAuth for avancerede brugere",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "Brugerdefineret OAuth til Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "new-email-notifications-thunderbird",
+      "title": "Nye e-mail-notifikationer i Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "thunderbird-release",
+      "title": "Thunderbird-udgivelse",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "choosing-thunderbird-release-channel",
+      "title": "Sådan vælger du en Thunderbird udgivelseskanal",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "thunderbird-daily",
+      "title": "Thunderbird Daglig",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "dedicated-profile-thunderbird-installation",
+      "title": "Særskilt profil pr. Thunderbird-installation",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Kom i gang med Thunderbird Pro",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "find-what-version-thunderbird-you-are-using",
+      "title": "Find hvilken version af Thunderbird du bruger",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "konfigurationseditor",
+      "title": "Konfigurationseditor",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "compacting-folders-potential-complications",
+      "title": "Komprimering af mapper - Mulige komplikationer",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "Notifikationer i appen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "ny-mailadresse",
+      "title": "Ny mailadresse",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "da"
+    }
+  ]
+}

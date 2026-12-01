@@ -1,0 +1,274 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "he",
+  "count": 33,
+  "articles": [
+    {
+      "slug": "config-editor",
+      "title": "עורך התצורה",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "he"
+    },
+    {
+      "slug": "filelink-large-attachments",
+      "title": "Filelink עבור קבצים מצורפים גדולים",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "he"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "חדש ב־Thunderbird למחשב השולחני",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "he"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "התראות בתוך היישום",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "he"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "התעלמות משרשורים",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "he"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "OAuth מותאם אישית עבור Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "he"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird ודוא״ל של Microsoft‏ (Office365‏, Hotmail‏, outlook.com וכו׳)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "he"
+    },
+    {
+      "slug": "thunderbird-and-yahoo",
+      "title": "אימות OAuth2 עבור Yahoo,‏ AOL ו־ATT",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "he"
+    },
+    {
+      "slug": "find-what-version-thunderbird-you-are-using",
+      "title": "מציאת גרסת Thunderbird שבה נעשה שימוש",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "he"
+    },
+    {
+      "slug": "microsoft-ews-graph-migration",
+      "title": "מעבר מ־Microsoft EWS ל־Graph באוקטובר 2026",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "he"
+    },
+    {
+      "slug": "compacting-folders-potential-complications",
+      "title": "דחיסת תיקיות - סיבוכים אפשריים",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "he"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "ייבוא הגדרות ונתונים אל Thunderbird for Android",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "he"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "הגדרת חשבון ידנית",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "he"
+    },
+    {
+      "slug": "unify-your-pop-email-accounts-global-inbox",
+      "title": "אחד את חשבונות הדוא״ל מסוג POP שלך באמצעות תיבת דואר נכנס גלובלית",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "he"
+    },
+    {
+      "slug": "thunderbird-and-exchange",
+      "title": "Thunderbird ופרוטוקולים של Microsoft‏ (Exchange ו־Graph)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "he"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "כתובת דוא״ל חדשה",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "he"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "תחילת העבודה עם Thunderbird Pro",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "he"
+    },
+    {
+      "slug": "how-create-and-use-mailing-lists-thunderbird",
+      "title": "כיצד ליצור ולהשתמש ברשימות תפוצה ב־Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "he"
+    },
+    {
+      "slug": "compacting-folders",
+      "title": "דחיסת תיקיות",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "he"
+    },
+    {
+      "slug": "thunderbird-daily",
+      "title": "Thunderbird Daily",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "he"
+    },
+    {
+      "slug": "thunderbird-beta",
+      "title": "Thunderbird Beta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "he"
+    },
+    {
+      "slug": "thunderbird-release",
+      "title": "Thunderbird Release",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "he"
+    },
+    {
+      "slug": "choosing-thunderbird-release-channel",
+      "title": "כיצד לבחור ערוץ הפצה של Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "he"
+    },
+    {
+      "slug": "custom-oauth-advanced-users",
+      "title": "OAuth מותאם אישית למשתמשים מתקדמים",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "he"
+    },
+    {
+      "slug": "custom-oauth-end-users",
+      "title": "אימות OAuth מותאם אישית למשתמשי קצה",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "he"
+    },
+    {
+      "slug": "account-hub-thunderbird-desktop",
+      "title": "מרכז החשבונות עבור Thunderbird לשולחן העבודה",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "he"
+    },
+    {
+      "slug": "thunderbird-desktop-and-thundermail",
+      "title": "Thunderbird למחשבים שולחניים ו־Thundermail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "he"
+    },
+    {
+      "slug": "how-do-i-create-screenshot-my-problem",
+      "title": "כיצד ליצור צילום מסך של הבעיה שלי?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "he"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "הערות שחרור עבור Thunderbird - מה חדש ובעיות ידועות",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "he"
+    },
+    {
+      "slug": "what-mozilla-maintenance-service",
+      "title": "מהו שירות התחזוקה של Mozilla?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "he"
+    },
+    {
+      "slug": "installing-thunderbird-linux",
+      "title": "התקנת Thunderbird על Linux",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "he"
+    },
+    {
+      "slug": "protect-your-thunderbird-passwords-primary-password",
+      "title": "הגנה על ססמאות Thunderbird באמצעות ססמה ראשית",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "he"
+    },
+    {
+      "slug": "blocking-sender",
+      "title": "חסימת שולח",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "he"
+    }
+  ]
+}

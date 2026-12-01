@@ -1,0 +1,65 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,以雲端檔案鏈結功能傳送大檔案,https://support.mozilla.org/zh-TW/kb/filelink-large-attachments,zh-TW,546,546,653,yes
+2,附加元件與延伸套件 FAQ,https://support.mozilla.org/zh-TW/kb/add-ons-and-extensions-faq,zh-TW,204,204,240,yes
+3,鍵盤操作捷徑 TB,https://support.mozilla.org/zh-TW/kb/keyboard-shortcuts,zh-TW,148,148,175,yes
+4,封鎖寄件者,https://support.mozilla.org/zh-TW/kb/blocking-sender,zh-TW,103,102,109,yes
+5,Thunderbird 與 Gmail,https://support.mozilla.org/zh-TW/kb/thunderbird-and-gmail,zh-TW,102,102,123,yes
+6,手動帳號設定,https://support.mozilla.org/zh-TW/kb/manual-account-configuration,zh-TW,91,91,103,yes
+7,壓縮資料夾,https://support.mozilla.org/zh-TW/kb/compacting-folders,zh-TW,66,66,71,yes
+8,Thunderbird 安全模式,https://support.mozilla.org/zh-TW/kb/safe-mode-tb,zh-TW,49,48,58,yes
+9,更新 Thunderbird,https://support.mozilla.org/zh-TW/kb/thunderbird,zh-TW,36,36,41,yes
+10,如何選擇 Thunderbird 發行頻道,https://support.mozilla.org/zh-TW/kb/choosing-thunderbird-release-channel,zh-TW,22,22,26,yes
+11,與 Google 日曆一起使用 Lightning,https://support.mozilla.org/zh-TW/kb/using-lightning-google-calendar,zh-TW,22,22,42,yes
+12,Thunderbird 發生錯誤,https://support.mozilla.org/zh-TW/kb/thunderbird-crashes,zh-TW,20,20,27,yes
+13,Thunderbird的檔案、編輯、與檢視選單怎麼了？,https://support.mozilla.org/zh-TW/kb/Thunderbird-檔案-編輯-檢視-選單-怎麼了,zh-TW,14,14,15,yes
+14,加入假日行事曆,https://support.mozilla.org/zh-TW/kb/加入-假日-行事曆,zh-TW,12,12,15,yes
+15,Thunderbird 的自訂 OAuth,https://support.mozilla.org/zh-TW/kb/tb-custom-oauth,zh-TW,11,11,12,yes
+16,Thunderbird FAQ,https://support.mozilla.org/zh-TW/kb/thunderbird-faq,zh-TW,9,9,9,yes
+17,新增搜尋引擎到開放式搜尋框,https://support.mozilla.org/zh-TW/kb/add-search-engine-open-search,zh-TW,5,5,5,yes
+18,即時通訊與聊天,https://support.mozilla.org/zh-TW/kb/instant-messaging-and-chat,zh-TW,4,4,4,yes
+19,Thunderbird Pro 入門指南,https://support.mozilla.org/zh-TW/kb/getting-started-thunderbird-pro,zh-TW,3,3,3,yes
+20,Yahoo、AOL 與 ATT 的 OAuth2 驗證,https://support.mozilla.org/zh-TW/kb/thunderbird-and-yahoo,zh-TW,3,3,3,yes
+21,Thunderbird 發行版本,https://support.mozilla.org/zh-TW/kb/thunderbird-release,zh-TW,3,3,3,yes
+22,Thunderbird 與微軟協定（Exchange 與 Graph）,https://support.mozilla.org/zh-TW/kb/thunderbird-and-exchange,zh-TW,2,2,2,yes
+23,Thunderbird 與 Microsoft 電子郵件（Office365、Hotmail、outlook.com 等等）,https://support.mozilla.org/zh-TW/kb/thunderbird-and-hotmail,zh-TW,2,2,4,yes
+24,設定編輯器,https://support.mozilla.org/zh-TW/kb/config-editor,zh-TW,1,1,1,yes
+25,為進階使用者提供的自訂 OAuth,https://support.mozilla.org/zh-TW/kb/custom-oauth-advanced-users,zh-TW,1,1,1,yes
+26,微軟 EWS 至 Graph 遷移 2026 年 10 月,https://support.mozilla.org/zh-TW/kb/microsoft-ews-graph-migration,zh-TW,1,1,1,yes
+27,新的電子郵件地址,https://support.mozilla.org/zh-TW/kb/new-email-address,zh-TW,1,1,1,yes
+28,Thunderbird 桌面版與 Thundermail,https://support.mozilla.org/zh-TW/kb/thunderbird-desktop-and-thundermail,zh-TW,1,1,1,yes
+29,Thunderbird 桌面版帳號中心,https://support.mozilla.org/zh-TW/kb/account-hub-thunderbird-desktop,zh-TW,0,0,0,no
+30,避開技術支援詐騙並回報給 Mozilla,https://support.mozilla.org/zh-TW/kb/avoid-and-report-mozilla-tech-support-scams,zh-TW,0,0,0,no
+31,Thunderbird Snap 和 Flatpak 的頻道選擇,https://support.mozilla.org/zh-TW/kb/channel-choices-thunderbird-snap-and-flatpak,zh-TW,0,0,0,no
+32,自 154 版起可關閉至系統匣,https://support.mozilla.org/zh-TW/kb/close-tray-starting-154,zh-TW,0,0,0,no
+33,壓縮資料夾 - 潛在問題,https://support.mozilla.org/zh-TW/kb/compacting-folders-potential-complications,zh-TW,0,0,0,no
+34,設置 Lightning 行事曆,https://support.mozilla.org/zh-TW/kb/configuring-lightning,zh-TW,0,0,0,no
+35,終端使用者的自訂 OAuth,https://support.mozilla.org/zh-TW/kb/custom-oauth-end-users,zh-TW,0,0,0,no
+36,Thunderbird 各安裝版本的專用設定檔,https://support.mozilla.org/zh-TW/kb/dedicated-profile-thunderbird-installation,zh-TW,0,0,0,no
+37,找出您正在使用的 Thunderbird 版本,https://support.mozilla.org/zh-TW/kb/find-what-version-thunderbird-you-are-using,zh-TW,0,0,0,no
+38,如何在 Thunderbird 上建立與使用郵件清單,https://support.mozilla.org/zh-TW/kb/how-create-and-use-mailing-lists-thunderbird,zh-TW,0,0,0,no
+39,如何為我遇到的問題擷取螢幕截圖？,https://support.mozilla.org/zh-TW/kb/how-do-i-create-screenshot-my-problem,zh-TW,0,0,0,no
+40,忽略討論串,https://support.mozilla.org/zh-TW/kb/ignore-threads,zh-TW,0,0,0,no
+41,在 Linux 上安裝 Thunderbird,https://support.mozilla.org/zh-TW/kb/installing-thunderbird-linux,zh-TW,0,0,0,no
+42,在 Windows 上安裝 Thunderbird,https://support.mozilla.org/zh-TW/kb/installing-thunderbird-windows,zh-TW,0,0,0,no
+43,2026 年的 Microsoft OAuth 驗證與 Thunderbird,https://support.mozilla.org/zh-TW/kb/microsoft-oauth-authentication-and-thunderbird-202,zh-TW,0,0,0,no
+44,移動 Thunderbird 的資料到新電腦,https://support.mozilla.org/zh-TW/kb/moving-thunderbird-data-to-a-new-computer,zh-TW,0,0,0,no
+45,Thunderbird 的新郵件通知,https://support.mozilla.org/zh-TW/kb/new-email-notifications-thunderbird,zh-TW,0,0,0,no
+46,Thunderbird 桌面版新功能,https://support.mozilla.org/zh-TW/kb/new-thunderbird-desktop,zh-TW,0,0,0,no
+47,應用程式內通知,https://support.mozilla.org/zh-TW/kb/notifications-thunderbird,zh-TW,0,0,0,no
+48,Thunderbird 設定檔,https://support.mozilla.org/zh-TW/kb/profiles-tb,zh-TW,0,0,0,no
+49,紀錄 Thunderbird 效能資訊,https://support.mozilla.org/zh-TW/kb/profiling-thunderbird-performance,zh-TW,0,0,0,no
+50,使用主控密碼保護您的 Thunderbird 密碼,https://support.mozilla.org/zh-TW/kb/protect-your-thunderbird-passwords-primary-password,zh-TW,0,0,0,no
+51,訊息中的遠端內容,https://support.mozilla.org/zh-TW/kb/remote-content-in-messages,zh-TW,0,0,0,no
+52,郵件簽名檔,https://support.mozilla.org/zh-TW/kb/signatures,zh-TW,0,0,0,no
+53,轉移至 Thunderbird,https://support.mozilla.org/zh-TW/kb/switching-thunderbird,zh-TW,0,0,0,no
+54,Thunderbird 的 OAuth2,https://support.mozilla.org/zh-TW/kb/tb-oauth,zh-TW,0,0,0,no
+55,Thunderbird 與垃圾信件,https://support.mozilla.org/zh-TW/kb/thunderbird-and-junk-spam-messages,zh-TW,0,0,0,no
+56,將設定與資料匯入 Thunderbird for Android,https://support.mozilla.org/zh-TW/kb/thunderbird-android-import,zh-TW,0,0,0,no
+57,Thunderbird Beta,https://support.mozilla.org/zh-TW/kb/thunderbird-beta,zh-TW,0,0,0,no
+58,Thunderbird 每日版,https://support.mozilla.org/zh-TW/kb/thunderbird-daily,zh-TW,0,0,0,no
+59,匯入設定和資料數據到 Thunderbird,https://support.mozilla.org/zh-TW/kb/thunderbird-import,zh-TW,0,0,0,no
+60,Thunderbird 版本資訊 – 新功能與已知問題,https://support.mozilla.org/zh-TW/kb/thunderbird-release-notes-whats-new-and-known-issu,zh-TW,0,0,0,no
+61,修正 Thunderbird 因 Rosetta 而無法在 macOS 上開啟的問題,https://support.mozilla.org/zh-TW/kb/thunderbird-rosetta-macos,zh-TW,0,0,0,no
+62,將您的 POP 電子郵件帳號整合至全域收件匣,https://support.mozilla.org/zh-TW/kb/unify-your-pop-email-accounts-global-inbox,zh-TW,0,0,0,no
+63,什麼是 Mozilla 維護服務？,https://support.mozilla.org/zh-TW/kb/what-mozilla-maintenance-service,zh-TW,0,0,0,no
+64,winmail.dat附件檔案是什麼?,https://support.mozilla.org/zh-TW/kb/what-winmaildat-attachment-zhtw,zh-TW,0,0,0,no
