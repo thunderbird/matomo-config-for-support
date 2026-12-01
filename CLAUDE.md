@@ -14,7 +14,9 @@ To make the CSV files for one locale, run this command:
 uv run scripts/kb_visits.py ../sumo-linter/corpus/index.public.json csv --locale en-US --today 2026-12-01
 ```
 
-The script writes one file for each period: the last month, the last 90 days, and the last year. If you do not give `--today`, the script uses the current date.
+The script writes one file for each period: the last month, the last 90 days, and the last year.
+
+The script also saves the full Matomo responses in `raw/<today>/`, which git ignores. To publish them, attach them to a release with the tag `data-<today>`, for example https://github.com/thunderbird/matomo-config-for-support/releases/tag/data-2026-12-01. If you do not give `--today`, the script uses the current date.
 
 ## How the data fits together
 
