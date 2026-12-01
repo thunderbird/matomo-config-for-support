@@ -1,0 +1,1266 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "es",
+  "count": 157,
+  "articles": [
+    {
+      "slug": "como-puedo-crear-una-captura-de-pantalla-de-mi-problema",
+      "title": "¿Cómo puedo crear una captura de pantalla de mi problema?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "que-es-el-servicio-de-mantenimiento-de-mozilla",
+      "title": "¿Qué es el Servicio de mantenimiento de Mozilla?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "puf-cambiar-de-imap-pop",
+      "title": "PUF - Cambiar de IMAP a POP",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "firmas",
+      "title": "Firmas",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "mensajes-archivados",
+      "title": "Mensajes archivados",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "busqueda-global",
+      "title": "Búsqueda global",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "thunderbird-y-gmail",
+      "title": "Thunderbird y Gmail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "modo-seguro-tb",
+      "title": "Modo seguro TB",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "crear-una-cuenta-de-un-grupo-de-noticias",
+      "title": "Crear una cuenta de un grupo de noticias",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "thunderbird-y-hotmail",
+      "title": "Thunderbird y Hotmail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "sincronizacion-imap",
+      "title": "Sincronización IMAP",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "faq-de-thunderbird",
+      "title": "FAQ de Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "agregar-un-calendario-de-dias-festivos",
+      "title": "Agregar un calendario de días festivos",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "thunderbird-y-comcast",
+      "title": "Thunderbird y Comcast",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "usar-multiples-perfiles",
+      "title": "Usar múltiples perfiles",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "actualizar-thunderbird",
+      "title": "Actualizar Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "thunderbird-y-yahoo",
+      "title": "Thunderbird y Yahoo",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "thunderbird-y-sympatico",
+      "title": "Thunderbird y Sympatico",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "personalizar-la-pagina-de-inicio",
+      "title": "Personalizar la Página de inicio",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "faq-complementos-y-extensiones",
+      "title": "FAQ - Complementos y extensiones",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "thunderbird-no-me-permite-enviar-mensajes",
+      "title": "Thunderbird no me permite enviar mensajes",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "utilizar-identidades",
+      "title": "Utilizar identidades",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "cambiar-la-fecha-o-la-hora-de-un-evento",
+      "title": "Cambiar la fecha o la hora de un evento",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "cambiar-las-preferencias-de-un-calendario",
+      "title": "Cambiar las preferencias de un calendario",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "respuesta-en-modo-vacaciones",
+      "title": "Respuesta en modo vacaciones",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "configuracion-manual-de-una-cuenta-de-correo",
+      "title": "Configuración manual de una cuenta de correo",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "instalar-thunderbird-en-mac-os",
+      "title": "Instalar Thunderbird en Mac OS",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "cambiar-thunderbird-desde-windows-o-desde-aplicaci",
+      "title": "Cambiar a Thunderbird desde Windows o desde aplicaciones de correo via web",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "configurar-las-opciones-de-los-archivos-adjuntos",
+      "title": "Configurar las opciones de los archivos adjuntos",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "cambiar-de-imap-pop",
+      "title": "Cambiar de IMAP a POP",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "trabajar-con-eventos",
+      "title": "Trabajar con eventos",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "exportar-y-compartir-un-calendario",
+      "title": "Exportar y compartir un calendario",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "la-actualizacion-de-software-ha-fallado",
+      "title": "La actualización de software ha fallado",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "contrase-maestra",
+      "title": "Contraseña maestra",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "barra-de-filtro-rpido",
+      "title": "Barra de filtro rápido",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "los-enlaces-en-los-mensajes-no-funcionan-correctam",
+      "title": "Los enlaces en los mensajes no funcionan correctamente",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "opciones-de-configuracin-para-las-etiquetas",
+      "title": "Opciones de configuración para las etiquetas",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "columnas-de-la-lista-de-mensajes",
+      "title": "Columnas de la lista de mensajes",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "crear-nuevos-calendarios",
+      "title": "Crear nuevos calendarios",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "mover-los-datos-de-thunderbird-un-nuevo-equipo",
+      "title": "Mover los datos de Thunderbird a un nuevo equipo",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "thundebird-muestra-los-nombres-de-los-contactos-pe",
+      "title": "Thundebird muestra los nombres de los contactos pero no muestra las direcciones de correo",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "cmo-se-puede-utilizar-una-tarjeta-virtual-vcard",
+      "title": "¿Cómo se puede utilizar una tarjeta virtual (vCard)?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "bandeja-de-entrada-u-otras-carpetas-llenas",
+      "title": "Bandeja de entrada u otras carpetas llenas",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "cmo-puedo-enviar-un-archivo-adjunto-de-gran-tamao",
+      "title": "¿Cómo puedo enviar un archivo adjunto de gran tamaño?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "opciones-de-configuracin-para-las-identidades",
+      "title": "Opciones de configuración para las identidades",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "accesos-directos-de-teclado-para-las-bsquedas",
+      "title": "Accesos directos de teclado para las búsquedas",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "accesos-directos-de-teclado",
+      "title": "Accesos directos de teclado",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "problemas-al-enviar-y-recibir-mensajes",
+      "title": "Problemas al enviar y recibir mensajes",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "opciones-de-configuracin-de-cuentas",
+      "title": "Opciones de configuración de cuentas",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "bloquear-un-remitente",
+      "title": "Bloquear un remitente",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "establecer-thunderbird-como-cliente-de-correo-p",
+      "title": "Establecer Thunderbird como cliente de correo predeterminado",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "configurar-lightning",
+      "title": "Configurar Lightning",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "cambiar-la-vista-del-panel-de-carpetas",
+      "title": "Cambiar la vista del panel de carpetas",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "qu-es-el-adjunto-winmaildat",
+      "title": "¿Qué es el adjunto winmail.dat?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "thunderbird-y-att",
+      "title": "Thunderbird y AT&T",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "reconstruir-la-base-de-datos-global",
+      "title": "Reconstruir la base de datos global",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "interfaz-de-usuario-de-lightning",
+      "title": "Interfaz de usuario de Lightning",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "crear-un-nuevo-evento-o-tarea",
+      "title": "Crear un nuevo evento o tarea",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "crear-un-evento-recurrente",
+      "title": "Crear un evento recurrente",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "como-utilizar-archivos-adjuntos",
+      "title": "Cómo utilizar archivos adjuntos",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "invitar-otras-personas-eventos",
+      "title": "Invitar a otras personas a eventos",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "thunderbird-hace-conexiones-no-deseadas",
+      "title": "Thunderbird hace conexiones no deseadas",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "utilizar-lightning-con-google-calendar",
+      "title": "Utilizar Lightning con Google Calendar",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "thunderbird-se-bloquea",
+      "title": "Thunderbird se bloquea",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "instalar-thunderbird-en-ubuntu-linux",
+      "title": "Instalar Thunderbird en Ubuntu Linux",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "agente-de-informe-de-fallos-de-mozilla",
+      "title": "Agente de informe de fallos de Mozilla",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "cmo-instalar-y-utilizar-otro-idioma-en-el-dicciona",
+      "title": "Cómo instalar y utilizar otro idioma en el diccionario",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "tipos-de-cuentas",
+      "title": "Tipos de cuentas",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "adir-un-motor-de-bsqueda-la-funcin-buscar-en-la-we",
+      "title": "Añadir un motor de búsqueda a la función Buscar en la web",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "filelink-para-adjuntos-grandes",
+      "title": "FileLink para adjuntos grandes",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "instalar-thunderbird-en-windows",
+      "title": "Instalar Thunderbird en Windows",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "thunderbird-y-el-correo-basura",
+      "title": "Thunderbird y el correo basura",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "buscar-en-la-web",
+      "title": "Buscar en la web",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "nueva-dirección-de-correo-electrónico",
+      "title": "Nueva dirección de correo electrónico",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "deteccin-de-mensajes-fraudulentos-en-thunderbird",
+      "title": "Detección de mensajes fraudulentos en Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "mensajería-instantánea-y-chat",
+      "title": "Mensajería Instantánea",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "cmo-personalizar-el-sonido-de-alerta-cuando-recibe",
+      "title": "Cómo personalizar el sonido de alerta cuando recibes un correo nuevo",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "que-ha-pasado-con-los-menus-archivo-editar-y-ver",
+      "title": "¿Qué ha pasado con los menús Archivo, Editar y Ver?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "instalacin-y-uso-del-diccionario-en-otro-idioma",
+      "title": "Instalación y uso del diccionario en otro idioma",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "cambiar-desde-una-cuenta-pop-una-cuenta-imap",
+      "title": "Cambiar desde una cuenta POP a una cuenta IMAP",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "firma-digital-y-cifrado-de-mensajes",
+      "title": "Firma digital y cifrado de mensajes",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "cmo-suscribirse-noticias-y-blogs",
+      "title": "Cómo suscribirse a noticias y blogs",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "responder-por-encima-o-por-debajo-del-texto-del-me",
+      "title": "Responder por encima o por debajo del texto del mensaje",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "organizar-tus-mensajes-utilizando-filtros",
+      "title": "Organizar tus mensajes utilizando filtros",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "envio-y-recepcion-de-mensajes-articulo-combinado",
+      "title": "Envío y recepción de mensajes *Articulo combinado*",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "utilizacin-de-las-bsquedas-guardadas",
+      "title": "Utilización de las búsquedas guardadas",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "editor-de-configuracin",
+      "title": "Editor de configuración",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "enviar-un-correo-electronico",
+      "title": "Enviar un correo electrónico",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "como-personalizar-las-barras-de-herramientas",
+      "title": "Cómo personalizar las barras de herramientas",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "ignorar-hilos",
+      "title": "Ignorar hilos",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "perfiles-de-thunderbird",
+      "title": "Perfiles de Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "no-puedo-eliminar-los-mensajes-en-thunderbird",
+      "title": "No puedo eliminar los mensajes en Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "contenido-remoto-en-los-mensajes",
+      "title": "Contenido remoto en los mensajes",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "desinstalar-thunderbird-de-tu-equipo",
+      "title": "Desinstalar Thunderbird de tu equipo",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "como-crear-usar-listas-correo",
+      "title": "Cómo crear y usar listas de correo",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "maildir-en-thunderbird",
+      "title": "Maildir en Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "evitar-informar-estafas-al-soporte-tecnico-mozilla",
+      "title": "Evitar e informar de estafas al soporte técnico de Mozilla",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "thunderbird-y-logjam",
+      "title": "Thunderbird y Logjam",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "como-puedo-obtener-la-ultima-version-de-thunderbird-windows-xp-vista",
+      "title": "¿Cómo puedo obtener la última versión de Thunderbird en Windows XP o Vista?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "funciones-de-accesibilidad-en-thunderbird",
+      "title": "Funciones de accesibilidad en Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "clasifica-tus-emails-en-thunderbird",
+      "title": "Clasifica tus emails en Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "panel-avanzado-ajustes-de-sistema-redes-actualizaciones-mas-Thunderbird",
+      "title": "Panel avanzado: ajustes de sistema, redes, actualizaciones y más en Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "instalar-un-complemento-en-thunderbird",
+      "title": "Instalar un complemento en Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "thunderbird-ya-no-admite-tu-hardware",
+      "title": "Thunderbird ya no admite tu hardware",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "thunderbird-ya-no-admite-las-versiones-de-mac-os-x-10.6-10.7-10.8",
+      "title": "Thunderbird ya no admite las versiones de Mac OS X 10.6, 10.7 y 10.8",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "administrador-de-contrasenas-recordar-eliminar-y-cambiar-contraseñas-thunderbird",
+      "title": "Administrador de contraseñas - Recordar, eliminar y cambiar contraseñas en Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "averiguar-que-version-de-thunderbird-estas-usando",
+      "title": "Averiguar qué versión de Thunderbird estás usando",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "panel-de-seguridad-ajustes-de-correos-basura-y-fraudulentos-antivirus-contraseñas-thunderbird",
+      "title": "Panel de seguridad - ajustes de correos basura y fraudulentos, antivirus y contraseñas en Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "panel-privacidad-ajustes-del-contenido-remoto-y-cookies-thunderbird",
+      "title": "Panel privacidad - ajustes del contenido remoto y las cookies en Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "habilitar-las-invitaciones-por-correo-electronico-servidores-CalDAV-programacion-servidor",
+      "title": "Habilitar las invitaciones por correo electrónico para los servidores CalDAV configurados para hacer la programación en el servidor",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "thunderbird-ya-no-es-compatible-con-xp-y-vista",
+      "title": "Thunderbird ya no es compatible con XP y Vista",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "unifica-tus-cuentas-de-correo-pop-en-una-bandeja-correo-global",
+      "title": "Unifica tus cuentas de correo POP en una bandeja de correo global",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "tablas-estructura-tus-mensajes-con-filas-y-columnas",
+      "title": "Tablas: estructura tus mensajes con filas y columnas",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "problemas-de-actualizacion-de-calendario-en-thunderbird",
+      "title": "Problemas de actualización de calendario en Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "Instalar-temas-cambiar-apariencia-Thunderbird",
+      "title": "Instalar temas para cambiar la apariencia de Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "no-se-pueden-instalar-complementos-extensiones-thunderbird",
+      "title": "No se pueden instalar complementos (extensiones o temas) en Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "como-cambiar-la-disposicion-de-thunderbird",
+      "title": "Cómo cambiar la disposición de Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "la-diferencia-entre-imap-y-pop3",
+      "title": "La diferencia entre IMAP y POP3",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "directorios-peligrosos",
+      "title": "Directorios peligrosos",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "no-se-puede-eliminar",
+      "title": "No se puede eliminar",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "introduccion-al-cifrado-de-extremo-extremo-en-thun",
+      "title": "Introducción al cifrado de extremo a extremo en Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "thunderbird-ayuda-openpgp-alias",
+      "title": "Thunderbird y claves de alias de OpenPGP",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "thunderbird-android-importar",
+      "title": "Importar ajustes y datos en Thunderbird para Android",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "thunderbird-release",
+      "title": "Thunderbird Release",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "Cómo-elegir-un-canal-de-lanzamiento-de-Thunderbird",
+      "title": "Cómo elegir un canal de Thunderbird Release",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "new-email-notifications-thunderbird",
+      "title": "Notificaciones de nuevos correos electrónicos en Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Novedades en Thunderbird de escritorio",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "profiling-thunderbird-performance",
+      "title": "Perfilado del rendimiento de Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "managing-thunderbird-updates",
+      "title": "Gestión de las actualizaciones de Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "thunderbird-and-exchange",
+      "title": "Thunderbird y Exchange",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "Thunderbird-importar\"",
+      "title": "Importar configuraciones y datos a Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "thunderbird-128-nebula-faq",
+      "title": "Thunderbird 128 Nebula Preguntas frecuentes",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "thunderbird-115-supernova-faq",
+      "title": "Thunderbird 115 Supernova Preguntas frecuentes",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "getting-started-thunderbird",
+      "title": "Primeros pasos con Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "channel-choices-thunderbird-snap-and-flatpak",
+      "title": "Opciones de canales para Thunderbird Snap y Flatpak",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "thunderbird-rosetta-macos",
+      "title": "Solucionar el problema de que Thunderbird no se abre en macOS debido a Rosetta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "tb-oauth",
+      "title": "OAuth2 para Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "microsoft-oauth-authentication-and-thunderbird-202",
+      "title": "Autenticación OAuth de Microsoft y Thunderbird en 2026",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "thunderbird-beta",
+      "title": "Thunderbird Beta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Notas de la versión de Thunderbird - Novedades y problemas conocidos",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "thunderbird-desktop-and-thundermail",
+      "title": "Thunderbird para escritorio y Thundermail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "account-hub-thunderbird-desktop",
+      "title": "Hub de cuentas para Thunderbird de escritorio",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "microsoft-ews-graph-migration",
+      "title": "Migración de Microsoft EWS a Graph octubre de 2026",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "close-tray-starting-154",
+      "title": "Cerrar a la bandeja a partir de la 154",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "custom-oauth-end-users",
+      "title": "OAuth personalizado para usuarios finales",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "custom-oauth-advanced-users",
+      "title": "OAuth personalizado para usuarios avanzados",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "OAuth personalizado para Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "thunderbird-daily",
+      "title": "Thunderbird Daily",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "dedicated-profile-thunderbird-installation",
+      "title": "Perfil dedicado por instalación de Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Primeros pasos con Thunderbird Pro",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "compacting-folders-potential-complications",
+      "title": "Compactación de carpetas - Posibles complicaciones",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "Notificaciones en la aplicación",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "thunderbird-esr",
+      "title": "Thunderbird ESR",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "appearance-panel-layout-message-list-card-view-tab",
+      "title": "Panel de Apariencia - Diseño, Lista de mensajes, Vista de tarjeta, Vista de tabla, ajustes de ordenación y conversaciones",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "instructions-smime-certificate-using-csr",
+      "title": "Instrucciones para obtener un certificado S/MIME personal mediante la creación de una CSR",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "getting-started-thunderbird-main-window-supernova",
+      "title": "Primeros pasos con la ventana principal de Thunderbird (Supernova y versiones posteriores)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "profile-manager-create-and-remove-thunderbird-profiles",
+      "title": "Administrador de perfiles: crea y elimina perfiles de Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "es"
+    }
+  ]
+}

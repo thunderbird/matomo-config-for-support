@@ -1,0 +1,12 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,Игнориране на нишки,https://support.mozilla.org/bg/kb/ignore-threads,bg,29,29,29,yes
+2,Ново в настолната версия на Thunderbird,https://support.mozilla.org/bg/kb/new-thunderbird-desktop,bg,6,6,6,yes
+3,"Thunderbird и електронна поща на Microsoft (Office365, Hotmail, outlook.com и др.)",https://support.mozilla.org/bg/kb/thunderbird-and-hotmail,bg,6,6,7,yes
+4,Ръчно конфигуриране на профил,https://support.mozilla.org/bg/kb/manual-account-configuration,bg,4,4,4,yes
+5,Известия в приложението,https://support.mozilla.org/bg/kb/notifications-thunderbird,bg,4,4,4,yes
+6,Редактор на настройките,https://support.mozilla.org/bg/kb/config-editor,bg,3,3,3,yes
+7,Нов имейл адрес,https://support.mozilla.org/bg/kb/new-email-address,bg,3,3,3,yes
+8,Персонализиран OAuth за Thunderbird,https://support.mozilla.org/bg/kb/tb-custom-oauth,bg,2,2,2,yes
+9,Показване на менютата и лентите с инструменти на Thunderbird,https://support.mozilla.org/bg/kb/display-thunderbird-menus-and-toolbar,bg,0,0,0,no
+10,Filelink за големи прикачени файлове,https://support.mozilla.org/bg/kb/filelink-za-golemi-prikacheni-fajlove,bg,0,0,0,no
+11,"Мениджър на пароли - запомняне, изтриване и промяна на пароли в Thunderbird",https://support.mozilla.org/bg/kb/password-manager-remember-delete-change-tb,bg,0,0,0,no

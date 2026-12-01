@@ -1,0 +1,258 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "ga-IE",
+  "count": 31,
+  "articles": [
+    {
+      "slug": "config-editor",
+      "title": "Eagarthóir Cumraíochta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ga-IE"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Nua i Thunderbird don Deasc",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ga-IE"
+    },
+    {
+      "slug": "filelink-large-attachments",
+      "title": "Filelink le haghaidh Ceangaltán Mór",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ga-IE"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "Fógraí san Fheidhmchlár",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ga-IE"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "Snáitheanna a ligean tharat",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ga-IE"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "OAuth Saincheaptha do Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ga-IE"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird agus ríomhphost Microsoft (Office365, Hotmail, outlook.com, srl.)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ga-IE"
+    },
+    {
+      "slug": "thunderbird-and-yahoo",
+      "title": "Fíordheimhniú OAuth2 le haghaidh Yahoo, AOL agus ATT",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ga-IE"
+    },
+    {
+      "slug": "find-what-version-thunderbird-you-are-using",
+      "title": "Aimsigh cén leagan de Thunderbird atá in úsáid agat",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ga-IE"
+    },
+    {
+      "slug": "microsoft-ews-graph-migration",
+      "title": "Aistriú ó Microsoft EWS go Graph Deireadh Fómhair 2026",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ga-IE"
+    },
+    {
+      "slug": "compacting-folders-potential-complications",
+      "title": "Ag dlúthú fillteán - Deacrachtaí féideartha",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ga-IE"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Iompórtáil socruithe agus sonraí isteach i Thunderbird for Android",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ga-IE"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "Cumraíocht Láimhe Chuntais",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ga-IE"
+    },
+    {
+      "slug": "unify-your-pop-email-accounts-global-inbox",
+      "title": "Aontaigh do chuntais ríomhphoist POP le bosca isteach domhanda",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ga-IE"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "Seoladh Ríomhphoist Nua",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ga-IE"
+    },
+    {
+      "slug": "thunderbird-and-exchange",
+      "title": "Thunderbird agus prótacail Microsoft (Exchange agus Graph)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ga-IE"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Ag Tosú le Thunderbird Pro",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ga-IE"
+    },
+    {
+      "slug": "how-create-and-use-mailing-lists-thunderbird",
+      "title": "Conas liostaí seoltaí a chruthú agus a úsáid ar Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ga-IE"
+    },
+    {
+      "slug": "compacting-folders",
+      "title": "Beachtú fillteán",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ga-IE"
+    },
+    {
+      "slug": "thunderbird-daily",
+      "title": "Thunderbird Laethúil",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ga-IE"
+    },
+    {
+      "slug": "thunderbird-beta",
+      "title": "Thunderbird Beta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ga-IE"
+    },
+    {
+      "slug": "thunderbird-release",
+      "title": "Thunderbird (Leagan Oifigiúil)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ga-IE"
+    },
+    {
+      "slug": "choosing-thunderbird-release-channel",
+      "title": "Conas cainéal eisiúna Thunderbird a roghnú",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ga-IE"
+    },
+    {
+      "slug": "custom-oauth-end-users",
+      "title": "OAuth saincheaptha d'úsáideoirí deiridh",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ga-IE"
+    },
+    {
+      "slug": "custom-oauth-advanced-users",
+      "title": "OAuth saincheaptha d'úsáideoirí le hardscileanna",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ga-IE"
+    },
+    {
+      "slug": "account-hub-thunderbird-desktop",
+      "title": "Mol Cuntais do Thunderbird ar an Deasc",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ga-IE"
+    },
+    {
+      "slug": "thunderbird-desktop-and-thundermail",
+      "title": "Thunderbird do ríomhaire deisce agus Thundermail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ga-IE"
+    },
+    {
+      "slug": "how-do-i-create-screenshot-my-problem",
+      "title": "Conas a chruthaim seat den scáileán de m'fhadhb?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ga-IE"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Nótaí eisiúna Thunderbird - Cad atá nua agus fadhbanna ar eolas",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ga-IE"
+    },
+    {
+      "slug": "blocking-sender",
+      "title": "Coisc seoltóir",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ga-IE"
+    },
+    {
+      "slug": "what-mozilla-maintenance-service",
+      "title": "Cad é an tSeirbhís Chothabhála Mozilla?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ga-IE"
+    }
+  ]
+}

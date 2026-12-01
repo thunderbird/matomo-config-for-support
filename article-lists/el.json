@@ -1,0 +1,1434 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "el",
+  "count": 178,
+  "articles": [
+    {
+      "slug": "katagraphe-problematos-stigmiotupo-othones",
+      "title": "Καταγραφή προβλήματος σε στιγμιότυπο οθόνης",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "egkatastash-toy-thunderbird-sta-windows",
+      "title": "Εγκατάσταση του Thunderbird στα Windows",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "ti-einai-uperesia-suntereses-mozilla",
+      "title": "Τι είναι η Υπηρεσία συντήρησης Mozilla;",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "metafora-dedomenwn-toy-thunderbird-se-neo-ypologisth",
+      "title": "Μεταφορά δεδομένων του Thunderbird σε νέο υπολογιστή",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "xrhsh-eikonikwn-kartwn-vcard",
+      "title": "Χρήση εικονικών καρτών (vCard)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "anoikth-anazhthsh",
+      "title": "Ανοικτή αναζήτηση",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "prophil-topothesia-apothekeuses-dedomenon-thunderbird",
+      "title": "Προφίλ: τοποθεσία αποθήκευσης μηνυμάτων και δεδομένων χρήστη του Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "sukhnes-eroteseis-thunderbird",
+      "title": "Συχνές ερωτήσεις για το Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "egkatastash-kai-xrhsh-le3ikoy-allhs-glwssas-tb",
+      "title": "Εγκατάσταση και χρήση λεξικού άλλης γλώσσας στο Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "sukhnes-eroteseis-prostheta-thunderbird",
+      "title": "Συχνές ερωτήσεις για τα πρόσθετα του Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "thunderbird-kai-sympatico",
+      "title": "Thunderbird και Sympatico",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "thunderbird-kai-att",
+      "title": "Thunderbird και AT&T",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "apostole-megalon-sunemmenon-arkheion-uperesia-filelink",
+      "title": "Αποστολή μεγάλων συνημμένων αρχείων με την υπηρεσία FileLink",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "egkatastase-thunderbird-linux",
+      "title": "Εγκατάσταση του Thunderbird σε Linux",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "egkatastash-toy-thunderbird-se-mac",
+      "title": "Εγκατάσταση του Thunderbird σε Mac",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "apegkatastash-toy-thunderbird",
+      "title": "Απεγκατάσταση του Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "enemerose-thunderbird-pio-prosphate-ekdose",
+      "title": "Ενημέρωση του Thunderbird στην πιο πρόσφατη έκδοση",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "apophuge-anaphora-apaton-tekhnikes-uposterixes-mozilla",
+      "title": "Αποφυγή και αναφορά απατών τεχνικής υποστήριξης της Mozilla",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "khrese-thunderbird-emerologio-google",
+      "title": "Χρήση του Thunderbird με το Ημερολόγιο Google",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "tautopoiese-oauth2-yahoo-aol-att",
+      "title": "Ταυτοποίηση OAuth2 για Yahoo, AOL και AT&T",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "dhmioyrgia-newn-hmerologiwn",
+      "title": "Δημιουργία νέων ημερολογίων",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "plhrofories-thunderbird-beta",
+      "title": "Πληροφορίες σχετικά με το Thunderbird Beta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "apanthsh-diakopwn",
+      "title": "Απάντηση διακοπών",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "ti-einai-synhmmeno-arxeio-winmaildat",
+      "title": "Τι είναι το συνημμένο αρχείο winmail.dat;",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "adynamia-diagrafhs-mhnymatwn",
+      "title": "Αδυναμία διαγραφής μηνυμάτων",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "yposthri3h-tb-exei-lh3ei-mac-os-x",
+      "title": "Η υποστήριξη του Thunderbird έχει λήξει για τα Mac OS X 10.6, 10.7 και 10.8",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "prosarmogh-hxoy-newn-email",
+      "title": "Προσαρμογή ήχου νέων email",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "e3agwgh-kai-koinopoihsh-hmerologiwn",
+      "title": "Εξαγωγή και κοινοποίηση ημερολογίων",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "nea-diey8ynsh-email",
+      "title": "Νέα διεύθυνση email",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "suntomeuseis-plektrologiou-gregore-ektelese-ergasion-thunderbird",
+      "title": "Συντομεύσεις πληκτρολογίου για γρήγορη εκτέλεση εργασιών στο Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "xrhsh-pollaplwn-profil",
+      "title": "Χρήση πολλαπλών προφίλ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "diafores-meta3y-toy-imap-kai-toy-pop3",
+      "title": "Διαφορές μεταξύ του IMAP και του POP3",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "allagh-diata3hs-toy-thunderbird",
+      "title": "Αλλαγή διάταξης του Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "syxnes-erwthseis-gia-thunderbird-78",
+      "title": "Συχνές ερωτήσεις για το Thunderbird 78",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "thunderbird-kai-comcast",
+      "title": "Thunderbird και Comcast",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "leitoyrgia-epilyshs-problhmatwn-toy-thunderbird",
+      "title": "Λειτουργία επίλυσης προβλημάτων του Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "parablepse-nematon-thunderbird",
+      "title": "Παράβλεψη νημάτων στο Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "telos-yposthri3hs-toy-thunderbird-se-xp-kai-vista",
+      "title": "Τέλος υποστήριξης του Thunderbird σε XP και Vista",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "yliko-sas-den-yposthrizetai-pleon-apo-thunderbird",
+      "title": "Το υλικό σας δεν υποστηρίζεται πλέον από το Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "apomakrusmeno-periekhomeno-menumata",
+      "title": "Απομακρυσμένο περιεχόμενο σε μηνύματα",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "adynamia-lhpshs-mhnymatwn",
+      "title": "Αδυναμία λήψης μηνυμάτων",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "syntomeyseis-plhktrologioy-gia-anazhthsh",
+      "title": "Συντομεύσεις πληκτρολογίου για αναζήτηση",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "emfanish-onomatwn-alla-oxi-diey8ynsewn-email",
+      "title": "Εμφάνιση ονομάτων, αλλά όχι διευθύνσεων email",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "epikindynoi-katalogoi",
+      "title": "Επικίνδυνοι κατάλογοι",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "allagh-protimhsewn-hmerologioy",
+      "title": "Αλλαγή προτιμήσεων ημερολογίου",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "dunatotetes-prosbasimotetas-thunderbird",
+      "title": "Δυνατότητες προσβασιμότητας του Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "pros8hkh-hmerologioy-eortwn",
+      "title": "Προσθήκη ημερολογίου εορτών",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "organwsh-mhnymatwn-me-xrhsh-filtrwn",
+      "title": "Οργάνωση μηνυμάτων με χρήση φίλτρων",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "grammh-grhgoroy-filtrarismatos",
+      "title": "Γραμμή γρήγορου φιλτραρίσματος",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "ypersyndesmoi-sta-mhnymata-den-leitoyrgoyn",
+      "title": "Οι υπερσύνδεσμοι στα μηνύματα δεν λειτουργούν",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "breite-poia-ekdosh-toy-thunderbird-xrhsimopoieite",
+      "title": "Βρείτε ποια έκδοση του Thunderbird χρησιμοποιείτε",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "adynamia-egkatastashs-pros8etwn-thunderbird",
+      "title": "Αδυναμία εγκατάστασης προσθέτων (επεκτάσεων ή θεμάτων) στο Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "pinakes-morfopoihsh-mhnymatwn-me-seires-kai-sthles",
+      "title": "Πίνακες - Μορφοποίηση μηνυμάτων με σειρές και στήλες",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "apenergopoihsh-allagh-arxikhs-selidas-thunderbird",
+      "title": "Απενεργοποίηση ή αλλαγή αρχικής σελίδας του Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "upographes-thunderbird",
+      "title": "Υπογραφές στο Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "egkatastash-pros8etwn-sto-thunderbird",
+      "title": "Εγκατάσταση προσθέτων στο Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "metabash-sto-thunderbird",
+      "title": "Μετάβαση στο Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "adynamia-afaireshs-pros8etwn-epektasewn-h-8ematwn",
+      "title": "Αδυναμία αφαίρεσης προσθέτων (επεκτάσεων ή θεμάτων)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "thunderbird-kai-gmail",
+      "title": "Thunderbird και Gmail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "thunderbird-elektroniko-takhudromeio-microsoft",
+      "title": "Thunderbird και ηλεκτρονικό ταχυδρομείο Microsoft (Office365, Hotmail, outlook.com κ.λπ.)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "apotyxia-enhmerwshs-logismikoy-toy-thunderbird",
+      "title": "Αποτυχία ενημέρωσης λογισμικού του Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "xrhsh-synhmmenwn-arxeiwn",
+      "title": "Χρήση συνημμένων αρχείων",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "probolh-menoy-kai-grammhs-ergaleiwn-toy-thunderbir",
+      "title": "Προβολή μενού και γραμμής εργαλείων του Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "primary-antika8ista-master-password-thunderbird",
+      "title": "Η φράση «primary password» αντικαθιστά τη φράση «master password» στο Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "allagh-hmeromhnias-h-wras-ekdhlwshs",
+      "title": "Αλλαγή της ημερομηνίας ή της ώρας μιας εκδήλωσης",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "diakheirise-kodikon-prosbases-thunderbird",
+      "title": "Διαχείριση κωδικών πρόσβασης: αποθήκευση, διαγραφή και αλλαγή κωδικών πρόσβασης στο Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "thunderbird-kai-logjam",
+      "title": "Thunderbird και Logjam",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "etiketes-mhnymatwn-kathgoriopoihsh-email-tb",
+      "title": "Ετικέτες μηνυμάτων - Κατηγοριοποίηση των email σας στο Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "lhpsh-teleytaias-ekdoshs-tb-windows-xp-vista",
+      "title": "Λήψη τελευταίας έκδοσης του Thunderbird στα Windows XP και Vista",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "xrhsh-taytothtwn",
+      "title": "Χρήση ταυτοτήτων",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "katarreyseis-toy-thunderbird",
+      "title": "Καταρρεύσεις του Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "epe3ergasia-ry8misewn-parametrwn",
+      "title": "Επεξεργασία ρυθμίσεων παραμέτρων",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "dhmioyrgia-epanalambanomenhs-ekdhlwshs",
+      "title": "Δημιουργία επαναλαμβανόμενης εκδήλωσης",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "enallage-logariasmo-pop-imap",
+      "title": "Εναλλαγή από λογαριασμό POP σε IMAP",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "gnwrimia-me-kyrio-para8yro-toy-thunderbird",
+      "title": "Γνωριμία με το κύριο παράθυρο του Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "arxeio8ethmena-mhnymata",
+      "title": "Αρχειοθετημένα μηνύματα",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "demiourgia-khrese-liston-allelographias-thunderbird",
+      "title": "Δημιουργία και χρήση λιστών αλληλογραφίας στο Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "antallage-ameson-menumaton-kai-sunomilies",
+      "title": "Ανταλλαγή άμεσων μηνυμάτων και συνομιλίες",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "diakheirise-prophil-demiourgia-diagraphe-prophil-thunderbird",
+      "title": "Διαχείριση προφίλ: δημιουργία και διαγραφή προφίλ στο Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "ergasia-me-tis-ekdhlwseis",
+      "title": "Εργασία με τις εκδηλώσεις",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "diamorfwsh-toy-lightning",
+      "title": "Διαμόρφωση του Lightning",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "epiloges-diamorfwshs-taytothtas",
+      "title": "Επιλογές διαμόρφωσης ταυτότητας",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "thunderbird-kanei-anepi8ymhtes-syndeseis",
+      "title": "Το Thunderbird κάνει ανεπιθύμητες συνδέσεις",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "egkatastash-8ematwn-allagh-emfanishs-thunderbird",
+      "title": "Εγκατάσταση θεμάτων για αλλαγή της εμφάνισης του Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "apokleismos-apostolea",
+      "title": "Αποκλεισμός αποστολέα",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "dhmioyrgia-neas-ekdhlwshs-h-ergasias",
+      "title": "Δημιουργία νέας εκδήλωσης ή εργασίας",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "diakheirise-enemeroseon-thunderbird",
+      "title": "Διαχείριση ενημερώσεων στο Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "katagraphe-epidoseon-thunderbird",
+      "title": "Καταγραφή επιδόσεων στο Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "dhmioyrgia-logariasmoy-omadas-syzhthsewn",
+      "title": "Δημιουργία λογαριασμού ομάδας συζητήσεων",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "sthles-listas-mhnymatwn",
+      "title": "Στήλες λίστας μηνυμάτων",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "prosarmogh-grammwn-ergaleiwn",
+      "title": "Προσαρμογή γραμμών εργαλείων",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "3exwristo-profil-ana-egkatastash-toy-thunderbird",
+      "title": "Ξεχωριστό προφίλ ανά εγκατάσταση του Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "sygxronismos-imap",
+      "title": "Συγχρονισμός IMAP",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "epiloges-parametropoihshs-synhmmenwn-arxeiwn",
+      "title": "Επιλογές παραμετροποίησης συνημμένων αρχείων",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "adynamia-apostolhs-mhnymatwn",
+      "title": "Αδυναμία αποστολής μηνυμάτων",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "pros8hkh-mhxanhs-anazhthshs-sthn-anoikth-anazhthsh",
+      "title": "Προσθήκη μηχανής αναζήτησης στην Ανοικτή αναζήτηση",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "prostasia-kwdikwn-prosbashs-thunderbird",
+      "title": "Προστασία κωδικών πρόσβασης στο Thunderbird με έναν κύριο κωδικό πρόσβασης",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "sumpiese-phakelon",
+      "title": "Συμπίεση φακέλων",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "apostolh-kai-lhpsh-mhnymatwn-sto-thunderbird",
+      "title": "Αποστολή και λήψη μηνυμάτων στο Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "kartela-asfaleia-ry8miseis-thunderbird",
+      "title": "Ρυθμίσεις της καρτέλας «Ασφάλεια» στο Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "ka8olikh-anazhthsh",
+      "title": "Καθολική αναζήτηση",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "enopoiese-logariasmon-allelographias-pop-katholika-eiserkhomena",
+      "title": "Ενοποίηση των λογαριασμών αλληλογραφίας POP στα καθολικά εισερχόμενα",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "prosklhsh-allwn-atomwn-se-ekdhlwseis",
+      "title": "Πρόσκληση άλλων ατόμων σε εκδηλώσεις",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "kartela-aporrhto-ry8miseis-thunderbird",
+      "title": "Καρτέλα «Απόρρητο» - Ρυθμίσεις απομακρυσμένου περιεχομένου και cookies στο Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "adynamia-xrhshs-profil-palaioterh-ekdosh-thunderbird",
+      "title": "Αδυναμία χρήσης προφίλ κατά την εκκίνηση παλαιότερης έκδοσης του Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "prosarmogh-morfhs-hmeromhnias-wras-thunderbird",
+      "title": "Προσαρμογή μορφής ημερομηνίας και ώρας στο Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "xeirokinhth-ry8mish-parametrwn-logariasmoy",
+      "title": "Χειροκίνητη ρύθμιση παραμέτρων λογαριασμού",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "epanadhmioyrgia-ths-ka8olikhs-bashs-dedomenwn",
+      "title": "Επαναδημιουργία της καθολικής βάσης δεδομένων",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "allagh-apo-imap-se-pop",
+      "title": "Αλλαγή από IMAP σε POP",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "sukhnes-eroteseis-allage-apo-imap-se-pop",
+      "title": "Συχνές ερωτήσεις για την αλλαγή από IMAP σε POP",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "periballon-xrhsth-toy-lightning",
+      "title": "Περιβάλλον χρήστη του Lightning",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "tropos-apostolhs-megaloy-synhmmenoy-arxeioy",
+      "title": "Τρόπος αποστολής μεγάλου συνημμένου αρχείου",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "thunderbird-kai-anepithumeta-menumata-spam",
+      "title": "Thunderbird και ανεπιθύμητα μηνύματα (spam)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "pi8anes-epiplokes-sympiesh-fakelwn",
+      "title": "Πιθανές επιπλοκές από τη συμπίεση των φακέλων",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "anixneysh-apaths-sto-thunderbird",
+      "title": "Ανίχνευση απάτης στο Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "maildir-thunderbird",
+      "title": "Maildir στο Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "eisagwgh-diatermatikh-kryptografhsh-thunderbird",
+      "title": "Εισαγωγή στη διατερματική κρυπτογράφηση στο Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "enallagh-probolwn-sthn-perioxh-fakelwn",
+      "title": "Εναλλαγή προβολών στην περιοχή φακέλων",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "openpgp-thunderbird-odhgies-syxnes-erwthseis",
+      "title": "OpenPGP στο Thunderbird - Οδηγίες και συχνές ερωτήσεις",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "pshfiakh-ypografh-kai-kryptografhsh-mhnymatwn",
+      "title": "Ψηφιακή υπογραφή και κρυπτογράφηση μηνυμάτων",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "zhthmata-enhmerwsewn-hmerologioy-me-thunderbird",
+      "title": "Ζητήματα ενημερώσεων ημερολογίου με το Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "anafora-katarreysewn-gia-thunderbird",
+      "title": "Αναφορά καταρρεύσεων για το Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "diey8ynsiodothsh-email",
+      "title": "Διευθυνσιοδότηση email",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "syndromes-se-roes-eidhsewn-kai-blog",
+      "title": "Συνδρομές σε ροές ειδήσεων και blog",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "glwssario-orwn-kai-typoi-logariasmwn",
+      "title": "Γλωσσάριο όρων και τύποι λογαριασμών",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "epiloges-diamorfwshs-logariasmwn",
+      "title": "Επιλογές διαμόρφωσης λογαριασμών",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "orismos-thunderbird-ws-proepiloghs-email",
+      "title": "Ορισμός του Thunderbird ως του προεπιλεγμένου προγράμματος email",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "energopoihsh-prosklhsewn-caldav-diakomisth",
+      "title": "Ενεργοποίηση προσκλήσεων σε ημερολόγια CalDAV με προγραμματισμό στον διακομιστή",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "kartela-gia-proxwrhmenoys-thunderbird",
+      "title": "Καρτέλα «Για προχωρημένους» - Ρυθμίσεις συστήματος, δικτύου, ενημερώσεων και άλλες σύνθετες προτιμήσεις του Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "xrhsh-apo8hkeymenwn-anazhthsewn",
+      "title": "Χρήση αποθηκευμένων αναζητήσεων",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "thunderbird-agnoei-episfaleis-idiothtes-kleidiwn-openpgp",
+      "title": "Το Thunderbird αγνοεί τις επισφαλείς ιδιότητες των κλειδιών OpenPGP",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "prosarmosmenh-egkatastash-thunderbird-windows",
+      "title": "Προσαρμοσμένη εγκατάσταση του Thunderbird στα Windows",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "ti-neo-yparxei-sto-thunderbird-102",
+      "title": "Τι νέο υπάρχει στο Thunderbird 102",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "mhnymata-apaithshs-adeiwn-epektaseis-thunderbird",
+      "title": "Μηνύματα απαίτησης αδειών για τις επεκτάσεις του Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "thunderbird-kai-kleidia-pseydwnymwn-openpgp",
+      "title": "Thunderbird και κλειδιά ψευδωνύμων OpenPGP",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "ry8mish-logariasmoy-email-xrhsh-e2ee",
+      "title": "Ρύθμιση λογαριασμού email για χρήση διατερματικής κρυπτογράφησης",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "kleidia-openpgp-endexetai-na-einai-ay8entika-plasta",
+      "title": "Τα κλειδιά OpenPGP ενδέχεται να είναι αυθεντικά ή πλαστά",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "proypo8esh-gia-apostolh-kryptografhmenoy-email",
+      "title": "Προϋπόθεση για την αποστολή κρυπτογραφημένου email",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "probolh-mhnymatwn-se-nhmata-sto-thunderbird",
+      "title": "Προβολή μηνυμάτων σε νήματα στο Thunderbird - ομαδοποίηση μηνυμάτων κατά συζήτηση",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "anaba8mish-apo-palaioterh-ekdosh-toy-thunderbird",
+      "title": "Αναβάθμιση από παλαιότερη έκδοση του Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "exagoge-prophil-thunderbird",
+      "title": "Εξαγωγή προφίλ από το Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "tautopoiese-microsoft-oauth-kai-thunderbird-2026",
+      "title": "Ταυτοποίηση Microsoft OAuth και Thunderbird (2026)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "apoysia-yposthri3hs-userchrome-usercontent",
+      "title": "Απουσία υποστήριξης για τα userChrome και userContent",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "syxnes-erwthseis-synomilies-matrix-thunderbird",
+      "title": "Συχνές ερωτήσεις για τις συνομιλίες Matrix στο Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "gnwstes-phges-gia-lhpsh-thunderbird",
+      "title": "Γνωστές πηγές για τη λήψη του Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "ti-neo-yparxei-thunderbird-115-supernova",
+      "title": "Τι νέο υπάρχει στο Thunderbird 115 Supernova",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "sukhnes-eroteseis-thunderbird-115-supernova",
+      "title": "Συχνές ερωτήσεις σχετικά με το Thunderbird 115 Supernova",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "enopoihmenh-grammh-ergaleiwn",
+      "title": "Ενοποιημένη γραμμή εργαλείων",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "eisagoge-kurio-parathuro-thunderbird-supernova",
+      "title": "Εισαγωγή στο κύριο παράθυρο του Thunderbird (Supernova και νεότερες εκδόσεις)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "anakthsh-dedomenwn-xrhsth-meta-enhmerwsh-thunderbird",
+      "title": "Ανάκτηση δεδομένων χρήστη που λείπουν μετά από ενημέρωση του Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "eisagoge-thunderbird",
+      "title": "Εισαγωγή στο Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "thlemetria-thunderbird",
+      "title": "Τηλεμετρία στο Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "eisagwgh-ry8misewn-dedomenwn-thunderbird",
+      "title": "Εισαγωγή ρυθμίσεων και δεδομένων στο Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "epalh8eysh-paketoy-egkatastashs-mozilla-thunderbird",
+      "title": "Επαλήθευση πακέτου εγκατάστασης του Mozilla Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "eisagoge-ruthmiseon-dedomenon-thunderbird-android",
+      "title": "Εισαγωγή ρυθμίσεων και δεδομένων στο Thunderbird για Android",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "plhrofories-thunderbird-daily",
+      "title": "Πληροφορίες σχετικά με το Thunderbird Daily",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "odegies-apoktese-prosopikou-pistopoietikou-smime-csr",
+      "title": "Οδηγίες για την απόκτηση προσωπικού πιστοποιητικού S/MIME δημιουργώντας ένα αρχείο CSR",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "epilogh-kanalioy-kykloforias-thunderbird",
+      "title": "Επιλογή καναλιού κυκλοφορίας στο Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "plerophories-thunderbird-release",
+      "title": "Πληροφορίες σχετικά με το Thunderbird Release",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "ti-neo-uparkhei-thunderbird-128-nebula",
+      "title": "Τι νέο υπάρχει στο Thunderbird 128 Nebula",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "semeioseis-ekdoses-tou-thunderbird-nees-prosthekes-kai-gnosta-zetemata",
+      "title": "Σημειώσεις έκδοσης του Thunderbird: νέες προσθήκες και γνωστά ζητήματα",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "ti-neo-uparkhei-thunderbird-upologistes",
+      "title": "Τι νέο υπάρχει στο Thunderbird για υπολογιστές",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "kartela-emphanise-diataxe-lista-menumaton-proboles-karton-pinaka-ruthmiseis-taxinomeses-nemata",
+      "title": "Καρτέλα «Εμφάνιση»: διάταξη, λίστα μηνυμάτων, προβολές καρτών και πίνακα, ρυθμίσεις ταξινόμησης και προβολής σε νήματα",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "plerophories-thunderbird-esr",
+      "title": "Πληροφορίες σχετικά με το Thunderbird ESR",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "eidopoieseis-neon-email-thunderbird",
+      "title": "Ειδοποιήσεις νέων email στο Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "thunderbird-exchange",
+      "title": "Thunderbird και Exchange",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "epiloges-kanaliou-paketa-snap-flatpak-thunderbird",
+      "title": "Επιλογές καναλιού για πακέτα Snap και Flatpak του Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "sukhnes-eroteseis-thunderbird-128-nebula",
+      "title": "Συχνές ερωτήσεις για το Thunderbird 128 Nebula",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "thunderbird-rosetta-macos",
+      "title": "Επιδιόρθωση μη εκκίνησης του Thunderbird σε macOS λόγω του Rosetta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "oauth2-thunderbird",
+      "title": "OAuth2 για το Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "thunderbird-upologistes-thundermail",
+      "title": "Thunderbird για υπολογιστές και Thundermail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "kentro-logariasmon-thunderbird-upologistes",
+      "title": "Κέντρο λογαριασμών στο Thunderbird για υπολογιστές",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "metabase-sustema-microsoft-ews-graph-oktobrios-2026",
+      "title": "Μετάβαση από το σύστημα Microsoft EWS στο Graph (Οκτώβριος 2026)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "close-tray-starting-154",
+      "title": "Κλείσιμο στην περιοχή ειδοποιήσεων από την έκδοση 154",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "prosarmosmeno-oauth-telikous-khrestes",
+      "title": "Προσαρμοσμένο OAuth για τελικούς χρήστες",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "custom-oauth-advanced-users",
+      "title": "Προσαρμοσμένο OAuth για προχωρημένους χρήστες",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Πρώτα βήματα με το Thunderbird Pro",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "Ειδοποιήσεις εντός εφαρμογής",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "el"
+    }
+  ]
+}

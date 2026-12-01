@@ -1,0 +1,186 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "bn",
+  "count": 22,
+  "articles": [
+    {
+      "slug": "filelink-large-attachments",
+      "title": "বড় সংযুক্তিসমূহের জন্য ফাইললিংক",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bn"
+    },
+    {
+      "slug": "moving-thunderbird-data-to-a-new-computer",
+      "title": "একটি নতুন কম্পিউটারে থান্ডারবার্ডের তথ্য নিয়ে আসা",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bn"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "টপিক উপেক্ষা করা",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bn"
+    },
+    {
+      "slug": "what-happened-thunderbird-file-edit-and-view-menus",
+      "title": "থান্ডারবার্ড এর File, Edit, এবং View মেনুর কী হয়েছে?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bn"
+    },
+    {
+      "slug": "signatures",
+      "title": "স্বাক্ষর",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bn"
+    },
+    {
+      "slug": "ম্যাসেজ এর উপরে অথবা নিচে জবাব দিন",
+      "title": "ম্যাসেজ এর উপরে অথবা নিচে জবাব দিন",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bn"
+    },
+    {
+      "slug": "profiles-tb",
+      "title": "থান্ডারবার্ড প্রোফাইল",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bn"
+    },
+    {
+      "slug": "thunderbird-and-gmail",
+      "title": "Thunderbird এবং Gmail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bn"
+    },
+    {
+      "slug": "how-do-i-create-screenshot-my-problem",
+      "title": "আমি কিভাবে আমার সমস্যার একটা স্ক্রীনশট তৈরী করব ?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bn"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "ম্যানুয়াল অ্যাকাউন্ট কনফিগারেশন",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bn"
+    },
+    {
+      "slug": "what-mozilla-maintenance-service",
+      "title": "মজিলা রক্ষণাবেক্ষণ পরিষেবা কী?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bn"
+    },
+    {
+      "slug": "using-lightning-google-calendar",
+      "title": "Google Calendar সাথে Lightning ব্যাবহার করা",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bn"
+    },
+    {
+      "slug": "updating-thunderbird",
+      "title": "Thunderbird আপডেট",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bn"
+    },
+    {
+      "slug": "cannot-receive-messages",
+      "title": "বার্তা গ্রহণ করতে পারছেন না",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bn"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird এবং Hotmail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bn"
+    },
+    {
+      "slug": "মাস্টার পাসওয়ার্ড",
+      "title": "মাস্টার পাসওয়ার্ড",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bn"
+    },
+    {
+      "slug": "ওপেন-সার্চ",
+      "title": "ওপেন সার্চ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bn"
+    },
+    {
+      "slug": "installing-and-using-another-language-dictionary",
+      "title": "ইনস্টল এবং ব্যবহার অন্য ভাষার অভিধান",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bn"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "নতুন ইমেইল ঠিকানা",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bn"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Thunderbird ডেস্কটপে নতুন যা আছে",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bn"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "অ্যাপ-মধ্যস্থ বিজ্ঞপ্তি",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bn"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "Thunderbird এর জন্য কাস্টম OAuth",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "bn"
+    }
+  ]
+}

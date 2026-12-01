@@ -1,0 +1,90 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "ro",
+  "count": 10,
+  "articles": [
+    {
+      "slug": "new-email-address",
+      "title": "Adresă nouă de e-mail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ro"
+    },
+    {
+      "slug": "lansare-thunderbird",
+      "title": "Lansare Thundrbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ro"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird și e-mailul Microsoft (Office365, Hotmail, outlook.com etc.)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ro"
+    },
+    {
+      "slug": "config-editor",
+      "title": "Editorul de configurare",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ro"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Noutăți în Thunderbird Desktop",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ro"
+    },
+    {
+      "slug": "filelink-large-attachments",
+      "title": "Filelink pentru atașamente mari",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ro"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "Notificări în aplicație",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ro"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "Ignorarea conversațiilor",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ro"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "Configurarea manuală a contului",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ro"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "OAuth personalizat pentru Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ro"
+    }
+  ]
+}

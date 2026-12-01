@@ -1,0 +1,522 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "zh-TW",
+  "count": 64,
+  "articles": [
+    {
+      "slug": "filelink-large-attachments",
+      "title": "以雲端檔案鏈結功能傳送大檔案",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "add-search-engine-open-search",
+      "title": "新增搜尋引擎到開放式搜尋框",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "blocking-sender",
+      "title": "封鎖寄件者",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "thunderbird-faq",
+      "title": "Thunderbird FAQ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "keyboard-shortcuts",
+      "title": "鍵盤操作捷徑 TB",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "add-ons-and-extensions-faq",
+      "title": "附加元件與延伸套件 FAQ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "手動帳號設定",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "instant-messaging-and-chat",
+      "title": "即時通訊與聊天",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "thunderbird-and-gmail",
+      "title": "Thunderbird 與 Gmail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "Thunderbird-檔案-編輯-檢視-選單-怎麼了",
+      "title": "Thunderbird的檔案、編輯、與檢視選單怎麼了？",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "加入-假日-行事曆",
+      "title": "加入假日行事曆",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "thunderbird-crashes",
+      "title": "Thunderbird 發生錯誤",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "thunderbird",
+      "title": "更新 Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "safe-mode-tb",
+      "title": "Thunderbird 安全模式",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "using-lightning-google-calendar",
+      "title": "與 Google 日曆一起使用 Lightning",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "moving-thunderbird-data-to-a-new-computer",
+      "title": "移動 Thunderbird 的資料到新電腦",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "signatures",
+      "title": "郵件簽名檔",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "忽略討論串",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "how-do-i-create-screenshot-my-problem",
+      "title": "如何為我遇到的問題擷取螢幕截圖？",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "configuring-lightning",
+      "title": "設置 Lightning 行事曆",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "avoid-and-report-mozilla-tech-support-scams",
+      "title": "避開技術支援詐騙並回報給 Mozilla",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "profiles-tb",
+      "title": "Thunderbird 設定檔",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "installing-thunderbird-windows",
+      "title": "在 Windows 上安裝 Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "switching-thunderbird",
+      "title": "轉移至 Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "what-mozilla-maintenance-service",
+      "title": "什麼是 Mozilla 維護服務？",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "what-winmaildat-attachment-zhtw",
+      "title": "winmail.dat附件檔案是什麼?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "remote-content-in-messages",
+      "title": "訊息中的遠端內容",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "thunderbird-and-junk-spam-messages",
+      "title": "Thunderbird 與垃圾信件",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "thunderbird-import",
+      "title": "匯入設定和資料數據到 Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "thunderbird-rosetta-macos",
+      "title": "修正 Thunderbird 因 Rosetta 而無法在 macOS 上開啟的問題",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "installing-thunderbird-linux",
+      "title": "在 Linux 上安裝 Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "channel-choices-thunderbird-snap-and-flatpak",
+      "title": "Thunderbird Snap 和 Flatpak 的頻道選擇",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "將設定與資料匯入 Thunderbird for Android",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "tb-oauth",
+      "title": "Thunderbird 的 OAuth2",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "microsoft-oauth-authentication-and-thunderbird-202",
+      "title": "2026 年的 Microsoft OAuth 驗證與 Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Thunderbird 桌面版新功能",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "thunderbird-beta",
+      "title": "Thunderbird Beta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "protect-your-thunderbird-passwords-primary-password",
+      "title": "使用主控密碼保護您的 Thunderbird 密碼",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Thunderbird 版本資訊 – 新功能與已知問題",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "thunderbird-desktop-and-thundermail",
+      "title": "Thunderbird 桌面版與 Thundermail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "account-hub-thunderbird-desktop",
+      "title": "Thunderbird 桌面版帳號中心",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "compacting-folders",
+      "title": "壓縮資料夾",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "how-create-and-use-mailing-lists-thunderbird",
+      "title": "如何在 Thunderbird 上建立與使用郵件清單",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "thunderbird-and-exchange",
+      "title": "Thunderbird 與微軟協定（Exchange 與 Graph）",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "microsoft-ews-graph-migration",
+      "title": "微軟 EWS 至 Graph 遷移 2026 年 10 月",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "unify-your-pop-email-accounts-global-inbox",
+      "title": "將您的 POP 電子郵件帳號整合至全域收件匣",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "close-tray-starting-154",
+      "title": "自 154 版起可關閉至系統匣",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird 與 Microsoft 電子郵件（Office365、Hotmail、outlook.com 等等）",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "thunderbird-and-yahoo",
+      "title": "Yahoo、AOL 與 ATT 的 OAuth2 驗證",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "custom-oauth-end-users",
+      "title": "終端使用者的自訂 OAuth",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "custom-oauth-advanced-users",
+      "title": "為進階使用者提供的自訂 OAuth",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "Thunderbird 的自訂 OAuth",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "new-email-notifications-thunderbird",
+      "title": "Thunderbird 的新郵件通知",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "thunderbird-release",
+      "title": "Thunderbird 發行版本",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "choosing-thunderbird-release-channel",
+      "title": "如何選擇 Thunderbird 發行頻道",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "thunderbird-daily",
+      "title": "Thunderbird 每日版",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "dedicated-profile-thunderbird-installation",
+      "title": "Thunderbird 各安裝版本的專用設定檔",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Thunderbird Pro 入門指南",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "find-what-version-thunderbird-you-are-using",
+      "title": "找出您正在使用的 Thunderbird 版本",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "config-editor",
+      "title": "設定編輯器",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "compacting-folders-potential-complications",
+      "title": "壓縮資料夾 - 潛在問題",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "應用程式內通知",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "新的電子郵件地址",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "profiling-thunderbird-performance",
+      "title": "紀錄 Thunderbird 效能資訊",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "zh-TW"
+    }
+  ]
+}

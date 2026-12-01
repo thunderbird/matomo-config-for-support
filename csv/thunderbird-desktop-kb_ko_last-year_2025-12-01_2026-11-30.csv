@@ -1,0 +1,76 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,키보드 단축키 TB,https://support.mozilla.org/ko/kb/keyboard-shortcuts,ko,111,110,124,yes
+2,154 버전부터 트레이로 닫기,https://support.mozilla.org/ko/kb/close-tray-starting-154,ko,81,81,83,yes
+3,글타래 무시,https://support.mozilla.org/ko/kb/ignore-threads,ko,53,53,58,yes
+4,Thunderbird 릴리스 채널을 선택하는 방법,https://support.mozilla.org/ko/kb/choosing-thunderbird-release-channel,ko,37,37,50,yes
+5,보관된 메시지,https://support.mozilla.org/ko/kb/archived-messages,ko,20,20,23,yes
+6,발신자 차단하기,https://support.mozilla.org/ko/kb/blocking-sender,ko,19,18,20,yes
+7,Thunderbird용 사용자 지정 OAuth,https://support.mozilla.org/ko/kb/tb-custom-oauth,ko,18,18,24,yes
+8,Thunderbird Snap 및 Flatpak 채널 선택,https://support.mozilla.org/ko/kb/channel-choices-thunderbird-snap-and-flatpak,ko,12,12,12,yes
+9,Thunderbird FAQ,https://support.mozilla.org/ko/kb/thunderbird-faq,ko,11,11,16,yes
+10,Thunderbird 및 Microsoft 프로토콜 (Exchange 및 Graph),https://support.mozilla.org/ko/kb/thunderbird-and-exchange,ko,8,8,8,yes
+11,설정 편집기,https://support.mozilla.org/ko/kb/config-editor,ko,4,4,4,yes
+12,Thunderbird Pro 시작하기,https://support.mozilla.org/ko/kb/getting-started-thunderbird-pro,ko,4,4,4,yes
+13,Thunderbird for Android로 설정 및 데이터 가져오기,https://support.mozilla.org/ko/kb/thunderbird-android-import,ko,3,3,9,yes
+14,Open Search,https://support.mozilla.org/ko/kb/open-search,ko,2,2,2,yes
+15,"Yahoo, AOL, ATT OAuth2 인증",https://support.mozilla.org/ko/kb/thunderbird-and-yahoo,ko,2,2,2,yes
+16,Thunderbird 데일리,https://support.mozilla.org/ko/kb/thunderbird-daily,ko,2,2,3,yes
+17,Open Search에 검색 사이트 추가하기,https://support.mozilla.org/ko/kb/add-search-engine-open-search,ko,1,1,1,yes
+18,폴더 압축 - 잠재적인 문제점,https://support.mozilla.org/ko/kb/compacting-folders-potential-complications,ko,1,1,1,yes
+19,Thunderbird에서 메일링 리스트를 만들고 사용하는 방법,https://support.mozilla.org/ko/kb/how-create-and-use-mailing-lists-thunderbird,ko,1,1,1,yes
+20,Thunderbird의 새 이메일 알림,https://support.mozilla.org/ko/kb/new-email-notifications-thunderbird,ko,1,1,1,yes
+21,Thunderbird 데스크톱의 새로운 기능,https://support.mozilla.org/ko/kb/new-thunderbird-desktop,ko,1,1,1,yes
+22,Thunderbird용 OAuth2,https://support.mozilla.org/ko/kb/tb-oauth,ko,1,1,1,yes
+23,Thunderbird 데스크톱용 및 Thundermail,https://support.mozilla.org/ko/kb/thunderbird-desktop-and-thundermail,ko,1,1,1,yes
+24,Thunderbird 데스크톱용 계정 허브,https://support.mozilla.org/ko/kb/account-hub-thunderbird-desktop,ko,0,0,0,no
+25,이메일 주소 작성하기,https://support.mozilla.org/ko/kb/addressing-email,ko,0,0,0,no
+26,Mozilla 기술 지원 사기 방지 및 신고하기,https://support.mozilla.org/ko/kb/avoid-and-report-mozilla-tech-support-scams,ko,0,0,0,no
+27,bug1031721,https://support.mozilla.org/ko/kb/bug1031721,ko,0,0,0,no
+28,Thunderbird 캘린더 업데이트 이슈,https://support.mozilla.org/ko/kb/calendar-updates-issues-thunderbird,ko,0,0,0,no
+29,메시지를 받을 수 없습니다,https://support.mozilla.org/ko/kb/cannot-receive-messages,ko,0,0,0,no
+30,메시지를 보낼 수 없습니다,https://support.mozilla.org/ko/kb/cannot-send-messages,ko,0,0,0,no
+31,캘린더 환경 설정 변경하기,https://support.mozilla.org/ko/kb/changing-calendar-preferences,ko,0,0,0,no
+32,폴더 압축하기,https://support.mozilla.org/ko/kb/compacting-folders,ko,0,0,0,no
+33,새로운 일정 또는 업무 추가하기,https://support.mozilla.org/ko/kb/creating-a-new-event-or-task,ko,0,0,0,no
+34,새 캘린더 만들기,https://support.mozilla.org/ko/kb/creating-new-calendars,ko,0,0,0,no
+35,고급 사용자를 위한 사용자 지정 OAuth,https://support.mozilla.org/ko/kb/custom-oauth-advanced-users,ko,0,0,0,no
+36,최종 사용자를 위한 사용자 지정 OAuth,https://support.mozilla.org/ko/kb/custom-oauth-end-users,ko,0,0,0,no
+37,Thunderbird 설치별 전용 프로필,https://support.mozilla.org/ko/kb/dedicated-profile-thunderbird-installation,ko,0,0,0,no
+38,Thunderbird 메뉴와 툴바 표시하기,https://support.mozilla.org/ko/kb/display-thunderbird-menus-and-toolbar,ko,0,0,0,no
+39,대용량 파일 링크 첨부하기,https://support.mozilla.org/ko/kb/filelink-large-attachments,ko,0,0,0,no
+40,사용 중인 Thunderbird 버전 확인하기,https://support.mozilla.org/ko/kb/find-what-version-thunderbird-you-are-using,ko,0,0,0,no
+41,지원 포럼 문의 용 스크린샷 생성 방법,https://support.mozilla.org/ko/kb/how-do-i-create-screenshot-my-problem,ko,0,0,0,no
+42,IMAP 동기화,https://support.mozilla.org/ko/kb/imap-synchronization,ko,0,0,0,no
+43,Linux에서 Thunderbird 설치하기,https://support.mozilla.org/ko/kb/installing-thunderbird-linux,ko,0,0,0,no
+44,맥에서 Thunderbird 설치하기,https://support.mozilla.org/ko/kb/installing-thunderbird-on-mac,ko,0,0,0,no
+45,windows 에 thunderbird 설치하기,https://support.mozilla.org/ko/kb/installing-thunderbird-windows,ko,0,0,0,no
+46,수동으로 계정 설정하기,https://support.mozilla.org/ko/kb/manual-account-configuration,ko,0,0,0,no
+47,Microsoft EWS to Graph 마이그레이션 2026년 10월,https://support.mozilla.org/ko/kb/microsoft-ews-graph-migration,ko,0,0,0,no
+48,2023년의 Thunderbird와 Microsoft OAuth 인증,https://support.mozilla.org/ko/kb/microsoft-oauth-authentication-and-thunderbird-202,ko,0,0,0,no
+49,Thunderbird 데이터를 새로운 컴퓨터로 옮기기,https://support.mozilla.org/ko/kb/moving-thunderbird-data-to-a-new-computer,ko,0,0,0,no
+50,앱 내 알림,https://support.mozilla.org/ko/kb/notifications-thunderbird,ko,0,0,0,no
+51,필터를 사용하여 메시지 정리하기,https://support.mozilla.org/ko/kb/organize-your-messages-using-filters,ko,0,0,0,no
+52,프로파일 관리 방법,https://support.mozilla.org/ko/kb/profiles-tb,ko,0,0,0,no
+53,Thunderbird에서 기본 비밀번호를 통해 비밀번호 보호하기,https://support.mozilla.org/ko/kb/protect-your-thunderbird-passwords-master-password,ko,0,0,0,no
+54,전역 데이터베이스 재구축,https://support.mozilla.org/ko/kb/rebuilding-global-database,ko,0,0,0,no
+55,메시지의 외부 콘텐츠,https://support.mozilla.org/ko/kb/remote-content-in-messages,ko,0,0,0,no
+56,기본 메일 클라이언트를 Thunderbird로 변경하기,https://support.mozilla.org/ko/kb/switching-thunderbird,ko,0,0,0,no
+57,Thunderbird 안전 모드,https://support.mozilla.org/ko/kb/thunderbird 안전 모드,ko,0,0,0,no
+58,Thunderbird와 Gmail,https://support.mozilla.org/ko/kb/thunderbird-and-gmail,ko,0,0,0,no
+59,"Thunderbird 및 Microsoft 이메일 (Office365, Hotmail, outlook.com 등)",https://support.mozilla.org/ko/kb/thunderbird-and-hotmail,ko,0,0,0,no
+60,Thunderbird로 정크/스팸 메세지 관리,https://support.mozilla.org/ko/kb/thunderbird-and-junk-spam-messages,ko,0,0,0,no
+61,Thunderbird Beta,https://support.mozilla.org/ko/kb/thunderbird-beta,ko,0,0,0,no
+62,Thunderbird Release 채널,https://support.mozilla.org/ko/kb/thunderbird-release,ko,0,0,0,no
+63,Thunderbird 릴리스 노트 - 새로운 기능 및 알려진 문제,https://support.mozilla.org/ko/kb/thunderbird-release-notes-whats-new-and-known-issu,ko,0,0,0,no
+64,Rosetta로 인해 macOS에서 Thunderbird가 열리지 않는 문제 해결,https://support.mozilla.org/ko/kb/thunderbird-rosetta-macos,ko,0,0,0,no
+65,Thunderbird 업데이트 실패하는 경우,https://support.mozilla.org/ko/kb/thunderbird-software-update-failed,ko,0,0,0,no
+66,전역 받은 편지함으로 POP 이메일 계정 통합하기,https://support.mozilla.org/ko/kb/unify-your-pop-email-accounts-global-inbox,ko,0,0,0,no
+67,Thunderbird 제거하기,https://support.mozilla.org/ko/kb/uninstall-thunderbird,ko,0,0,0,no
+68,Thunderbird 업데이트하기,https://support.mozilla.org/ko/kb/updating-thunderbird,ko,0,0,0,no
+69,Google 캘린더에서 Lightning 사용하기,https://support.mozilla.org/ko/kb/using-lightning-google-calendar,ko,0,0,0,no
+70,부재중 메시지 답장,https://support.mozilla.org/ko/kb/vacation-response,ko,0,0,0,no
+71,Mozilla Maintenance Service 프로그램 소개,https://support.mozilla.org/ko/kb/what-mozilla-maintenance-service,ko,0,0,0,no
+72,WINMAIL.DAT 첨부 파일은 무엇입니까?,https://support.mozilla.org/ko/kb/what-winmaildat-attachment,ko,0,0,0,no
+73,사전에서 다른 언어를 설치하고 사용하는 방법,https://support.mozilla.org/ko/kb/사전에서 다른 언어를 설치하고 사용하는 방법,ko,0,0,0,no
+74,새로운 이메일 주소,https://support.mozilla.org/ko/kb/새로운 이메일 주소,ko,0,0,0,no
+75,위험한 디렉토리,https://support.mozilla.org/ko/kb/위험한 디렉토리-Thunderbird-계정 설정,ko,0,0,0,no

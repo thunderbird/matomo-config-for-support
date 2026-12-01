@@ -1,0 +1,82 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "ne-NP",
+  "count": 9,
+  "articles": [
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird र Microsoft इमेल (Office365, Hotmail, outlook.com, आदि)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ne-NP"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "म्यानुअल खाता कन्फिगरेसन",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ne-NP"
+    },
+    {
+      "slug": "config-editor",
+      "title": "कन्फिग सम्पादक",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ne-NP"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Thunderbird डेस्कटपमा नयाँ कुराहरू",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ne-NP"
+    },
+    {
+      "slug": "filelink-large-attachments",
+      "title": "ठुला एट्याचमेन्टहरूका लागि फाइललिङ्क",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ne-NP"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "नयाँ इमेल ठेगाना",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ne-NP"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "इन-एप सूचनाहरू",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ne-NP"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "थ्रेडहरूलाई बेवास्ता गर्दै",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ne-NP"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "Thunderbird को लागि कस्टम OAuth",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ne-NP"
+    }
+  ]
+}

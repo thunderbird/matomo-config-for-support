@@ -1,0 +1,34 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,મોકલનારને અવરોધિત કરવું,https://support.mozilla.org/gu-IN/kb/blocking-sender,gu-IN,6,3,6,yes
+2,રૂપરેખા સંપાદક,https://support.mozilla.org/gu-IN/kb/config-editor,gu-IN,3,3,3,yes
+3,મોટા જોડાણો માટે Filelink,https://support.mozilla.org/gu-IN/kb/filelink-large-attachments,gu-IN,3,3,3,yes
+4,Thunderbird for Android માં સેટિંગ્સ અને ડેટા આયાત કરો,https://support.mozilla.org/gu-IN/kb/thunderbird-android-import,gu-IN,3,3,3,yes
+5,ફોલ્ડર્સ સંકુચિત કરવા,https://support.mozilla.org/gu-IN/kb/compacting-folders,gu-IN,2,1,2,yes
+6,Linux પર Thunderbird ઇન્સ્ટોલ કરો,https://support.mozilla.org/gu-IN/kb/installing-thunderbird-linux,gu-IN,2,2,2,yes
+7,Thunderbird ડેસ્કટોપમાં નવું,https://support.mozilla.org/gu-IN/kb/new-thunderbird-desktop,gu-IN,2,2,2,yes
+8,Thunderbird પ્રકાશન નોંધો - નવું શું છે અને જાણીતી સમસ્યાઓ,https://support.mozilla.org/gu-IN/kb/thunderbird-release-notes-whats-new-and-known-issu,gu-IN,2,2,2,yes
+9,થ્રેડોને અવગણી રહ્યા છીએ,https://support.mozilla.org/gu-IN/kb/ignore-threads,gu-IN,1,1,1,yes
+10,મેન્યુઅલ એકાઉન્ટ કન્ફિગરેશન,https://support.mozilla.org/gu-IN/kb/manual-account-configuration,gu-IN,1,1,1,yes
+11,ઍપમાં સૂચનાઓ,https://support.mozilla.org/gu-IN/kb/notifications-thunderbird,gu-IN,1,1,1,yes
+12,Thunderbird અને Microsoft પ્રોટોકોલ્સ (Exchange અને Graph),https://support.mozilla.org/gu-IN/kb/thunderbird-and-exchange,gu-IN,1,1,1,yes
+13,"Thunderbird અને માઈક્રોસોફ્ટ ઈમેલ (Office365, Hotmail, outlook.com, વગેરે)",https://support.mozilla.org/gu-IN/kb/thunderbird-and-hotmail,gu-IN,1,1,1,yes
+14,"Yahoo, AOL અને ATT માટે OAuth2 પ્રમાણીકરણ",https://support.mozilla.org/gu-IN/kb/thunderbird-and-yahoo,gu-IN,1,1,1,yes
+15,Thunderbird દૈનિક,https://support.mozilla.org/gu-IN/kb/thunderbird-daily,gu-IN,1,1,1,yes
+16,Thunderbird રીલીઝ,https://support.mozilla.org/gu-IN/kb/thunderbird-release,gu-IN,1,1,1,yes
+17,Thunderbird ડેસ્કટોપ માટે એકાઉન્ટ હબ,https://support.mozilla.org/gu-IN/kb/account-hub-thunderbird-desktop,gu-IN,0,0,0,no
+18,Thunderbird રિલીઝ ચેનલ કેવી રીતે પસંદ કરવી,https://support.mozilla.org/gu-IN/kb/choosing-thunderbird-release-channel,gu-IN,0,0,0,no
+19,ફોલ્ડર્સ કોમ્પેક્ટ કરવા - સંભવિત ગૂંચવણો,https://support.mozilla.org/gu-IN/kb/compacting-folders-potential-complications,gu-IN,0,0,0,no
+20,અદ્યતન વપરાશકર્તાઓ માટે કસ્ટમ OAuth,https://support.mozilla.org/gu-IN/kb/custom-oauth-advanced-users,gu-IN,0,0,0,no
+21,અંતિમ વપરાશકર્તાઓ માટે કસ્ટમ OAuth,https://support.mozilla.org/gu-IN/kb/custom-oauth-end-users,gu-IN,0,0,0,no
+22,તમે Thunderbird નું કયું સંસ્કરણ વાપરી રહ્યા છો તે શોધો,https://support.mozilla.org/gu-IN/kb/find-what-version-thunderbird-you-are-using,gu-IN,0,0,0,no
+23,Thunderbird Pro ની શરૂઆત કરવી,https://support.mozilla.org/gu-IN/kb/getting-started-thunderbird-pro,gu-IN,0,0,0,no
+24,Thunderbird પર મેઇલિંગ લિસ્ટ કેવી રીતે બનાવવું અને તેનો ઉપયોગ કેવી રીતે કરવો,https://support.mozilla.org/gu-IN/kb/how-create-and-use-mailing-lists-thunderbird,gu-IN,0,0,0,no
+25,મારી સમસ્યાનો સ્ક્રીનશોટ હું કેવી રીતે બનાવી શકું?,https://support.mozilla.org/gu-IN/kb/how-do-i-create-screenshot-my-problem,gu-IN,0,0,0,no
+26,Microsoft EWS થી Graph માઇગ્રેશન ઓક્ટોબર 2026,https://support.mozilla.org/gu-IN/kb/microsoft-ews-graph-migration,gu-IN,0,0,0,no
+27,નવું ઇમેઇલ સરનામું,https://support.mozilla.org/gu-IN/kb/new-email-address,gu-IN,0,0,0,no
+28,Thunderbird માટે કસ્ટમ OAuth,https://support.mozilla.org/gu-IN/kb/tb-custom-oauth,gu-IN,0,0,0,no
+29,Thunderbird Beta,https://support.mozilla.org/gu-IN/kb/thunderbird-beta,gu-IN,0,0,0,no
+30,ડેસ્કટોપ માટે Thunderbird અને Thundermail,https://support.mozilla.org/gu-IN/kb/thunderbird-desktop-and-thundermail,gu-IN,0,0,0,no
+31,વૈશ્વિક ઇનબોક્સ સાથે તમારા POP ઇમેઇલ ખાતાઓને એકીકૃત કરો,https://support.mozilla.org/gu-IN/kb/unify-your-pop-email-accounts-global-inbox,gu-IN,0,0,0,no
+32,Mozilla Maintenance Service શું છે?,https://support.mozilla.org/gu-IN/kb/what-mozilla-maintenance-service,gu-IN,0,0,0,no
+33,વિન્ડોઝ પર થન્ડરબર્ડ સ્થાપિત,https://support.mozilla.org/gu-IN/kb/વિન્ડોઝ-થન્ડરબર્ડ-સ્થાપિત,gu-IN,0,0,0,no

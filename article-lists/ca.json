@@ -1,0 +1,274 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "ca",
+  "count": 33,
+  "articles": [
+    {
+      "slug": "config-editor",
+      "title": "Editor de configuració",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ca"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Novetats en el Thunderbird d'escriptori",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ca"
+    },
+    {
+      "slug": "filelink-large-attachments",
+      "title": "Filelink per a fitxers adjunts grans",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ca"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "Notificacions en l'aplicació",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ca"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "Ignorar els fils de conversa",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ca"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "OAuth personalitzat per al Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ca"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird i el correu electrònic de Microsoft (Office365, Hotmail, outlook.com, etc.)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ca"
+    },
+    {
+      "slug": "thunderbird-and-yahoo",
+      "title": "Autenticació OAuth2 per a Yahoo, AOL i ATT",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ca"
+    },
+    {
+      "slug": "microsoft-ews-graph-migration",
+      "title": "Migració de Microsoft EWS a Graph l'octubre de 2026",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ca"
+    },
+    {
+      "slug": "find-what-version-thunderbird-you-are-using",
+      "title": "Esbrineu quina versió del Thunderbird esteu utilitzant",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ca"
+    },
+    {
+      "slug": "compacting-folders-potential-complications",
+      "title": "Compactar carpetes: possibles complicacions",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ca"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Importa paràmetres i dades al Thunderbird for Android",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ca"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "Configuració manual del compte",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ca"
+    },
+    {
+      "slug": "unify-your-pop-email-accounts-global-inbox",
+      "title": "Unifiqueu els vostres comptes de correu electrònic POP amb una safata d'entrada global",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ca"
+    },
+    {
+      "slug": "thunderbird-and-exchange",
+      "title": "Thunderbird i els protocols de Microsoft (Exchange i Graph)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ca"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Com començar amb el Thunderbird Pro",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ca"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "Nova adreça electrònica",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ca"
+    },
+    {
+      "slug": "how-create-and-use-mailing-lists-thunderbird",
+      "title": "Com crear i utilitzar llistes de correu en el Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ca"
+    },
+    {
+      "slug": "compacting-folders",
+      "title": "Compactar carpetes",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ca"
+    },
+    {
+      "slug": "thunderbird-daily",
+      "title": "Thunderbird Daily",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ca"
+    },
+    {
+      "slug": "thunderbird-beta",
+      "title": "Thunderbird Beta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ca"
+    },
+    {
+      "slug": "thunderbird-release",
+      "title": "Thunderbird de llançament",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ca"
+    },
+    {
+      "slug": "choosing-thunderbird-release-channel",
+      "title": "Com seleccionar un canal de llançament del Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ca"
+    },
+    {
+      "slug": "custom-oauth-advanced-users",
+      "title": "OAuth personalitzat per a usuaris avançats",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ca"
+    },
+    {
+      "slug": "custom-oauth-end-users",
+      "title": "OAuth personalitzat per als usuaris finals",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ca"
+    },
+    {
+      "slug": "account-hub-thunderbird-desktop",
+      "title": "Centre de comptes per al Thunderbird d'escriptori",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ca"
+    },
+    {
+      "slug": "thunderbird-desktop-and-thundermail",
+      "title": "Thunderbird per a ordinador i Thundermail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ca"
+    },
+    {
+      "slug": "how-do-i-create-screenshot-my-problem",
+      "title": "Com puc fer una captura de pantalla del meu problema?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ca"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Notes de la versió del Thunderbird - Novetats i problemes coneguts",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ca"
+    },
+    {
+      "slug": "what-mozilla-maintenance-service",
+      "title": "Què és el Servei de manteniment de Mozilla?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ca"
+    },
+    {
+      "slug": "installing-thunderbird-linux",
+      "title": "Instal·lació del Thunderbird en el Linux",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ca"
+    },
+    {
+      "slug": "protect-your-thunderbird-passwords-primary-password",
+      "title": "Protegiu les vostres contrasenyes del Thunderbird amb una contrasenya principal",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ca"
+    },
+    {
+      "slug": "blocking-sender",
+      "title": "Bloquejar un remitent",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ca"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,Eagarthóir Cumraíochta,https://support.mozilla.org/ga-IE/kb/config-editor,ga-IE,4,4,4,yes
+2,Coisc seoltóir,https://support.mozilla.org/ga-IE/kb/blocking-sender,ga-IE,2,2,2,yes
+3,Iompórtáil socruithe agus sonraí isteach i Thunderbird for Android,https://support.mozilla.org/ga-IE/kb/thunderbird-android-import,ga-IE,2,2,2,yes
+4,Aontaigh do chuntais ríomhphoist POP le bosca isteach domhanda,https://support.mozilla.org/ga-IE/kb/unify-your-pop-email-accounts-global-inbox,ga-IE,2,2,2,yes
+5,Ag Tosú le Thunderbird Pro,https://support.mozilla.org/ga-IE/kb/getting-started-thunderbird-pro,ga-IE,1,1,1,yes
+6,Snáitheanna a ligean tharat,https://support.mozilla.org/ga-IE/kb/ignore-threads,ga-IE,1,1,1,yes
+7,Thunderbird agus prótacail Microsoft (Exchange agus Graph),https://support.mozilla.org/ga-IE/kb/thunderbird-and-exchange,ga-IE,1,1,1,yes
+8,"Fíordheimhniú OAuth2 le haghaidh Yahoo, AOL agus ATT",https://support.mozilla.org/ga-IE/kb/thunderbird-and-yahoo,ga-IE,1,1,1,yes
+9,Nótaí eisiúna Thunderbird - Cad atá nua agus fadhbanna ar eolas,https://support.mozilla.org/ga-IE/kb/thunderbird-release-notes-whats-new-and-known-issu,ga-IE,1,1,1,yes
+10,Mol Cuntais do Thunderbird ar an Deasc,https://support.mozilla.org/ga-IE/kb/account-hub-thunderbird-desktop,ga-IE,0,0,0,no
+11,Conas cainéal eisiúna Thunderbird a roghnú,https://support.mozilla.org/ga-IE/kb/choosing-thunderbird-release-channel,ga-IE,0,0,0,no
+12,Beachtú fillteán,https://support.mozilla.org/ga-IE/kb/compacting-folders,ga-IE,0,0,0,no
+13,Ag dlúthú fillteán - Deacrachtaí féideartha,https://support.mozilla.org/ga-IE/kb/compacting-folders-potential-complications,ga-IE,0,0,0,no
+14,OAuth saincheaptha d'úsáideoirí le hardscileanna,https://support.mozilla.org/ga-IE/kb/custom-oauth-advanced-users,ga-IE,0,0,0,no
+15,OAuth saincheaptha d'úsáideoirí deiridh,https://support.mozilla.org/ga-IE/kb/custom-oauth-end-users,ga-IE,0,0,0,no
+16,Filelink le haghaidh Ceangaltán Mór,https://support.mozilla.org/ga-IE/kb/filelink-large-attachments,ga-IE,0,0,0,no
+17,Aimsigh cén leagan de Thunderbird atá in úsáid agat,https://support.mozilla.org/ga-IE/kb/find-what-version-thunderbird-you-are-using,ga-IE,0,0,0,no
+18,Conas liostaí seoltaí a chruthú agus a úsáid ar Thunderbird,https://support.mozilla.org/ga-IE/kb/how-create-and-use-mailing-lists-thunderbird,ga-IE,0,0,0,no
+19,Conas a chruthaim seat den scáileán de m'fhadhb?,https://support.mozilla.org/ga-IE/kb/how-do-i-create-screenshot-my-problem,ga-IE,0,0,0,no
+20,Cumraíocht Láimhe Chuntais,https://support.mozilla.org/ga-IE/kb/manual-account-configuration,ga-IE,0,0,0,no
+21,Aistriú ó Microsoft EWS go Graph Deireadh Fómhair 2026,https://support.mozilla.org/ga-IE/kb/microsoft-ews-graph-migration,ga-IE,0,0,0,no
+22,Seoladh Ríomhphoist Nua,https://support.mozilla.org/ga-IE/kb/new-email-address,ga-IE,0,0,0,no
+23,Nua i Thunderbird don Deasc,https://support.mozilla.org/ga-IE/kb/new-thunderbird-desktop,ga-IE,0,0,0,no
+24,Fógraí san Fheidhmchlár,https://support.mozilla.org/ga-IE/kb/notifications-thunderbird,ga-IE,0,0,0,no
+25,OAuth Saincheaptha do Thunderbird,https://support.mozilla.org/ga-IE/kb/tb-custom-oauth,ga-IE,0,0,0,no
+26,"Thunderbird agus ríomhphost Microsoft (Office365, Hotmail, outlook.com, srl.)",https://support.mozilla.org/ga-IE/kb/thunderbird-and-hotmail,ga-IE,0,0,0,no
+27,Thunderbird Beta,https://support.mozilla.org/ga-IE/kb/thunderbird-beta,ga-IE,0,0,0,no
+28,Thunderbird Laethúil,https://support.mozilla.org/ga-IE/kb/thunderbird-daily,ga-IE,0,0,0,no
+29,Thunderbird do ríomhaire deisce agus Thundermail,https://support.mozilla.org/ga-IE/kb/thunderbird-desktop-and-thundermail,ga-IE,0,0,0,no
+30,Thunderbird (Leagan Oifigiúil),https://support.mozilla.org/ga-IE/kb/thunderbird-release,ga-IE,0,0,0,no
+31,Cad é an tSeirbhís Chothabhála Mozilla?,https://support.mozilla.org/ga-IE/kb/what-mozilla-maintenance-service,ga-IE,0,0,0,no

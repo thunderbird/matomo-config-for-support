@@ -1,0 +1,37 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,एक प्रेषक को ब्लॉक करना,https://support.mozilla.org/hi-IN/kb/blocking-sender,hi-IN,4,3,4,yes
+2,फ़ोल्डर कॉम्पैक्ट करना,https://support.mozilla.org/hi-IN/kb/compacting-folders,hi-IN,4,3,4,yes
+3,कॉन्फ़िग एडिटर,https://support.mozilla.org/hi-IN/kb/config-editor,hi-IN,4,4,4,yes
+4,Linux पर Thunderbird इंस्टॉल करें,https://support.mozilla.org/hi-IN/kb/installing-thunderbird-linux,hi-IN,3,2,3,yes
+5,Thunderbird डेस्कटॉप में नया,https://support.mozilla.org/hi-IN/kb/new-thunderbird-desktop,hi-IN,3,3,3,yes
+6,Thunderbird for Android में सेटिंग्स और डेटा आयात करें,https://support.mozilla.org/hi-IN/kb/thunderbird-android-import,hi-IN,3,3,4,yes
+7,Thunderbird रिलीज़,https://support.mozilla.org/hi-IN/kb/thunderbird-release,hi-IN,3,3,3,yes
+8,एक Thunderbird रिलीज़ चैनल कैसे चुनें,https://support.mozilla.org/hi-IN/kb/choosing-thunderbird-release-channel,hi-IN,2,2,2,yes
+9,नया ईमेल पता,https://support.mozilla.org/hi-IN/kb/new-email-address,hi-IN,2,2,2,yes
+10,डेस्कटॉप के लिए Thunderbird और Thundermail,https://support.mozilla.org/hi-IN/kb/thunderbird-desktop-and-thundermail,hi-IN,2,2,2,yes
+11,मैनुअल खाता विन्यास,https://support.mozilla.org/hi-IN/kb/manual-account-configuration,hi-IN,1,1,1,yes
+12,2026 में Microsoft OAuth प्रमाणीकरण और Thunderbird,https://support.mozilla.org/hi-IN/kb/microsoft-oauth-authentication-and-thunderbird-202,hi-IN,1,1,1,yes
+13,इन-ऐप नोटिफ़िकेशन,https://support.mozilla.org/hi-IN/kb/notifications-thunderbird,hi-IN,1,1,1,yes
+14,Thunderbird और Microsoft प्रोटोकॉल (Exchange और Graph),https://support.mozilla.org/hi-IN/kb/thunderbird-and-exchange,hi-IN,1,1,1,yes
+15,Thunderbird डेली,https://support.mozilla.org/hi-IN/kb/thunderbird-daily,hi-IN,1,1,1,yes
+16,Thunderbird रिलीज़ नोट्स - नया क्या है और ज्ञात समस्याएँ,https://support.mozilla.org/hi-IN/kb/thunderbird-release-notes-whats-new-and-known-issu,hi-IN,1,1,1,yes
+17,Thunderbird डेस्कटॉप के लिए अकाउंट हब,https://support.mozilla.org/hi-IN/kb/account-hub-thunderbird-desktop,hi-IN,0,0,0,no
+18,Thunderbird Snap और Flatpak के लिए चैनल के विकल्प,https://support.mozilla.org/hi-IN/kb/channel-choices-thunderbird-snap-and-flatpak,hi-IN,0,0,0,no
+19,154 से ट्रे में बंद करें,https://support.mozilla.org/hi-IN/kb/close-tray-starting-154,hi-IN,0,0,0,no
+20,फ़ोल्डरों को कॉम्पैक्ट करना - संभावित जटिलताएँ,https://support.mozilla.org/hi-IN/kb/compacting-folders-potential-complications,hi-IN,0,0,0,no
+21,उन्नत उपयोगकर्ताओं के लिए कस्टम OAuth,https://support.mozilla.org/hi-IN/kb/custom-oauth-advanced-users,hi-IN,0,0,0,no
+22,अंतिम उपयोगकर्ताओं के लिए कस्टम OAuth,https://support.mozilla.org/hi-IN/kb/custom-oauth-end-users,hi-IN,0,0,0,no
+23,पता लगाएं कि आप Thunderbird का कौन सा संस्करण उपयोग कर रहे हैं,https://support.mozilla.org/hi-IN/kb/find-what-version-thunderbird-you-are-using,hi-IN,0,0,0,no
+24,Thunderbird Pro के साथ शुरुआत करना,https://support.mozilla.org/hi-IN/kb/getting-started-thunderbird-pro,hi-IN,0,0,0,no
+25,Thunderbird पर मेलिंग लिस्ट कैसे बनाएं और उसका उपयोग कैसे करें,https://support.mozilla.org/hi-IN/kb/how-create-and-use-mailing-lists-thunderbird,hi-IN,0,0,0,no
+26,अक्टूबर 2026 में Microsoft EWS से Graph पर माइग्रेशन,https://support.mozilla.org/hi-IN/kb/microsoft-ews-graph-migration,hi-IN,0,0,0,no
+27,Thunderbird के लिए कस्टम OAuth,https://support.mozilla.org/hi-IN/kb/tb-custom-oauth,hi-IN,0,0,0,no
+28,Thunderbird के लिए OAuth2,https://support.mozilla.org/hi-IN/kb/tb-oauth,hi-IN,0,0,0,no
+29,"Thunderbird और Microsoft ईमेल (Office365, Hotmail, outlook.com, आदि)",https://support.mozilla.org/hi-IN/kb/thunderbird-and-hotmail,hi-IN,0,0,0,no
+30,"Yahoo, AOL और ATT के लिए OAuth2 प्रमाणीकरण",https://support.mozilla.org/hi-IN/kb/thunderbird-and-yahoo,hi-IN,0,0,0,no
+31,Thunderbird बीटा,https://support.mozilla.org/hi-IN/kb/thunderbird-beta,hi-IN,0,0,0,no
+32,एक ग्लोबल इनबॉक्स के साथ अपने POP ईमेल खातों को एकीकृत करें,https://support.mozilla.org/hi-IN/kb/unify-your-pop-email-accounts-global-inbox,hi-IN,0,0,0,no
+33,Mozilla Maintenance Service क्या है?,https://support.mozilla.org/hi-IN/kb/what-mozilla-maintenance-service,hi-IN,0,0,0,no
+34,मास्टर पासवर्ड,https://support.mozilla.org/hi-IN/kb/मास्टर पासवर्ड,hi-IN,0,0,0,no
+35,संदेशों को हटा नहीं सकते,https://support.mozilla.org/hi-IN/kb/संदेश-हटा नहीं सकते,hi-IN,0,0,0,no
+36,फ़ाइल लिंक  बड़ी आसक्तियों के लिए,https://support.mozilla.org/hi-IN/kb/फ़ाइल लिंक-  बड़ी- आसक्ति,hi-IN,0,0,0,no

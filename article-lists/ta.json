@@ -1,0 +1,58 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "ta",
+  "count": 6,
+  "articles": [
+    {
+      "slug": "filelink-large-attachments",
+      "title": "பைல்லிங்க் -பெரிய இணைப்புகளுக்கு",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ta"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird மற்றும் மைக்ரோசாஃப்ட் மின்னஞ்சல் (Office365, Hotmail, outlook.com, போன்றவை)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ta"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "கைமுறை கணக்கு கட்டமைப்பு",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ta"
+    },
+    {
+      "slug": "config-editor",
+      "title": "கட்டமைப்புத் திருத்தி",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ta"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Thunderbird டெஸ்க்டாப்பில் புதியவை",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ta"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "புதிய மின்னஞ்சல் முகவரி",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ta"
+    }
+  ]
+}

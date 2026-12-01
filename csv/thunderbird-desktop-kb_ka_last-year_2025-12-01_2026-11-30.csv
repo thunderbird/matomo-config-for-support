@@ -1,0 +1,13 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,მიმოწერების უგულებელყოფა,https://support.mozilla.org/ka/kb/ignore-threads,ka,6,6,6,yes
+2,პარამეტრების რედაქტორი,https://support.mozilla.org/ka/kb/config-editor,ka,4,4,4,yes
+3,ახალი ელფოსტის მისამართი,https://support.mozilla.org/ka/kb/new-email-address,ka,2,2,2,yes
+4,სიახლეები Thunderbird-ის კომპიუტერის ვერსიაში,https://support.mozilla.org/ka/kb/new-thunderbird-desktop,ka,1,1,1,yes
+5,აირიდეთ თაღლითობები Mozilla-ს ტექნიკური მხარდაჭერის გვერდზე,https://support.mozilla.org/ka/kb/airidet-da-mogvakhsenet-Mozilla-tech-mkhardacheris-taghlitobebi,ka,0,0,0,no
+6,შეტყობინებების დაარქივება,https://support.mozilla.org/ka/kb/archived-messages,ka,0,0,0,no
+7,Filelink დიდი ზომის დანართებისთვის,https://support.mozilla.org/ka/kb/filelink-didi-danartebistvis,ka,0,0,0,no
+8,ანგარიშის ხელით გამართვა,https://support.mozilla.org/ka/kb/manual-account-configuration,ka,0,0,0,no
+9,შიდა აპლიკაციის შეტყობინებები,https://support.mozilla.org/ka/kb/notifications-thunderbird,ka,0,0,0,no
+10,მორგებული OAuth პროგრამისთვის Thunderbird,https://support.mozilla.org/ka/kb/tb-custom-oauth,ka,0,0,0,no
+11,"Thunderbird და Microsoft-ის ელფოსტა (Office365, Hotmail, outlook.com და ა.შ.)",https://support.mozilla.org/ka/kb/thunderbird-and-hotmail,ka,0,0,0,no
+12,Thunderbird და ჯართი / უსარგებლო წერილები,https://support.mozilla.org/ka/kb/thunderbird-jarti-spam-tserilebi,ka,0,0,0,no

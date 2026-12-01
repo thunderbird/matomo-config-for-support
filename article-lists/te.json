@@ -1,0 +1,378 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "te",
+  "count": 46,
+  "articles": [
+    {
+      "slug": "ఫైల్ లింక్-పెద్ద-అటాచ్మెంట్లు",
+      "title": "పెద్ద అటాచ్మెంట్ల కొరకు ఫైల్ లింక్",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "ఇన్స్టాల్-మరియు-ఉపయోగించి-మరొక-భాషా-నిఘంటువు",
+      "title": "మరో భాష నిఘంటువు ఇన్స్టాల్ మరియు ఉపయోగించి",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "థండర్బర్డ్-అన్ఇన్స్టాల్",
+      "title": "థండర్బర్డ్ ని మీ కంప్యూటర్ నుండి అన్ఇన్స్టాల్  చేయండి",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "blocking-sender",
+      "title": "పంపినవారిని నిరోధించడం",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "ఒక-కొత్త-కంప్యూటర్-కు-థండర్బర్డ్-డేటాను-మూవ్-చేయుట",
+      "title": "ఒక కొత్త కంప్యూటర్ కు థండర్బర్డ్ డేటాను మూవ్ చేయుట",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "ప్రొఫైల్స్-TB",
+      "title": "ప్రొఫైల్స్ TB",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "సందేశాలను పంపలేరు",
+      "title": "సందేశాలను పంపలేరు",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "faq మారిపోతున్న - IMAP పాప్",
+      "title": "ప్రశ్నలు POP మార్చుకున్నాడు IMAP",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "ఫిల్టర్లు ఉపయోగించి మీ సందేశాలు నిర్వహించండి",
+      "title": "ఫిల్టర్లు ఉపయోగించి మీ సందేశాలు నిర్వహించండి",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "సెలవు రెస్పాన్స్",
+      "title": "సెలవు రెస్పాన్స్",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "థండర్బర్డ్-మరియు-జంక్ స్పామ్ సందేశాలను",
+      "title": "Thunderbird మరియు వ్యర్థ / స్పామ్ సందేశాలు",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "మాన్యువల్ ఖాతా ఆకృతీకరణ",
+      "title": "మాన్యువల్ ఖాతా ఆకృతీకరణ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "ఇన్స్టాల్-థండర్బర్డ్-విండోస్",
+      "title": "Windows న థండర్బర్డ్ ఇన్స్టాల్ చేస్తున్నది",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "config-editor",
+      "title": "కాన్ఫిగ్ ఎడిటర్",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Thunderbird డెస్క్‌టాప్‌లో కొత్తవి",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "Thunderbird కోసం అనుకూల OAuth",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "యాప్-లోని గమనింపులు",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird మరియు Microsoft ఇమెయిల్ (Office365, Hotmail, outlook.com, మొదలైనవి)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "thunderbird-and-yahoo",
+      "title": "Yahoo, AOL మరియు ATT కొరకు OAuth2 ప్రమాణీకరణ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "microsoft-ews-graph-migration",
+      "title": "అక్టోబర్ 2026లో Microsoft EWS నుండి Graphకు మైగ్రేషన్",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "find-what-version-thunderbird-you-are-using",
+      "title": "మీరు Thunderbird యొక్క ఏ వెర్షన్‌ను ఉపయోగిస్తున్నారో తెలుసుకోండి",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "compacting-folders-potential-complications",
+      "title": "సంచయాలను కుదించడం - సంభావ్య సమస్యలు",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Thunderbird for Android లోనికి అమరికలను మరియు డేటాను దిగుమతి చేయండి",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "unify-your-pop-email-accounts-global-inbox",
+      "title": "ఒక గ్లోబల్ ఇన్‌బాక్స్‌తో మీ POP ఇమెయిల్ ఖాతాలను ఏకీకృతం చేయండి",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "thunderbird-and-exchange",
+      "title": "Thunderbird మరియు మైక్రోసాఫ్ట్ ప్రోటోకాల్స్ (Exchange మరియు Graph)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Thunderbird Proతో ప్రారంభించడం",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "how-create-and-use-mailing-lists-thunderbird",
+      "title": "Thunderbird లో మెయిలింగ్ జాబితాలను సృష్టించడం మరియు ఉపయోగించడం ఎలా",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "కొత్త ఈమెయిల్ చిరునామా",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "compacting-folders",
+      "title": "సంచయాల కుదింపు",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "thunderbird-daily",
+      "title": "Thunderbird రోజువారీ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "thunderbird-beta",
+      "title": "Thunderbird Beta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "thunderbird-release",
+      "title": "Thunderbird విడుదల",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "choosing-thunderbird-release-channel",
+      "title": "Thunderbird విడుదల ఛానెల్‌ను ఎలా ఎంచుకోవాలి",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "custom-oauth-end-users",
+      "title": "అంతిమ వినియోగదారుల కోసం అనుకూల OAuth",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "custom-oauth-advanced-users",
+      "title": "అధునాతన వినియోగదారుల కోసం అనుకూల OAuth",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "account-hub-thunderbird-desktop",
+      "title": "డెస్క్‌టాప్ Thunderbird కోసం అకౌంట్ హబ్",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "thunderbird-desktop-and-thundermail",
+      "title": "డెస్క్‌టాప్ కొరకు Thunderbird మరియు Thundermail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "how-do-i-create-screenshot-my-problem",
+      "title": "నా సమస్య యొక్క స్క్రీన్‌షాట్‌ను నేను ఎలా సృష్టించగలను?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Thunderbird విడుదల గమనికలు - కొత్తవేమిటి మరియు తెలిసిన సమస్యలు",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "what-mozilla-maintenance-service",
+      "title": "Mozilla మెయింటెనెన్స్ సర్వీస్ అంటే ఏమిటి?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "installing-thunderbird-linux",
+      "title": "Linuxలో Thunderbirdని ఇన్‌స్టాల్ చేయండి",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "protect-your-thunderbird-passwords-primary-password",
+      "title": "ఒక ప్రధాన సంకేతపదంతో మీ Thunderbird సంకేతపదాలను రక్షించుకోండి",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "microsoft-oauth-authentication-and-thunderbird-202",
+      "title": "2026లో Microsoft OAuth ప్రమాణీకరణ మరియు Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "tb-oauth",
+      "title": "Thunderbird కోసం OAuth2",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "close-tray-starting-154",
+      "title": "154 నుండి ట్రేకి మూసివేయండి",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "channel-choices-thunderbird-snap-and-flatpak",
+      "title": "Thunderbird Snap మరియు Flatpak ల కోసం ఛానెల్ ఎంపికలు",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "te"
+    }
+  ]
+}

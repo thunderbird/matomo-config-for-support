@@ -1,0 +1,1394 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "cs",
+  "count": 173,
+  "articles": [
+    {
+      "slug": "co-je-mozilla-maintenance-service",
+      "title": "Co je Mozilla Maintenance Service?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "jak-vytvorit-snimek-obrazovky-zachycujici-problem-",
+      "title": "Jak vytvořit snímek obrazovky zachycující problém s aplikací",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "klavesove-zkratky-thunderbirdu",
+      "title": "Klávesové zkratky Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "presunuti-dat-thunderbirdu-na-novy-pocitac",
+      "title": "Přesunutí dat Thunderbirdu na nový počítač",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "zakazani-nebo-zmena-uvodni-stranky-thunderbirdu",
+      "title": "Zakázání nebo změna úvodní stránky Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "rezim-reseni-potizi-v-thunderbirdu",
+      "title": "Režim řešení potíží v Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "klavesove-zkratky-pro-vyhledávání",
+      "title": "Klávesové zkratky pro vyhledávání",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "konfiguracni-moznosti-pro-prilohy",
+      "title": "Konfigurační možnosti pro přílohy",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "aktualizace-thunderbirdu",
+      "title": "Aktualizace Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "casto-kladene-dotazy-k-thunderbirdu",
+      "title": "Často kladené dotazy k Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "nemohu-odeslat-e-mail",
+      "title": "Nemohu odeslat e-mail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "rucni-konfigurace-postovniho-uctu",
+      "title": "Ruční konfigurace poštovního účtu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "pripojeni-objemnych-priloh-ke-zprave-skrze-ulozist",
+      "title": "Připojení objemných příloh ke zprávě skrze úložiště",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "profily-thunderbirdu",
+      "title": "Profily Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "ignorovani-vlaken",
+      "title": "Ignorování vláken",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "podpisy",
+      "title": "Podpisy",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "thunderbird-sluzba-gmail",
+      "title": "Thunderbird a služba Gmail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "zobrazeni-nabidek-nastrojove-listy-v-thunderbirdu",
+      "title": "Zobrazení nabídek a nástrojové lišty v Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "prechod-na-thunderbird",
+      "title": "Přechod na Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "nemohu-prijimat-zpravy",
+      "title": "Nemohu přijímat zprávy",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "instalace-thunderbirdu-v-linuxu",
+      "title": "Instalace Thunderbirdu v Linuxu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "usporadani-zprav-pomoci-filtru",
+      "title": "Uspořádání zpráv pomocí filtrů",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "vkladani-prijemcu-do-zprav-v-thunderbirdu",
+      "title": "Vkládání příjemců do zpráv v Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "ochrana-ulozenych-hesel-v-thunderbirdu-pomoci-hlav",
+      "title": "Ochrana uložených hesel v Thunderbirdu pomocí hlavního hesla",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "instalace-thunderbirdu-ve-windows",
+      "title": "Instalace Thunderbirdu ve Windows",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "co-je-priloha-winmaildat",
+      "title": "Co je příloha winmail.dat?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "synchronizace-pres-protokol-imap",
+      "title": "Synchronizace přes protokol IMAP",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "archivace-zprav",
+      "title": "Archivace zpráv",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "pouzivani-thunderbirdu-s-google-kalendarem",
+      "title": "Používání Thunderbirdu s kalendářem Google",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "pouziti-nekolika-profilu-v-thunderbirdu",
+      "title": "Použití několika profilů v Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "automaticka-odpoved-v-nepritomnosti",
+      "title": "Automatická odpověď v nepřítomnosti",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "znovuvytvoreni-globalni-databaze",
+      "title": "Znovuvytvoření globální databáze",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "thunderbird-hotmail",
+      "title": "Thunderbird a Hotmail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "blokovani-odesilatele",
+      "title": "Blokování odesílatele",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "nova-e-mailova-adresa",
+      "title": "Nová e-mailová adresa",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "thunderbird-nevyzadana-posta",
+      "title": "Thunderbird a nevyžádaná pošta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "prechod-z-protokolu-pop-na-imap",
+      "title": "Přechod z účtu POP na účet IMAP",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "nemohu-odstranit-zpravy",
+      "title": "Nemohu odstranit zprávy",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "jak-si-prizpusobit-zvuk-nove-prichozi-posty",
+      "title": "Jak si přizpůsobit zvuk nově příchozí pošty",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "thunderbird-t",
+      "title": "Thunderbird a AT&T",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "uzivatelske-rozhrani-lightningu",
+      "title": "Uživatelské rozhraní Lightningu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "odkazy-ve-zpravach-nefunguji",
+      "title": "Hypertextové odkazy ve zprávách nefungují",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "sifrovani-digitalni-podepisovani-zprav",
+      "title": "Šifrování a digitální podepisování zpráv",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "instalace-thunderbirdu-na-macu",
+      "title": "Instalace Thunderbirdu na Macu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "jak-mohu-odeslat-objemnou-prilohu",
+      "title": "Jak mohu odeslat objemnou přílohu?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "pridani-kalendare-statnich-svatku",
+      "title": "Přidání kalendáře státních svátků",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "vzdaleny-obsah-ve-zpravach",
+      "title": "Vzdálený obsah ve zprávách",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "nastaveni-lightningu",
+      "title": "Nastavení Lightningu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "nastaveni-predvoleb-kalendare",
+      "title": "Nastavení předvoleb kalendáře",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "caste-dotazy-k-doplnkum-thunderbirdu",
+      "title": "Časté dotazy k doplňkům Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "export-sdileni-kalendare",
+      "title": "Export a sdílení kalendáře",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "pozvani-dalsich-osob-na-akce",
+      "title": "Pozvání dalších osob na akce",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "zmena-data-nebo-cas-udalosti",
+      "title": "Změna data nebo čas události",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "odpoved-nad-nebo-pod-zpravu",
+      "title": "Odpověď nad nebo pod zprávu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "vytvoreni-nove-udalosti-nebo-ukolu",
+      "title": "Vytvoření nové události nebo úkolu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "vytvoreni-opakujici-se-udalosti",
+      "title": "Vytvoření opakující se události",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "vytvareni-novych-kalendaru",
+      "title": "Vytváření nových kalendářů",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "thunderbird-jako-vychozi-postovni-klient",
+      "title": "Thunderbird jako výchozí poštovní klient",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "provedeni-udrzby-slozek",
+      "title": "Provedení údržby složek",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "jak-si-prizpusobit-listy",
+      "title": "Jak si přizpůsobit lišty",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "open-search",
+      "title": "Open Search",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "thunderbird-vytvari-nevyzadana-spojeni-do-internet",
+      "title": "Thunderbird vytváří nevyžádaná spojení do Internetu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "editor-predvoleb-thunderbirdu",
+      "title": "Editor předvoleb Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "odesilani-prijimani-zprav-v-thunderbirdu",
+      "title": "Odesílání a přijímání zpráv v Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "faq-ke-zmene-z-imap-na-pop",
+      "title": "Často kladené dotazy ohledně změny z IMAP na POP",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "jak-nainstalovat-pouzivat-dalsi-jazykove-slovniky-",
+      "title": "Jak nainstalovat a používat další jazykové slovníky v Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "jak-pracovat-s-prilohami",
+      "title": "Jak pracovat s přílohami",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "jak-v-thunderbirdu-vytvorit-pouzit-skupinu-kontakt",
+      "title": "Jak v Thunderbirdu vytvořit a použít skupinu kontaktů",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "jak-pouzivat-virtualni-vizitky-vcard",
+      "title": "Jak používat virtuální vizitky (vCard)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "instant-messaging-chat-v-thunderbirdu",
+      "title": "Instant messaging a chat v Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "jak-se-prihlasit-k-odberu-kanalu-v-thunderbirdu",
+      "title": "Jak se přihlásit k odběru kanálů v Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "lista-rychleho-filtru",
+      "title": "Lišta rychlého filtru",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "podvody-s-technickou-podporou-mozilly-jak-nenalete",
+      "title": "Podvody s technickou podporou Mozilly – jak nenaletět a jak je nahlásit",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "globalni-vyhledavani",
+      "title": "Globální vyhledávání",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "selhani-aktualizace-thunderbirdu",
+      "title": "Selhání aktualizace Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "maildir-v-thunderbirdu",
+      "title": "Maildir v Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "thunderbird-yahoo",
+      "title": "Thunderbird a Yahoo",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "thunderbird-pada",
+      "title": "Thunderbird padá",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "sloupce-v-seznamu-zprav",
+      "title": "Sloupce v seznamu zpráv",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "zmena-zobrazeni-obsahu-panelu-slozek",
+      "title": "Změna zobrazení obsahu panelu složek",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "odinstalace-thunderbirdu",
+      "title": "Odinstalace Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "moznosti-nastaveni-pro-ucty",
+      "title": "Možnosti nastavení pro účty",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "pridani-vyhledavace-do-open-search",
+      "title": "Přidání vyhledávače do Open Search",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "v-hlavicce-zprav-se-zobrazuji-jmena-ale-ne-e-mailo",
+      "title": "V hlavičce zpráv se zobrazují jména, ale ne e-mailové adresy",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "zmena-uctu-z-imap-na-pop",
+      "title": "Změna účtu z IMAP na POP",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "thunderbird-logjam",
+      "title": "Thunderbird a Logjam",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "slovnicek-pojmu",
+      "title": "Slovníček pojmů",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "detekce-podvodnych-emailu-v-thunderbirdu",
+      "title": "Detekce podvodných emailů v Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "vytvareni-uctu-pro-diskusni-skupiny",
+      "title": "Vytváření účtu pro diskusní skupiny",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "pomocne-identity",
+      "title": "Pomocné identity",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "funkce-usnadneni-pristupu-v-thunderbirdu",
+      "title": "Funkce usnadnění přístupu v Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "thunderbird-comcast",
+      "title": "Thunderbird a Comcast",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "prace-s-udalostmi",
+      "title": "Práce s událostmi",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "oznamovatel-padu-aplikaci-mozilla-v-thunderbirdu",
+      "title": "Funkce hlášení pádů v Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "jak-uzivat-ulozena-hledani",
+      "title": "Jak užívat uložená hledání",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "moznosti-nastaveni-pro-identity",
+      "title": "Možnosti nastavení pro identity",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "thunderbird-sympatico",
+      "title": "Thunderbird a Sympatico",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "jak-ziskam-posledni-verzi-thunderbirdu-ve-windows-",
+      "title": "Jak získám poslední verzi Thunderbirdu ve Windows XP či Vista?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "nastaveni-thunderbirdu-sekce-rozsirene",
+      "title": "Nastavení Thunderbirdu – sekce Rozšířené",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "instalace-doplnku-v-thunderbirdu",
+      "title": "Instalace doplňku v Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "stitky-zprav-trideni-zprav-v-thunderbirdu",
+      "title": "Štítky zpráv – třídění zpráv v Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "vas-hardware-jiz-neni-thunderbirdem-podporovan",
+      "title": "Váš hardware již není Thunderbirdem podporován",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "ukonceni-podpory-thunderbirdu-pro-systemy-os-x-106",
+      "title": "Ukončení podpory Thunderbirdu pro systémy OS X 10.6, 10.7 a 10.8",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "spravce-hesel-zapamatovani-mazani-ci-zmena-thunder",
+      "title": "Správce hesel – zapamatování, mazání či změna hesel v Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "zjisteni-jakou-verzi-thunderbirdu-pouzivate",
+      "title": "Zjištění, jakou verzi Thunderbirdu používáte",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "problemy-s-kalendarem-thunderbirdu-spojene-s-aktua",
+      "title": "Problémy s kalendářem Thunderbirdu spojené s aktualizací",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "thunderbird-ukonceni-podpory-pro-systemy-windows-x",
+      "title": "Thunderbird: ukončení podpory pro systémy Windows XP a Vista",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "sjednoceni-uctu-pop-pomoci-globalni-dorucene-posty",
+      "title": "Sjednocení účtů POP pomocí globální doručené pošty",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "nastaveni-thunderbirdu-sekce-zabezpeceni",
+      "title": "Nastavení Thunderbirdu – sekce Zabezpečení",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "zapnuti-e-mailovych-pozvani-pro-servery-caldav",
+      "title": "Zapnutí e-mailových pozvání pro servery CalDAV",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "nastaveni-thunderbirdu-sekce-soukromi",
+      "title": "Nastavení Thunderbirdu – sekce Soukromí",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "tabulky-strukturovani-zprav-pomoci-radku-sloupcu",
+      "title": "Tabulky – strukturování zpráv pomocí řádků a sloupců",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "instalace-motivu-vzhledu-v-thunderbirdu",
+      "title": "Instalace motivů vzhledu v Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "v-thunderbirdu-nelze-nainstalovat-doplnek-rozsiren",
+      "title": "V Thunderbirdu nelze nainstalovat doplněk (rozšíření nebo motiv vzhledu)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "jak-zmenit-rozlozeni-panelu-v-thunderbirdu",
+      "title": "Jak změnit rozložení panelů v Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "rozdil-mezi-protokoly-imap-pop3",
+      "title": "Rozdíl mezi protokoly IMAP a POP3",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "seznameni-s-hlavnim-oknem-thunderbirdu",
+      "title": "Seznámení s hlavním oknem Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "nebezpecne-adresare",
+      "title": "Nebezpečné adresáře",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "thunderbird-beta",
+      "title": "Thunderbird Beta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "samostatne-profily-pro-jednotlive-instalace-thunde",
+      "title": "Samostatné profily pro jednotlivé instalace Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "nemohu-spustit-starsi-verzi-thunderbirdu-s-danym-p",
+      "title": "Nemohu spustit starší verzi Thunderbirdu s daným profilem",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "sprava-profilu-v-thunderbirdu",
+      "title": "Správa profilů v Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "thunderbird-78-casto-kladene-dotazy",
+      "title": "Thunderbird 78 – často kladené dotazy",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "openpgp-v-thunderbirdu-prakticky-navod-casto-klade",
+      "title": "OpenPGP v Thunderbirdu – praktický návod a často kladené dotazy",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "primary-password-replacing-master-password-thunder",
+      "title": "Primary Password is replacing Master Password in Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "vytvoreni-profilu-vykonu-thunderbirdu",
+      "title": "Vytvoření profilu výkonu Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "nelze-odinstalovat-doplnky-rozsireni-nebo-motivy-v",
+      "title": "Nelze odinstalovat doplňky (rozšíření nebo motivy vzhledu)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "uvod-do-koncoveho-sifrovani-v-thunderbirdu",
+      "title": "Úvod do koncového šifrování v Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "provedeni-udrzby-slozek-mozne-komplikace",
+      "title": "Provedení údržby složek – možné komplikace",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "prizpusobeni-formatu-data-casu-v-thunderbirdu",
+      "title": "Přizpůsobení formátu data a času v Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "sprava-aktualizaci-thunderbirdu",
+      "title": "Správa aktualizací Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "novinky-v-thunderbirdu-102",
+      "title": "Novinky v Thunderbirdu 102",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "nebezpecne-vlastnosti-klicu-openpgp-mohou-byt-igno",
+      "title": "Nebezpečné vlastnosti klíčů OpenPGP mohou být ignorovány",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "prizpusobena-instalace-thunderbirdu-ve-windows",
+      "title": "Přizpůsobená instalace Thunderbirdu ve Windows",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "zpravy-s-zadosti-o-opravneni-pro-rozsireni-thunder",
+      "title": "Zprávy s žádostí o oprávnění pro rozšíření Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "nastaveni-e-mailoveho-uctu-pro-pouziti-koncoveho-s",
+      "title": "Nastavení e-mailového účtu pro použití koncového šifrování",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "predpoklady-pro-odeslani-zasifrovane-e-mailove-zpr",
+      "title": "Předpoklady pro odeslání zašifrované e-mailové zprávy",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "sdruzeni-zprav-do-vlaken-mejte-zpravy-seskupene-po",
+      "title": "Sdružení zpráv do vláken – mějte zprávy seskupené podle konverzací",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "thunderbird-alias-klice-openpgp",
+      "title": "Thunderbird a alias klíče OpenPGP",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "klice-openpgp-mohou-byt-prave-nebo-padelane",
+      "title": "Klíče OpenPGP mohou být pravé nebo padělané",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "export-profilu-thunderbirdu",
+      "title": "Export profilu Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "aktualizace-ze-starsi-verze-thunderbirdu",
+      "title": "Aktualizace ze starší verze Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "autentizace-oauth-spolecnosti-microsoft-thunderbir",
+      "title": "Autentizace OAuth od Microsoftu a Thunderbird v roce 2024",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "vydani-thunderbirdu",
+      "title": "Standardní verze Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "vzhled-panel-rozvržení-zpráv-seznam-karta-zobrazení-karta",
+      "title": "Panel Vzhled – nastavení rozvržení, seznamu zpráv, zobrazení karet, zobrazení tabulky, řazení a vlákna",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "poznamky-vydani-thunderbirdu-co-je-noveho-zname",
+      "title": "Poznámky k vydání Thunderbirdu – co je nového a známé problémy",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "zname-zdroje-pro-stazeni-e-mailoveho-softwaru-thunderbird",
+      "title": "Známé zdroje pro stažení e-mailového softwaru Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "import-nastaveni-a-dat-do-thunderbirdu",
+      "title": "Import nastavení a dat do Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "jak-vybrat-distribucni-kanal-thunderbirdu",
+      "title": "Jak vybrat distribuční kanál Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "thunderbird-esr",
+      "title": "Thunderbird ESR",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "thunderbird-daily",
+      "title": "Thunderbird Daily",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "telemetrie-v-thunderbirdu",
+      "title": "Telemetrie v Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "novinky-v-thunderbirdu-128-nebula",
+      "title": "Novinky v Thunderbirdu 128 Nebula",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "import-nastaveni-dat-do-thunderbirdu-pro-android",
+      "title": "Import nastavení a dat do Thunderbirdu pro Android",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "thunderbird-a-exchange",
+      "title": "Thunderbird a Exchange",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "seznameni-hlavnim-oknem-thunderbirdu-supernova",
+      "title": "Seznámení s hlavním oknem Thunderbirdu (Supernova a novější verze)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "jednotna-nastrojova-lista",
+      "title": "Jednotná nástrojová lišta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "jak-poridit-osobni-certifikat-smime-vytvorenim-zadosti-csr",
+      "title": "Jak si pořídit osobní certifikát S/MIME vytvořením žádosti CSR",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "vyber-kanalu-thunderbirdu-ve-snapu-flatpaku",
+      "title": "Výběr kanálu Thunderbirdu ve Snapu a Flatpaku",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "thunderbird-rosetta-macos",
+      "title": "Oprava problému se spouštěním Thunderbirdu na macOS kvůli Rosettě",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "tb-oauth",
+      "title": "OAuth2 pro Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Novinky v Thunderbirdu pro počítače",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "thunderbird-desktop-and-thundermail",
+      "title": "Thunderbird pro počítač a Thundermail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "account-hub-thunderbird-desktop",
+      "title": "Centrum účtů Thunderbirdu pro počítače",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "microsoft-ews-graph-migration",
+      "title": "Migrace z Microsoft EWS na Graph – říjen 2026",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "close-tray-starting-154",
+      "title": "Zavření do oznamovací oblasti od verze 154",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "custom-oauth-end-users",
+      "title": "Vlastní OAuth pro koncové uživatele",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "custom-oauth-advanced-users",
+      "title": "Vlastní OAuth pro pokročilé uživatele",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "Vlastní OAuth pro Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "new-email-notifications-thunderbird",
+      "title": "Upozornění na nové e-maily v Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Začínáme s Thunderbird Pro",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "Oznámení v aplikaci",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "getting-started-thunderbird",
+      "title": "Začněte s Thunderbirdem",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "cs"
+    }
+  ]
+}

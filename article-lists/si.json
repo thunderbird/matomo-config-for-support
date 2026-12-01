@@ -1,0 +1,82 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "si",
+  "count": 9,
+  "articles": [
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird සහ Microsoft විද්‍යුත් තැපෑල (Office365, Hotmail, outlook.com, ආදිය)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "si"
+    },
+    {
+      "slug": "config-editor",
+      "title": "වින්‍යාස සංස්කාරකය",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "si"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Thunderbird වැඩතලයෙහි නව දෑ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "si"
+    },
+    {
+      "slug": "filelink-large-attachments",
+      "title": "විශාල ඇමුණුම් සඳහා Filelink",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "si"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "ගිණුම අතින් හැඩගැසීම",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "si"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "යෙදුම-තුළ දැනුම්දීම්",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "si"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "සංවාද නොසලකන්න",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "si"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "Thunderbird සඳහා අභිරුචි OAuth",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "si"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "නව විද්‍යුත්තැපැල් ලිපිනය",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "si"
+    }
+  ]
+}

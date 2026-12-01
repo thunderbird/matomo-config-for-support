@@ -1,0 +1,45 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,Nén thư mục,https://support.mozilla.org/vi/kb/compacting-folders,vi,9,9,11,yes
+2,OAuth tùy chỉnh cho Thunderbird,https://support.mozilla.org/vi/kb/tb-custom-oauth,vi,5,5,5,yes
+3,Bỏ qua luồng,https://support.mozilla.org/vi/kb/ignore-threads,vi,3,3,3,yes
+4,"Xác thực OAuth2 cho Yahoo, AOL và ATT",https://support.mozilla.org/vi/kb/thunderbird-and-yahoo,vi,2,2,2,yes
+5,Đóng xuống khay bắt đầu từ 154,https://support.mozilla.org/vi/kb/close-tray-starting-154,vi,1,1,1,yes
+6,Trình chỉnh sửa cấu hình,https://support.mozilla.org/vi/kb/config-editor,vi,1,1,1,yes
+7,Di chuyển Microsoft EWS sang Graph tháng 10 năm 2026,https://support.mozilla.org/vi/kb/microsoft-ews-graph-migration,vi,1,1,1,yes
+8,Địa chỉ email mới,https://support.mozilla.org/vi/kb/new-email-address,vi,1,1,1,yes
+9,"Thunderbird và email Microsoft (Office365, Hotmail, outlook.com, v.v.)",https://support.mozilla.org/vi/kb/thunderbird-and-hotmail,vi,1,1,1,yes
+10,Thunderbird Hàng ngày,https://support.mozilla.org/vi/kb/thunderbird-daily,vi,1,1,1,yes
+11,Thunderbird Bản phát hành,https://support.mozilla.org/vi/kb/thunderbird-release,vi,1,1,1,yes
+12,Hợp nhất các tài khoản email POP của bạn với một hộp thư đến chung,https://support.mozilla.org/vi/kb/unify-your-pop-email-accounts-global-inbox,vi,1,1,1,yes
+13,Trung tâm tài khoản cho Thunderbird Desktop,https://support.mozilla.org/vi/kb/account-hub-thunderbird-desktop,vi,0,0,0,no
+14,Các lựa chọn kênh cho Thunderbird Snap và Flatpak,https://support.mozilla.org/vi/kb/channel-choices-thunderbird-snap-and-flatpak,vi,0,0,0,no
+15,Cách chọn kênh phát hành Thunderbird,https://support.mozilla.org/vi/kb/choosing-thunderbird-release-channel,vi,0,0,0,no
+16,Chuyển dữ liệu Thunderbird sang máy tính mới,https://support.mozilla.org/vi/kb/chuyen-du-lieu-thunderbird-may-tinh,vi,0,0,0,no
+17,Nén thư mục - Các vấn đề tiềm ẩn,https://support.mozilla.org/vi/kb/compacting-folders-potential-complications,vi,0,0,0,no
+18,OAuth tùy chỉnh cho người dùng nâng cao,https://support.mozilla.org/vi/kb/custom-oauth-advanced-users,vi,0,0,0,no
+19,OAuth tùy chỉnh cho người dùng cuối,https://support.mozilla.org/vi/kb/custom-oauth-end-users,vi,0,0,0,no
+20,Hồ sơ riêng biệt cho mỗi bản cài đặt Thunderbird,https://support.mozilla.org/vi/kb/dedicated-profile-thunderbird-installation,vi,0,0,0,no
+21,Dịch vụ bảo trì Mozilla (Mozilla Maintenance Service) là gì?,https://support.mozilla.org/vi/kb/dich-vu-bao-tri-mozilla-la-gi,vi,0,0,0,no
+22,Filelink cho tệp tin đính kèm lớn,https://support.mozilla.org/vi/kb/filelink-cho-tep-tin-dinh-kem-lon,vi,0,0,0,no
+23,Tìm phiên bản Thunderbird bạn đang sử dụng,https://support.mozilla.org/vi/kb/find-what-version-thunderbird-you-are-using,vi,0,0,0,no
+24,Bắt đầu với Thunderbird Pro,https://support.mozilla.org/vi/kb/getting-started-thunderbird-pro,vi,0,0,0,no
+25,Hiển thị thanh menu và thanh công cụ của Thunderbird,https://support.mozilla.org/vi/kb/hien-thi-thanh-menu-va-thanh-cong-cu-cua-thunderbird,vi,0,0,0,no
+26,Cách tạo và sử dụng danh sách gửi thư trên Thunderbird,https://support.mozilla.org/vi/kb/how-create-and-use-mailing-lists-thunderbird,vi,0,0,0,no
+27,Cài đặt Thunderbird trên Linux,https://support.mozilla.org/vi/kb/installing-thunderbird-linux,vi,0,0,0,no
+28,Cấu hình tài khoản thủ công,https://support.mozilla.org/vi/kb/manual-account-configuration,vi,0,0,0,no
+29,Xác thực Microsoft OAuth và Thunderbird vào năm 2026,https://support.mozilla.org/vi/kb/microsoft-oauth-authentication-and-thunderbird-202,vi,0,0,0,no
+30,Thông báo email mới trong Thunderbird,https://support.mozilla.org/vi/kb/new-email-notifications-thunderbird,vi,0,0,0,no
+31,Tính năng mới trong Thunderbird Desktop,https://support.mozilla.org/vi/kb/new-thunderbird-desktop,vi,0,0,0,no
+32,Nội dung từ xa trong tin nhắn,https://support.mozilla.org/vi/kb/noi-dung-tu-xa-trong-thu,vi,0,0,0,no
+33,Thông báo trong ứng dụng,https://support.mozilla.org/vi/kb/notifications-thunderbird,vi,0,0,0,no
+34,Bảo vệ mật khẩu Thunderbird của bạn bằng Mật khẩu chính,https://support.mozilla.org/vi/kb/protect-your-thunderbird-passwords-primary-password,vi,0,0,0,no
+35,Làm cách nào để tạo ảnh chụp màn hình về sự cố của tôi?,https://support.mozilla.org/vi/kb/tao-anh-chup-man-hinh-ve-su-co-cua-toi,vi,0,0,0,no
+36,OAuth2 cho Thunderbird,https://support.mozilla.org/vi/kb/tb-oauth,vi,0,0,0,no
+37,Thunderbird và giao thức Microsoft (Exchange và Graph),https://support.mozilla.org/vi/kb/thunderbird-and-exchange,vi,0,0,0,no
+38,Nhập cài đặt và dữ liệu vào Thunderbird for Android,https://support.mozilla.org/vi/kb/thunderbird-android-import,vi,0,0,0,no
+39,Thunderbird Beta,https://support.mozilla.org/vi/kb/thunderbird-beta,vi,0,0,0,no
+40,Thunderbird dành cho máy tính để bàn và Thundermail,https://support.mozilla.org/vi/kb/thunderbird-desktop-and-thundermail,vi,0,0,0,no
+41,Thunderbird ghi chú phát hành - Có gì mới và các vấn đề đã biết,https://support.mozilla.org/vi/kb/thunderbird-release-notes-whats-new-and-known-issu,vi,0,0,0,no
+42,Khắc phục Thunderbird không mở được trên macOS do Rosetta,https://support.mozilla.org/vi/kb/thunderbird-rosetta-macos,vi,0,0,0,no
+43,Thunderbird và tin nhắn rác / thư rác,https://support.mozilla.org/vi/kb/thunderbird-va-tin-nhan-rac-thu-rac,vi,0,0,0,no
+44,Tránh và báo cáo lừa đảo cho hỗ trợ công nghệ của Mozilla,https://support.mozilla.org/vi/kb/tranh-bao-cao-lua-dao-ho-tro-cong-nghe-mozilla,vi,0,0,0,no

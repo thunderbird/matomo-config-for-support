@@ -1,0 +1,1450 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "nl",
+  "count": 180,
+  "articles": [
+    {
+      "slug": "hoe-maak-ik-schermafbeelding-mijn-probleem",
+      "title": "Hoe maak ik een schermafbeelding van mijn probleem?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "wat-mozilla-maintenance-service",
+      "title": "Wat is de Mozilla Maintenance Service?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "faq-imap-naar-pop-wijzigen",
+      "title": "FAQ - IMAP naar POP wijzigen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "gearchiveerde-berichten",
+      "title": "Gearchiveerde berichten",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-faq",
+      "title": "Thunderbird-FAQ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-bijwerken",
+      "title": "Thunderbird bijwerken naar de nieuwste versie",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-software-update-mislukt",
+      "title": "Thunderbird-software-update mislukt",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "handmatige-accountconfiguratie",
+      "title": "Handmatige accountconfiguratie",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "kan-geen-berichten-ontvangen",
+      "title": "Kan geen berichten ontvangen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "ondertekeningen",
+      "title": "Ondertekeningen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "kan-geen-berichten-verzenden",
+      "title": "Kan geen berichten verzenden",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "sneltoetsen-thunderbird",
+      "title": "Sneltoetsen – veelgebruikte Thunderbird-taken snel uitvoeren",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "de-probleemoplossingsmodus-van-thunderbird",
+      "title": "De probleemoplossingsmodus van Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "nieuwsgroepaccount-aanmaken",
+      "title": "Een nieuwsgroepaccount aanmaken",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "startpagina-thunderbird-uitschakelen-of-wijzigen",
+      "title": "De startpagina van Thunderbird uitschakelen of wijzigen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "imap-synchronisatie",
+      "title": "IMAP-synchronisatie",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "identiteiten-gebruiken",
+      "title": "Identiteiten gebruiken",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-en-yahoo",
+      "title": "Thunderbird en Yahoo",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-en-gmail",
+      "title": "Thunderbird en Gmail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "overstappen-thunderbird",
+      "title": "Overstappen naar Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "meerdere-profielen-gebruiken",
+      "title": "Meerdere profielen gebruiken",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "globaal-zoeken",
+      "title": "Globaal zoeken",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-en-hotmail",
+      "title": "Thunderbird en Microsoft-e-mail (Office365, Hotmail, outlook.com, enz.)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "mozilla-crashreporter-tb",
+      "title": "Mozilla-crashreporter TB",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-crasht",
+      "title": "Thunderbird crasht",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-en-comcast",
+      "title": "Thunderbird en Comcast",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-en-sympatico",
+      "title": "Thunderbird en Sympatico",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-installeren-linux",
+      "title": "Thunderbird installeren in Linux",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "snelfilterwerkbalk",
+      "title": "Snelfilterwerkbalk",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "sneltoetsen-voor-zoeken",
+      "title": "Sneltoetsen voor zoeken",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-installeren-op-mac",
+      "title": "Thunderbird installeren op Mac",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-gegevens-naar-een-nieuwe-computer-verplaatsen",
+      "title": "Thunderbird-gegevens naar een nieuwe computer verplaatsen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "er-worden-namen-weergegeven-plaats-van-e-mailadressen",
+      "title": "Er worden namen weergegeven in plaats van e-mailadressen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "hyperlinks-in-berichten-werken-niet",
+      "title": "Hyperlinks in berichten werken niet",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "mappen-comprimeren",
+      "title": "Mappen comprimeren",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-wachtwoorden-beschermen-hoofdwachtwoord",
+      "title": "Uw Thunderbird-wachtwoorden beschermen met een hoofdwachtwoord",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-de-standaard-e-mailclient-maken",
+      "title": "Thunderbird de standaard e-mailclient maken",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "agendavoorkeuren-wijzigen",
+      "title": "Agendavoorkeuren wijzigen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "lightning-gebruiken-met-google-agenda",
+      "title": "Lightning gebruiken met Google Agenda",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "een-feestdagenkalender-toevoegen",
+      "title": "Een feestdagenkalender toevoegen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "lightning-configureren",
+      "title": "Lightning configureren",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "een-nieuwe-gebeurtenis-of-taak-aanmaken",
+      "title": "Een nieuwe gebeurtenis of taak aanmaken",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "een-agenda-exporteren-en-delen",
+      "title": "Een agenda exporteren en delen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "nieuwe-agendas-aanmaken",
+      "title": "Nieuwe agenda’s aanmaken",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "lightning-gebruikersinterface",
+      "title": "Lightning-gebruikersinterface",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "werken-gebeurtenissen",
+      "title": "Werken met gebeurtenissen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "een-herhalende-gebeurtenis-aanmaken",
+      "title": "Een herhalende gebeurtenis aanmaken",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "datum-of-tijd-van-gebeurtenis-wijzigen",
+      "title": "De datum of tijd van een gebeurtenis wijzigen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "andere-personen-uitnodigen-gebeurtenissen",
+      "title": "Andere personen uitnodigen voor gebeurtenissen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "berichtenlijstkolommen",
+      "title": "Berichtenlijstkolommen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "automatisch-antwoord",
+      "title": "Automatisch antwoord",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "imap-naar-pop-wijzigen",
+      "title": "IMAP naar POP wijzigen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "add-ons-voor-thunderbird-veelgestelde-vragen",
+      "title": "Add-ons voor Thunderbird – Veelgestelde vragen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "configuratieopties-bijlagen",
+      "title": "Configuratieopties voor bijlagen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "configuratieopties-accounts",
+      "title": "Configuratieopties voor accounts",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "configuratieopties-identiteit",
+      "title": "Configuratieopties voor identiteit",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-maakt-ongevraagde-verbindingen",
+      "title": "Thunderbird maakt ongevraagde verbindingen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "een-virtueel-kaartje-vcard-gebruiken",
+      "title": "Een virtueel kaartje (vCard) gebruiken",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "hoe-kan-ik-grote-bijlage-verzenden",
+      "title": "Hoe kan ik een grote bijlage verzenden?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-en-att",
+      "title": "Thunderbird en AT&T",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "configuratie-editor",
+      "title": "Configuratie-editor",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "afzender-blokkeren",
+      "title": "Een afzender blokkeren",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "globale-database-opnieuw-opbouwen",
+      "title": "De Globale Database opnieuw opbouwen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "bijlagen-gebruiken",
+      "title": "Bijlagen gebruiken",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "wat-winmaildat-bijlage",
+      "title": "Wat is de winmail.dat-bijlage?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "weergave-mappenvenster-wijzigen",
+      "title": "De weergave van het mappenvenster wijzigen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "andere-taal-woordenboek-installeren-en-gebruiken-tb",
+      "title": "Een andere taal in het woordenboek installeren en gebruiken in Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "verklarende-woordenlijst-inclusief-typen-accounts",
+      "title": "Verklarende woordenlijst inclusief typen accounts",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-installeren-windows",
+      "title": "Thunderbird installeren in Windows",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "open-search",
+      "title": "Open Search",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "zoekmachine-toevoegen-open-search",
+      "title": "Een zoekmachine toevoegen aan Open Search",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "filelink-grote-bijlagen",
+      "title": "Filelink voor grote bijlagen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-en-ongewenste-spamberichten",
+      "title": "Thunderbird en ongewenste of spamberichten",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "antwoorden-boven-onder-een-bericht",
+      "title": "Antwoorden boven of onder een bericht",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "nieuw-e-mailadres",
+      "title": "Nieuw e-mailadres",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "berichten-digitaal-ondertekenen-en-versleutelen",
+      "title": "Berichten digitaal ondertekenen en versleutelen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbirds-scamdetectie",
+      "title": "Thunderbirds scamdetectie",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "menus-en-werkbalk-thunderbird-weergeven",
+      "title": "De menu’s en werkbalk van Thunderbird weergeven",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "het-geluid-voor-nieuwe-e-mail-aanpassen",
+      "title": "Het geluid voor nieuwe e-mail aanpassen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "opgeslagen-zoekopdrachten-gebruiken",
+      "title": "Opgeslagen zoekopdrachten gebruiken",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "berichten-verzenden-en-ontvangen-thunderbird",
+      "title": "Berichten verzenden en ontvangen in Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "wisselen-pop-imap-account",
+      "title": "Wisselen van POP- naar IMAP-account",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "abonneren-nieuwsfeeds-en-blogs",
+      "title": "Abonneren op nieuwsfeeds en blogs",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "instant-messaging-en-chat",
+      "title": "Instant messaging en chat",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "uw-berichten-ordenen-filters-gebruiken",
+      "title": "Uw berichten ordenen door filters te gebruiken",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "conversaties-negeren",
+      "title": "Conversaties negeren",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "werkbalken-aanpassen",
+      "title": "Werkbalken aanpassen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "e-mailbericht-adresseren",
+      "title": "Een e-mailbericht adresseren",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "profielen-waar-thunderbird-gebruikersgegevens-bewaart",
+      "title": "Profielen – Waar Thunderbird uw berichten en andere gebruikersgegevens bewaart",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "kan-geen-berichten-verwijderen",
+      "title": "Kan geen berichten verwijderen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "externe-inhoud-in-berichten",
+      "title": "Externe inhoud in berichten",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-van-uw-computer-de-installeren",
+      "title": "Thunderbird van uw computer de-installeren",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "mailinglijsten-aanmaken-gebruiken",
+      "title": "Mailinglijsten aanmaken en gebruiken",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "maildir-thunderbird",
+      "title": "Maildir in Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "scams-mozilla-tech-support-vermijden-rapporteren",
+      "title": "Scams voor technische ondersteuning van Mozilla vermijden en rapporteren",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-en-logjam",
+      "title": "Thunderbird en Logjam",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "nieuwste-versie-thunderbird-windows-xp-vista",
+      "title": "Hoe kan ik de nieuwste versie van Thunderbird verkrijgen in Windows XP of Vista?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "toegankelijkheidsfuncties-thunderbird",
+      "title": "Toegankelijkheidsfuncties in Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "berichtlabels",
+      "title": "Berichtlabels - Uw e-mail categoriseren in Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "instellingen-paneel-geavanceerd-in-thunderbird",
+      "title": "Paneel Geavanceerd - Systeem, netwerk, updates en andere geavanceerde instellingen in Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "uw-hardware-niet-meer-ondersteund-tb",
+      "title": "Uw hardware wordt niet meer ondersteund door Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "add-installeren-thunderbird",
+      "title": "Een add-on installeren in Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-os-x",
+      "title": "Ondersteuning van Thunderbird is beëindigd voor OS X 10.6, 10.7 en 10.8",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "wachtwoordenbeheerder-onthouden-verwijderen-tb",
+      "title": "Wachtwoordenbeheerder - Wachtwoorden onthouden, verwijderen en wijzigen in Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "zien-welke-versie-thunderbird-u-gebruikt",
+      "title": "Ontdekken welke versie van Thunderbird u gebruikt",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "paneel-beveiliging-instellingen-thunderbird",
+      "title": "Paneel Beveiliging - Instellingen voor ongewenste berichten, scams, antivirus en wachtwoorden in Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "paneel-privacy-instellingen-thunderbird",
+      "title": "Paneel Privacy - Instellingen voor externe inhoud en cookies in Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "problemen-agenda-updates-thunderbird",
+      "title": "Problemen met agenda-updates in Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "einde-ondersteuning-xp-en-vista-thunderbird",
+      "title": "Einde van ondersteuning voor XP en Vista in Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "e-mailuitnodigingen-inschakelen-caldav-servers",
+      "title": "E-mailuitnodigingen inschakelen voor CalDAV-servers die voor planning aan serverzijde zijn geconfigureerd",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "uw-pop-e-mailaccounts-bundelen-globaal-postvak-in",
+      "title": "Uw POP-e-mailaccounts bundelen met een globaal Postvak IN",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "themas-installeren-uiterlijk-thunderbird-wijzigen",
+      "title": "Thema’s installeren om het uiterlijk van Thunderbird te wijzigen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "kan-geen-add-ons-extensies-themas-installeren-tb",
+      "title": "Kan geen add-ons (extensies of thema’s) installeren in Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "tabellen-berichten-opmaken-rijen-en-kolommen",
+      "title": "Tabellen - Berichten opmaken met rijen en kolommen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "de-vormgeving-van-thunderbird-wijzigen",
+      "title": "De vormgeving van Thunderbird wijzigen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "kan-oudere-versie-niet-op-profiel-starten",
+      "title": "Kan oudere versie niet op profiel starten",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "specifiek-profiel-thunderbird-installatie",
+      "title": "Specifiek profiel per Thunderbird-installatie",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "het-verschil-tussen-imap-en-pop3",
+      "title": "Het verschil tussen IMAP en POP3",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "profielbeheerder-thunderbird-profielen-aanmaken-en",
+      "title": "Profielbeheerder – Thunderbird-profielen aanmaken en verwijderen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "openpgp-thunderbird-howto-en-faq",
+      "title": "OpenPGP in Thunderbird – HOWTO en FAQ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-78-faq",
+      "title": "Thunderbird 78-FAQ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "van-start-met-het-hoofdvenster-van-thunderbird",
+      "title": "Van start met het hoofdvenster van Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "anderstalige-versies-van-thunderbird-vervangt-prim",
+      "title": "In anderstalige versies van Thunderbird vervangt ‘Primary Password’ de term ‘Master Password’",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-beta",
+      "title": "Thunderbird Beta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "gevaarlijke-mappen",
+      "title": "Gevaarlijke mappen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-prestaties-profileren",
+      "title": "Thunderbird-prestaties profileren",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "kan-geen-add-ons-extensies-themas-de-installeren",
+      "title": "Kan geen add-ons (extensies of thema’s) de-installeren",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "mappen-comprimeren-mogelijke-complicaties",
+      "title": "Mappen comprimeren – mogelijke complicaties",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "kennismaking-met-end-end-versleuteling-thunderbird",
+      "title": "Kennismaking met end-to-end-versleuteling in Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "datum-en-tijdopmaak-thunderbird-aanpassen",
+      "title": "Datum- en tijdopmaak in Thunderbird aanpassen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-updates-beheren",
+      "title": "Thunderbird-updates beheren",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-negeert-onveilige-eigenschappen-openpgp-sleutels",
+      "title": "Onveilige eigenschappen van OpenPGP-sleutels kunnen worden genegeerd",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "aangepaste-installatie-van-thunderbird-windows",
+      "title": "Aangepaste installatie van Thunderbird in Windows",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "nieuw-thunderbird-102",
+      "title": "Nieuw in Thunderbird 102",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-en-openpgp-aliassleutels",
+      "title": "Thunderbird en OpenPGP-aliassleutels",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "openpgp-sleutels-kunnen-authentiek-vals-zijn",
+      "title": "OpenPGP-sleutels kunnen authentiek of vals zijn",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "toestemmingsaanvraagberichten-voor-extensies-tb",
+      "title": "Toestemmingsaanvraagberichten voor Thunderbird-extensies",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "uw-e-mailaccount-instellen-end-end-versleuteling",
+      "title": "Uw e-mailaccount instellen voor gebruik van end-to-end-versleuteling",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "vereiste-voor-het-verzenden-van-een-versleuteld-e-mailbericht",
+      "title": "Vereiste voor het verzenden van een versleuteld e-mailbericht",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "berichtconversaties-thunderbird-berichten-gegroepeerd",
+      "title": "Berichtconversaties in Thunderbird – houd berichten gegroepeerd per discussie",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "uw-thunderbird-profiel-exporteren",
+      "title": "Uw Thunderbird-profiel exporteren",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "bijwerken-van-een-oudere-versie-van-thunderbird",
+      "title": "Bijwerken van een oudere versie van Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "microsoft-oauth-authenticatie-en-thunderbird-202",
+      "title": "Microsoft OAuth-authenticatie en Thunderbird in 2024",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "userchrome-js-usercontent-niet-ondersteund",
+      "title": "userChrome.css en .js en userContent worden niet meer ondersteund",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-matrix-chat-faq",
+      "title": "Thunderbird Matrix-chat – veelgestelde vragen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "bronnen-downloaden-thunderbird",
+      "title": "Bekende bronnen voor de e-mailsoftware van Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "veelgestelde-vragen-thunderbird-115-supernova",
+      "title": "Veelgestelde vragen over Thunderbird 115 Supernova",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "nieuw-thunderbird-115-supernova",
+      "title": "Nieuw in Thunderbird 115 Supernova",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "start-hoofdvenster-tb-supernova",
+      "title": "Van start met het hoofdvenster in Thunderbird (Supernova en nieuwer)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "samengevoegde-werkbalk",
+      "title": "Samengevoegde werkbalk",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "gebruikersgegevens-herstellen-verdwenen-thunderbird-update",
+      "title": "Gebruikersgegevens herstellen die na een Thunderbird-update zijn verdwenen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "van-start-thunderbird",
+      "title": "Van start met Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-telemetrie",
+      "title": "Thunderbird-telemetrie",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "instellingen-gegevens-importeren-thunderbird",
+      "title": "Instellingen en gegevens importeren in Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "installatiepakket-thunderbird-verifieren",
+      "title": "Een installatiepakket van Mozilla Thunderbird verifiëren",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-android-importeren",
+      "title": "Instellingen en gegevens importeren in Thunderbird voor Android",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-daily",
+      "title": "Thunderbird Daily",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "instructies-smime-certificaat-csr-gebruiken",
+      "title": "Instructies voor het verkrijgen van een persoonlijk S/MIME-certificaat door een CSR aan te maken",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "een-thundebird-kanaal-kiezen",
+      "title": "Een Thunderbird-kanaal kiezen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-release",
+      "title": "Thunderbird Release",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "paneel-vormgeving-opmaak-berichtenlijst",
+      "title": "Paneel Vormgeving – Instellingen voor opmaak, berichtenlijst, kaartenweergave, tabelweergave, sorteren en conversaties",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "nieuw-thunderbird-desktop",
+      "title": "Nieuw in Thunderbird Desktop",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-versieopmerkingen-nieuw-problemen",
+      "title": "Thunderbird-versieopmerkingen – Nieuw en bekende problemen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "nieuw-thunderbird-128-nebula",
+      "title": "Nieuw in Thunderbird 128 Nebula",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-esr",
+      "title": "Thunderbird ESR",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "nieuwe-e-mailmeldingen-thunderbird",
+      "title": "Nieuwe e-mailmeldingen in Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-en-exchange",
+      "title": "Thunderbird en Exchange",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-128-nebula-faq",
+      "title": "Veelgestelde vragen over Thunderbird 128 Nebula",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "kanaalkeuzes-thunderbird-snap-flatpak",
+      "title": "Kanaalkeuzes voor Thunderbird Snap en Flatpak",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-rosetta-macos",
+      "title": "Het niet-starten van Thunderbird op macOS vanwege Rosetta oplossen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "tb-oauth",
+      "title": "OAuth2 voor Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-desktop-and-thundermail",
+      "title": "Thunderbird voor Desktop en Thundermail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "account-hub-thunderbird-desktop",
+      "title": "Accounthub voor Thunderbird-desktop",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "microsoft-ews-graph-migration",
+      "title": "Migratie van Microsoft EWS naar Graph oktober 2026",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "sluiten-systeembalk-vanaf-154",
+      "title": "Sluiten naar systeembalk vanaf versie 154",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "aangepaste-oauth-eindgebruikers",
+      "title": "Aangepaste OAuth voor eindgebruikers",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "aangepaste-oauth-geavanceerde-gebruikers",
+      "title": "Aangepaste OAuth voor geavanceerde gebruikers",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "tb-aangepaste-oauth",
+      "title": "Aangepaste OAuth voor Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Aan de slag met Thunderbird Pro",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "In-app-notificaties",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "nl"
+    }
+  ]
+}

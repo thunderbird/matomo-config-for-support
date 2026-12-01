@@ -1,0 +1,63 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,Perbarui Thunderbird ke versi terbaru,https://support.mozilla.org/id/kb/updating-thunderbird,id,3,3,3,yes
+2,Editor Konfigurasi,https://support.mozilla.org/id/kb/config-editor,id,2,2,2,yes
+3,Konfigurasi Akun Manual,https://support.mozilla.org/id/kb/manual-account-configuration,id,2,2,2,yes
+4,"Pengelola Sandi - Mengingat, menghapus, dan mengubah sandi di Thunderbird",https://support.mozilla.org/id/kb/password-manager-remember-delete-change-tb,id,1,1,1,yes
+5,OAuth Kustom untuk Thunderbird,https://support.mozilla.org/id/kb/tb-custom-oauth,id,1,1,1,yes
+6,Hub Akun untuk Thunderbird Desktop,https://support.mozilla.org/id/kb/account-hub-thunderbird-desktop,id,0,0,0,no
+7,"Panel Tampilan - Pengaturan Tata Letak, Daftar Pesan, Tampilan Kartu, Tampilan Tabel, Pengurutan, dan Pengelompokan Utas",https://support.mozilla.org/id/kb/appearance-panel-layout-message-list-card-view-tab,id,0,0,0,no
+8,Pilihan Saluran untuk Thunderbird Snap dan Flatpak,https://support.mozilla.org/id/kb/channel-choices-thunderbird-snap-and-flatpak,id,0,0,0,no
+9,Cara memilih saluran rilis Thunderbird,https://support.mozilla.org/id/kb/choosing-thunderbird-release-channel,id,0,0,0,no
+10,Tutup ke baki mulai dari 154,https://support.mozilla.org/id/kb/close-tray-starting-154,id,0,0,0,no
+11,Memadatkan folder,https://support.mozilla.org/id/kb/compacting-folders,id,0,0,0,no
+12,Memadatkan folder - Potensi komplikasi,https://support.mozilla.org/id/kb/compacting-folders-potential-complications,id,0,0,0,no
+13,OAuth Kustom untuk pengguna tingkat lanjut,https://support.mozilla.org/id/kb/custom-oauth-advanced-users,id,0,0,0,no
+14,OAuth Kustom untuk pengguna akhir,https://support.mozilla.org/id/kb/custom-oauth-end-users,id,0,0,0,no
+15,Profil khusus per instalasi Thunderbird,https://support.mozilla.org/id/kb/dedicated-profile-thunderbird-installation,id,0,0,0,no
+16,Tanya Jawab Mengubah IMAP ke POP,https://support.mozilla.org/id/kb/faq-changing-imap-pop,id,0,0,0,no
+17,Filelink untuk lampiran yang besar,https://support.mozilla.org/id/kb/filelink-untuk-lampiran-yang-besar,id,0,0,0,no
+18,Cari tahu versi Thunderbird yang Anda gunakan,https://support.mozilla.org/id/kb/find-what-version-thunderbird-you-are-using,id,0,0,0,no
+19,Memulai dengan Thunderbird,https://support.mozilla.org/id/kb/getting-started-thunderbird,id,0,0,0,no
+20,Memulai dengan Thunderbird Pro,https://support.mozilla.org/id/kb/getting-started-thunderbird-pro,id,0,0,0,no
+21,Hindari dan laporkan penipuan dukungan teknis Mozilla,https://support.mozilla.org/id/kb/hindari-dan-laporkan-penipuan-dukungan-teknis-mozi,id,0,0,0,no
+22,Cara membuat dan menggunakan milis di Thunderbird,https://support.mozilla.org/id/kb/how-create-and-use-mailing-lists-thunderbird,id,0,0,0,no
+23,Bagaimana cara membuat tangkapan layar dari masalah saya?,https://support.mozilla.org/id/kb/how-do-i-create-screenshot-my-problem,id,0,0,0,no
+24,Mengabaikan utas,https://support.mozilla.org/id/kb/ignore-threads,id,0,0,0,no
+25,Impor pengaturan dan data ke Thunderbird,https://support.mozilla.org/id/kb/impor-thunderbird,id,0,0,0,no
+26,Pesan Instan dan Obrolan,https://support.mozilla.org/id/kb/instant-messaging-and-chat,id,0,0,0,no
+27,Petunjuk untuk memperoleh sertifikat S/MIME pribadi dengan membuat CSR,https://support.mozilla.org/id/kb/instructions-smime-certificate-using-csr,id,0,0,0,no
+28,Pintasan keyboard - Jalankan tugas umum Thunderbird dengan cepat,https://support.mozilla.org/id/kb/keyboard-shortcuts-thunderbird,id,0,0,0,no
+29,Maildir di Thunderbird,https://support.mozilla.org/id/kb/maildir-thunderbird,id,0,0,0,no
+30,Mengelola Pembaruan Thunderbird,https://support.mozilla.org/id/kb/managing-thunderbird-updates,id,0,0,0,no
+31,Memasang Thunderbird pada Linux,https://support.mozilla.org/id/kb/memasang-thunderbird-linux-instal,id,0,0,0,no
+32,Memindahkan Data Thunderbird ke Komputer Baru,https://support.mozilla.org/id/kb/memindahkan-data-thunderbird-ke-komputer-baru,id,0,0,0,no
+33,Migrasi Microsoft EWS ke Graph Oktober 2026,https://support.mozilla.org/id/kb/microsoft-ews-graph-migration,id,0,0,0,no
+34,Autentikasi OAuth Microsoft dan Thunderbird pada tahun 2026,https://support.mozilla.org/id/kb/microsoft-oauth-authentication-and-thunderbird-202,id,0,0,0,no
+35,Alamat Surel Baru,https://support.mozilla.org/id/kb/new-email-address,id,0,0,0,no
+36,Notifikasi email baru di Thunderbird,https://support.mozilla.org/id/kb/new-email-notifications-thunderbird,id,0,0,0,no
+37,Baru di Thunderbird Desktop,https://support.mozilla.org/id/kb/new-thunderbird-desktop,id,0,0,0,no
+38,Notifikasi Dalam Aplikasi,https://support.mozilla.org/id/kb/notifications-thunderbird,id,0,0,0,no
+39,Membuat Profil Kinerja Thunderbird,https://support.mozilla.org/id/kb/profiling-thunderbird-performance,id,0,0,0,no
+40,Lindungi kata sandi Thunderbird Anda dengan Kata Sandi Utama,https://support.mozilla.org/id/kb/protect-your-thunderbird-passwords-primary-password,id,0,0,0,no
+41,Bilah Alat Filter Cepat,https://support.mozilla.org/id/kb/quick-filter-toolbar,id,0,0,0,no
+42,OAuth2 untuk Thunderbird,https://support.mozilla.org/id/kb/tb-oauth,id,0,0,0,no
+43,Thunderbird 115 Supernova Tanya Jawab,https://support.mozilla.org/id/kb/thunderbird-115-supernova-faq,id,0,0,0,no
+44,Thunderbird 128 Nebula Tanya Jawab,https://support.mozilla.org/id/kb/thunderbird-128-nebula-faq,id,0,0,0,no
+45,Fitur Aksesibilitas Thunderbird,https://support.mozilla.org/id/kb/thunderbird-accessibility-features,id,0,0,0,no
+46,Pengaya Thunderbird - pertanyaan yang sering diajukan,https://support.mozilla.org/id/kb/thunderbird-add-ons-frequently-asked-questions,id,0,0,0,no
+47,Thunderbird dan Exchange,https://support.mozilla.org/id/kb/thunderbird-and-exchange,id,0,0,0,no
+48,Thunderbird dan Gmail,https://support.mozilla.org/id/kb/thunderbird-and-gmail,id,0,0,0,no
+49,"Thunderbird dan email Microsoft (Office365, Hotmail, outlook.com, dll)",https://support.mozilla.org/id/kb/thunderbird-and-hotmail,id,0,0,0,no
+50,Thunderbird dan Yahoo,https://support.mozilla.org/id/kb/thunderbird-and-yahoo,id,0,0,0,no
+51,Impor pengaturan dan data ke Thunderbird for Android,https://support.mozilla.org/id/kb/thunderbird-android-import,id,0,0,0,no
+52,Thunderbird Beta,https://support.mozilla.org/id/kb/thunderbird-beta,id,0,0,0,no
+53,Thunderbird Daily,https://support.mozilla.org/id/kb/thunderbird-daily,id,0,0,0,no
+54,Thunderbird dan Pesan Sampah/Spam,https://support.mozilla.org/id/kb/thunderbird-dan-pesan-sampahspam,id,0,0,0,no
+55,Thunderbird untuk Desktop dan Thundermail,https://support.mozilla.org/id/kb/thunderbird-desktop-and-thundermail,id,0,0,0,no
+56,Thunderbird ESR,https://support.mozilla.org/id/kb/thunderbird-esr,id,0,0,0,no
+57,Thunderbird Rilis,https://support.mozilla.org/id/kb/thunderbird-release,id,0,0,0,no
+58,Thunderbird catatan rilis - Yang baru dan masalah yang diketahui,https://support.mozilla.org/id/kb/thunderbird-release-notes-whats-new-and-known-issu,id,0,0,0,no
+59,Mengatasi Thunderbird tidak bisa dibuka di macOS karena Rosetta,https://support.mozilla.org/id/kb/thunderbird-rosetta-macos,id,0,0,0,no
+60,Satukan akun email POP Anda dengan kotak masuk global,https://support.mozilla.org/id/kb/unify-your-pop-email-accounts-global-inbox,id,0,0,0,no
+61,Menggunakan Thunderbird dengan Google Calendar,https://support.mozilla.org/id/kb/using-lightning-google-calendar,id,0,0,0,no
+62,Apa itu Layanan Pemeliharaan Mozilla?,https://support.mozilla.org/id/kb/what-mozilla-maintenance-service,id,0,0,0,no

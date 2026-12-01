@@ -1,0 +1,274 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "sq",
+  "count": 33,
+  "articles": [
+    {
+      "slug": "config-editor",
+      "title": "Përpunues Formësimesh",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "filelink-large-attachments",
+      "title": "Filelink për Bashkëngjitje të Mëdha",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "E re në Thunderbird Desktop",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "Shpërfillje rrjedhash",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "Njoftime brenda aplikacionit",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "OAuth e personalizuar për Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird dhe email-i Microsoft (Office365, Hotmail, outlook.com, etj.)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "thunderbird-and-yahoo",
+      "title": "Mirëfilltësim OAuth2 për Yahoo, AOL dhe ATT",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "find-what-version-thunderbird-you-are-using",
+      "title": "Gjeni ç’version të Thunderbird-it po përdorni",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "microsoft-ews-graph-migration",
+      "title": "Migrimi nga Microsoft EWS në Graph, tetor 2026",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "compacting-folders-potential-complications",
+      "title": "Ngjeshja e dosjeve - Ndërlikime të mundshme",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Importoni rregullime dhe të dhëna në Thunderbird for Android",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "Formësim Dorazi Llogarish",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "unify-your-pop-email-accounts-global-inbox",
+      "title": "Njësoni llogaritë tuaja të email-it POP me një kuti postare globale",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "thunderbird-and-exchange",
+      "title": "Thunderbird dhe protokollet e Microsoft-it (Exchange dhe Graph)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Hapat e Parë me Thunderbird Pro",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "Adresë e Re Email",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "how-create-and-use-mailing-lists-thunderbird",
+      "title": "Si të krijoni dhe të përdorni lista postimesh në Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "compacting-folders",
+      "title": "Ngjeshja e dosjeve",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "thunderbird-beta",
+      "title": "Thunderbird Beta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "thunderbird-daily",
+      "title": "Thunderbird-i i Përditshëm",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "thunderbird-release",
+      "title": "Thunderbird Release",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "choosing-thunderbird-release-channel",
+      "title": "Si të zgjidhni një kanal hedhjeje në qarkullim të Thunderbird-it",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "custom-oauth-advanced-users",
+      "title": "OAuth vetjak për përdorues të përparuar",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "custom-oauth-end-users",
+      "title": "OAuth vetjak për përdorues të thjeshtë",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "account-hub-thunderbird-desktop",
+      "title": "Qendra e Llogarive për Thunderbird në Desktop",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "thunderbird-desktop-and-thundermail",
+      "title": "Thunderbird për Desktop dhe Thundermail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "how-do-i-create-screenshot-my-problem",
+      "title": "Si të krijoj një pamje ekrani të problemit tim?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Shënime hedhjesh në qarkullim të Thunderbird-it - Ç’ka të re dhe probleme të ditura",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "what-mozilla-maintenance-service",
+      "title": "Çfarë është Shërbimi Mozilla i Mirëmbajtjes?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "installing-thunderbird-linux",
+      "title": "Instaloni Thunderbird në Linux",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "protect-your-thunderbird-passwords-primary-password",
+      "title": "Mbroni fjalëkalimet tuaja në Thunderbird me një Fjalëkalim Parësor",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "blocking-sender",
+      "title": "Bllokimi i një dërguesi",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sq"
+    }
+  ]
+}

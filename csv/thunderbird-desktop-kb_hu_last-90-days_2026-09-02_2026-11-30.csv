@@ -1,0 +1,55 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,A Thunderbird kiadási csatorna kiválasztása,https://support.mozilla.org/hu/kb/choosing-thunderbird-release-channel,hu,48,48,59,yes
+2,Egyéni OAuth a Thunderbirdhöz,https://support.mozilla.org/hu/kb/tb-custom-oauth,hu,18,18,21,yes
+3,Konfigurációszerkesztő,https://support.mozilla.org/hu/kb/config-editor,hu,10,10,11,yes
+4,Kézi fiókbeállítás,https://support.mozilla.org/hu/kb/manual-account-configuration,hu,7,7,7,yes
+5,Első lépések a Thunderbird Pro-val,https://support.mozilla.org/hu/kb/getting-started-thunderbird-pro,hu,4,4,4,yes
+6,"OAuth2-hitelesítés Yahoo-, AOL- és ATT-fiókokhoz",https://support.mozilla.org/hu/kb/thunderbird-and-yahoo,hu,3,3,3,yes
+7,Dedikált profil Thunderbird telepítésenként,https://support.mozilla.org/hu/kb/dedicated-profile-thunderbird-installation,hu,2,2,2,yes
+8,Új e-mail-cím,https://support.mozilla.org/hu/kb/new-email-address,hu,2,2,2,yes
+9,Új e-mail értesítések a Thunderbirdben,https://support.mozilla.org/hu/kb/new-email-notifications-thunderbird,hu,2,2,2,yes
+10,A Thunderbird és a Microsoft-protokollok (Exchange és Graph),https://support.mozilla.org/hu/kb/thunderbird-and-exchange,hu,2,2,2,yes
+11,Mappák tömörítése – Lehetséges bonyodalmak,https://support.mozilla.org/hu/kb/compacting-folders-potential-complications,hu,1,1,1,yes
+12,Alkalmazáson belüli értesítések,https://support.mozilla.org/hu/kb/notifications-thunderbird,hu,1,1,1,yes
+13,"Thunderbird és Microsoft e-mail (Office365, Hotmail, outlook.com, stb.)",https://support.mozilla.org/hu/kb/thunderbird-and-hotmail,hu,1,1,2,yes
+14,Thunderbird asztali verzió és Thundermail,https://support.mozilla.org/hu/kb/thunderbird-desktop-and-thundermail,hu,1,1,1,yes
+15,Asztali Thunderbird Fiókközpont,https://support.mozilla.org/hu/kb/account-hub-thunderbird-desktop,hu,0,0,0,no
+16,Archivált levelek,https://support.mozilla.org/hu/kb/archivalt-levelek,hu,0,0,0,no
+17,Billentyűparancsok kereséshez,https://support.mozilla.org/hu/kb/billentyuparancsok-kereseshez,hu,0,0,0,no
+18,Csatornaválasztás a Thunderbird Snap és Flatpak csomagokhoz,https://support.mozilla.org/hu/kb/channel-choices-thunderbird-snap-and-flatpak,hu,0,0,0,no
+19,Bezárás a tálcára a 154-es verziótól,https://support.mozilla.org/hu/kb/close-tray-starting-154,hu,0,0,0,no
+20,Egyéni OAuth haladó felhasználóknak,https://support.mozilla.org/hu/kb/custom-oauth-advanced-users,hu,0,0,0,no
+21,Egyéni OAuth végfelhasználók számára,https://support.mozilla.org/hu/kb/custom-oauth-end-users,hu,0,0,0,no
+22,Menü és eszköztár megjelenítése a Thunderbird alatt,https://support.mozilla.org/hu/kb/display-thunderbird-menus-and-toolbar,hu,0,0,0,no
+23,A használt Thunderbird verziójának megkeresése,https://support.mozilla.org/hu/kb/find-what-version-thunderbird-you-are-using,hu,0,0,0,no
+24,Házon kívül,https://support.mozilla.org/hu/kb/hazon-kivul,hu,0,0,0,no
+25,Levelezőlisták létrehozása és használata a Thunderbirdben,https://support.mozilla.org/hu/kb/how-create-and-use-mailing-lists-thunderbird,hu,0,0,0,no
+26,Hogyan készíthetek képernyőképet a problémámról?,https://support.mozilla.org/hu/kb/how-do-i-create-screenshot-my-problem,hu,0,0,0,no
+27,A Thunderbird telepítése Linuxra,https://support.mozilla.org/hu/kb/installing-thunderbird-linux,hu,0,0,0,no
+28,A Lightning használata a Google Naptárral,https://support.mozilla.org/hu/kb/lightning-hasznalata-google-naptarral,hu,0,0,0,no
+29,Mappa tömörítése,https://support.mozilla.org/hu/kb/mappa-tomoritese,hu,0,0,0,no
+30,Mesterjelszó,https://support.mozilla.org/hu/kb/mesterjelszo,hu,0,0,0,no
+31,Microsoft EWS-Graph migráció 2026. október,https://support.mozilla.org/hu/kb/microsoft-ews-graph-migration,hu,0,0,0,no
+32,Microsoft OAuth-hitelesítés és Thunderbird 2026-ban,https://support.mozilla.org/hu/kb/microsoft-oauth-authentication-and-thunderbird-202,hu,0,0,0,no
+33,Mozilla Crash Reporter Thunderbirdhöz,https://support.mozilla.org/hu/kb/mozilla-crash-reporter-thunderbird-osszeomlasok-jelentese,hu,0,0,0,no
+34,Mozilla technikai támogatással kapcsolatos csalások elkerülése és bejelentése,https://support.mozilla.org/hu/kb/mozilla-technikai-tamogatassal-kapcsolatos-csalaso,hu,0,0,0,no
+35,Nagy méretű mellékletek hivatkozása,https://support.mozilla.org/hu/kb/nagy-meretu-mellekletek-hivatkozasa,hu,0,0,0,no
+36,Nem kapom meg a leveleket,https://support.mozilla.org/hu/kb/nem-kapom-meg-a-leveleket,hu,0,0,0,no
+37,Újdonságok a Thunderbird asztali verzióban,https://support.mozilla.org/hu/kb/new-thunderbird-desktop,hu,0,0,0,no
+38,Profilkezelő – Thunderbird-profilok létrehozása és eltávolítása,https://support.mozilla.org/hu/kb/profilkezelo-thunderbird-profilok-letrehozasa-eltavolitasa,hu,0,0,0,no
+39,Profilok - Ahol a Thunderbird tárolja az üzeneteket és egyéb felhasználói adatokat,https://support.mozilla.org/hu/kb/profilok-ahol-thunderbird-tarolja-az-uzeneteket-es,hu,0,0,0,no
+40,Távoli tartalom üzenetekben,https://support.mozilla.org/hu/kb/tavoli-tartalom-uzenetekben,hu,0,0,0,no
+41,OAuth2 a Thunderbirdhöz,https://support.mozilla.org/hu/kb/tb-oauth,hu,0,0,0,no
+42,Témacsoportok kihagyása,https://support.mozilla.org/hu/kb/temacsoportok-kihagyasa,hu,0,0,0,no
+43,Thunderbird adatainak átvitele új számítógépre,https://support.mozilla.org/hu/kb/thunderbird-adatainak-atvitele-uj-szamitogepre,hu,0,0,0,no
+44,Beállítások és adatok importálása a Thunderbird for Androidba,https://support.mozilla.org/hu/kb/thunderbird-android-import,hu,0,0,0,no
+45,Thunderbird béta,https://support.mozilla.org/hu/kb/thunderbird-beta,hu,0,0,0,no
+46,A Thunderbird billentyűparancsai,https://support.mozilla.org/hu/kb/thunderbird-billentyuparancsai,hu,0,0,0,no
+47,Thunderbird Daily,https://support.mozilla.org/hu/kb/thunderbird-daily,hu,0,0,0,no
+48,Thunderbird és gmail,https://support.mozilla.org/hu/kb/thunderbird-es-gmail,hu,0,0,0,no
+49,Thunderbird és a kéretlen üzenetek (levélszemét),https://support.mozilla.org/hu/kb/thunderbird-es-keretlen-uzenetek-levelszemet,hu,0,0,0,no
+50,Thunderbird Release,https://support.mozilla.org/hu/kb/thunderbird-release,hu,0,0,0,no
+51,Thunderbird kiadási megjegyzések - Újdonságok és ismert problémák,https://support.mozilla.org/hu/kb/thunderbird-release-notes-whats-new-and-known-issu,hu,0,0,0,no
+52,A Thunderbird indítási hibájának javítása macOS-en a Rosetta miatt,https://support.mozilla.org/hu/kb/thunderbird-rosetta-macos,hu,0,0,0,no
+53,Egyesítse POP e-mail fiókjait egy globális beérkező levelek mappában,https://support.mozilla.org/hu/kb/unify-your-pop-email-accounts-global-inbox,hu,0,0,0,no
+54,Mi az a Mozilla Karbantartó szolgáltatás?,https://support.mozilla.org/hu/kb/what-mozilla-maintenance-service,hu,0,0,0,no

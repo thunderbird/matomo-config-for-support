@@ -1,0 +1,266 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "eu",
+  "count": 32,
+  "articles": [
+    {
+      "slug": "config-editor",
+      "title": "Konfigurazio-editorea",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Thunderbird mahaigainerako bertsioan berria",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "filelink-large-attachments",
+      "title": "Filelink eranskin handietarako",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "Aplikazio barneko jakinarazpenak",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "Hariak ezikusiarena egitea",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "OAuth pertsonalizatua Thunderbird-erako",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird eta Microsoft posta elektronikoa (Office365, Hotmail, outlook.com, etab.)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "thunderbird-and-yahoo",
+      "title": "Yahoo, AOL eta ATT kontuetarako OAuth2 autentifikazioa",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "find-what-version-thunderbird-you-are-using",
+      "title": "Aurkitu darabilzun Thunderbird bertsioa zein den",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "microsoft-ews-graph-migration",
+      "title": "Microsoft EWS-tik Graph-era migrazioa (2026ko urria)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "compacting-folders-potential-complications",
+      "title": "Karpetak trinkotzea - Balizko arazoak",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Inportatu ezarpenak eta datuak Thunderbird for Android-era",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "Kontuaren eskuzko konfigurazioa",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "unify-your-pop-email-accounts-global-inbox",
+      "title": "Batu zure POP posta-kontuak sarrera-ontzi orokor batekin",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "Helbide elektroniko berria",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "thunderbird-and-exchange",
+      "title": "Thunderbird eta Microsoft protokoloak (Exchange eta Graph)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Thunderbird Pro-rekin lehen urratsak",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "how-create-and-use-mailing-lists-thunderbird",
+      "title": "Nola sortu eta erabili posta-zerrendak Thunderbird-en",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "compacting-folders",
+      "title": "Karpetak trinkotzea",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "thunderbird-beta",
+      "title": "Thunderbird Beta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "thunderbird-daily",
+      "title": "Thunderbird Daily",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "thunderbird-release",
+      "title": "Thunderbird-en bertsio egonkorra",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "choosing-thunderbird-release-channel",
+      "title": "Nola hautatu Thunderbird-en argitalpen-kanal bat",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "custom-oauth-end-users",
+      "title": "OAuth pertsonalizatua azken erabiltzaileentzat",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "custom-oauth-advanced-users",
+      "title": "OAuth pertsonalizatua erabiltzaile aurreratuentzat",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "account-hub-thunderbird-desktop",
+      "title": "Mahaigaineko Thunderbirden kontuen gunea",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "thunderbird-desktop-and-thundermail",
+      "title": "Mahaigainerako Thunderbird eta Thundermail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "how-do-i-create-screenshot-my-problem",
+      "title": "Nola sortu nire arazoaren pantaila-argazki bat?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Thunderbird bertsio-oharrak - Zer berri eta arazo ezagunak",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "what-mozilla-maintenance-service",
+      "title": "Zer da Mozilla Maintenance Service?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "installing-thunderbird-linux",
+      "title": "Instalatu Thunderbird Linuxen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "blocking-sender",
+      "title": "Bidaltzaile bat blokeatzea",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "eu"
+    }
+  ]
+}

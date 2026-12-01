@@ -1,0 +1,74 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "ur",
+  "count": 8,
+  "articles": [
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird اور Microsoft ای میل (Office365، Hotmail، outlook.com، وغیرہ)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ur"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "دستی اکاؤنٹ کی تشکیل",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ur"
+    },
+    {
+      "slug": "config-editor",
+      "title": "Config ایڈیٹر",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ur"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Thunderbird ڈیسک ٹاپ میں نیا",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ur"
+    },
+    {
+      "slug": "filelink-large-attachments",
+      "title": "بڑے منسلکات کے لیے فائل لنک",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ur"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "نیا ای میل ایڈریس",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ur"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "ان-ایپ اطلاعات",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ur"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "تھریڈز کو نظر انداز کرنا",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ur"
+    }
+  ]
+}

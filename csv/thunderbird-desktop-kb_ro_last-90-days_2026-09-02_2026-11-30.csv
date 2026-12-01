@@ -1,0 +1,11 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,Filelink pentru atașamente mari,https://support.mozilla.org/ro/kb/filelink-large-attachments,ro,333,332,368,yes
+2,Ignorarea conversațiilor,https://support.mozilla.org/ro/kb/ignore-threads,ro,13,13,14,yes
+3,Configurarea manuală a contului,https://support.mozilla.org/ro/kb/manual-account-configuration,ro,8,8,12,yes
+4,"Thunderbird și e-mailul Microsoft (Office365, Hotmail, outlook.com etc.)",https://support.mozilla.org/ro/kb/thunderbird-and-hotmail,ro,7,7,7,yes
+5,Editorul de configurare,https://support.mozilla.org/ro/kb/config-editor,ro,4,4,4,yes
+6,Noutăți în Thunderbird Desktop,https://support.mozilla.org/ro/kb/new-thunderbird-desktop,ro,3,3,3,yes
+7,OAuth personalizat pentru Thunderbird,https://support.mozilla.org/ro/kb/tb-custom-oauth,ro,2,2,2,yes
+8,Adresă nouă de e-mail,https://support.mozilla.org/ro/kb/new-email-address,ro,1,1,1,yes
+9,Notificări în aplicație,https://support.mozilla.org/ro/kb/notifications-thunderbird,ro,1,1,1,yes
+10,Lansare Thundrbird,https://support.mozilla.org/ro/kb/lansare-thunderbird,ro,0,0,0,no

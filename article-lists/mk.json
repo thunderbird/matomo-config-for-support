@@ -1,0 +1,266 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "mk",
+  "count": 32,
+  "articles": [
+    {
+      "slug": "config-editor",
+      "title": "Уредувач на конфигурација",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Ново во Thunderbird за десктоп",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "filelink-large-attachments",
+      "title": "Filelink за големи прилози",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "Известувања во апликацијата",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "Прилагоден OAuth за Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird и е-пошта од Microsoft (Office365, Hotmail, outlook.com итн.)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "thunderbird-and-yahoo",
+      "title": "OAuth2 автентикација за Yahoo, AOL и ATT",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "find-what-version-thunderbird-you-are-using",
+      "title": "Пронајдете која верзија на Thunderbird ја користите",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "microsoft-ews-graph-migration",
+      "title": "Миграција на Microsoft EWS во Graph октомври 2026",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "compacting-folders-potential-complications",
+      "title": "Набивање на папки - Потенцијални компликации",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Увоз на поставки и податоци во Thunderbird for Android",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "Рачна конфигурација на сметка",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "unify-your-pop-email-accounts-global-inbox",
+      "title": "Обединете ги вашите сметки за е-пошта со POP во едно глобално сандаче",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "thunderbird-and-exchange",
+      "title": "Thunderbird и Microsoft протоколи (Exchange и Graph)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Започнување со Thunderbird Pro",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "Нова е-поштенска адреса",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "how-create-and-use-mailing-lists-thunderbird",
+      "title": "Како да креирате и користите поштенски листи на Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "compacting-folders",
+      "title": "Компактирање на папки",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "thunderbird-beta",
+      "title": "Thunderbird Бета",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "thunderbird-daily",
+      "title": "Thunderbird Daily",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "thunderbird-release",
+      "title": "Thunderbird издание",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "choosing-thunderbird-release-channel",
+      "title": "Како да изберете канал на изданија за Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "custom-oauth-advanced-users",
+      "title": "Сопствен OAuth за напредни корисници",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "custom-oauth-end-users",
+      "title": "Приспособен OAuth за крајни корисници",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "account-hub-thunderbird-desktop",
+      "title": "Центар за сметки за десктоп верзијата на Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "thunderbird-desktop-and-thundermail",
+      "title": "Thunderbird за компјутер и Thundermail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "how-do-i-create-screenshot-my-problem",
+      "title": "Како да направам слика од екранот за мојот проблем?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Белешки за изданието на Thunderbird - Што има ново и познати проблеми",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "what-mozilla-maintenance-service",
+      "title": "Што е Mozilla Maintenance Service?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "installing-thunderbird-linux",
+      "title": "Инсталирајте го Thunderbird на Linux",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "protect-your-thunderbird-passwords-primary-password",
+      "title": "Заштитете ги вашите лозинки во Thunderbird со главна лозинка",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "blocking-sender",
+      "title": "Блокирање на испраќач",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "mk"
+    }
+  ]
+}

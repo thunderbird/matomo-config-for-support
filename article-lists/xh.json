@@ -1,0 +1,242 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "xh",
+  "count": 29,
+  "articles": [
+    {
+      "slug": "config-editor",
+      "title": "UMhleli woBumbeko",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "xh"
+    },
+    {
+      "slug": "filelink-large-attachments",
+      "title": "Ikhonkco lefayile leziqhoboshelo ezikhulu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "xh"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Entsha kwi-Thunderbird yeDesktop",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "xh"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "Iimpawu zeNgxelo ze-App",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "xh"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "I-OAuth eLungiselelwe i-Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "xh"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "Ukusiba imisonto",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "xh"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird ne-imeyile ye-Microsoft (Office365, Hotmail, outlook.com, njl.njl.)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "xh"
+    },
+    {
+      "slug": "thunderbird-and-yahoo",
+      "title": "Uqinisekiso lwe-OAuth2 lwe-Yahoo, i-AOL kunye ne-ATT",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "xh"
+    },
+    {
+      "slug": "find-what-version-thunderbird-you-are-using",
+      "title": "Fumana ukuba loluphi uguqulelo lweThunderbird olusebenzisayo",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "xh"
+    },
+    {
+      "slug": "microsoft-ews-graph-migration",
+      "title": "Ukufuduswa kweMicrosoft EWS ukuya kwiGraph ngo-Okthobha 2026",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "xh"
+    },
+    {
+      "slug": "compacting-folders-potential-complications",
+      "title": "Ukuxinanisa iifolda - Iingxaki ezinokubakho",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "xh"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Thatha ngaphandle iisetingi needata uze uzifake kwi-Thunderbird for Android",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "xh"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "Uqwalaselo lweAkhawunti Ngesandla",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "xh"
+    },
+    {
+      "slug": "unify-your-pop-email-accounts-global-inbox",
+      "title": "Manyusa ii-akhawunti zakho ze-imeyile ze-POP kunye nebhokisi yokungena yehlabathi",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "xh"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "Idilesi ye-Imeyili eNtsha",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "xh"
+    },
+    {
+      "slug": "thunderbird-and-exchange",
+      "title": "Thunderbird kunye neeprothokholi zeMicrosoft (u-Exchange no-Graph)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "xh"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Ukuqalisa nge-Thunderbird Pro",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "xh"
+    },
+    {
+      "slug": "how-create-and-use-mailing-lists-thunderbird",
+      "title": "Indlela yokudala nokusebenzisa izintlu zeposi kwi-Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "xh"
+    },
+    {
+      "slug": "compacting-folders",
+      "title": "Ukuminyaniswa kweefolda",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "xh"
+    },
+    {
+      "slug": "thunderbird-daily",
+      "title": "Thunderbird Daily",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "xh"
+    },
+    {
+      "slug": "thunderbird-beta",
+      "title": "Thunderbird Beta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "xh"
+    },
+    {
+      "slug": "thunderbird-release",
+      "title": "Thunderbird Ukukhutshwa",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "xh"
+    },
+    {
+      "slug": "choosing-thunderbird-release-channel",
+      "title": "Indlela yokukhetha itshaneli yokukhupha i-Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "xh"
+    },
+    {
+      "slug": "custom-oauth-advanced-users",
+      "title": "I-OAuth elungiselwe wena yabasebenzisi abaphambili",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "xh"
+    },
+    {
+      "slug": "custom-oauth-end-users",
+      "title": "I-OAuth elungiselelwe abasebenzisi bokugqibela",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "xh"
+    },
+    {
+      "slug": "account-hub-thunderbird-desktop",
+      "title": "IZiko leAkhawunti le-Thunderbird yeDesktop",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "xh"
+    },
+    {
+      "slug": "thunderbird-desktop-and-thundermail",
+      "title": "Thunderbird yeDesktop kunye neThundermail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "xh"
+    },
+    {
+      "slug": "how-do-i-create-screenshot-my-problem",
+      "title": "Ndiyenza njani i-screenshot yengxaki yam?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "xh"
+    },
+    {
+      "slug": "blocking-sender",
+      "title": "Ukuvala umthumeli",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "xh"
+    }
+  ]
+}

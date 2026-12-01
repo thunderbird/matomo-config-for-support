@@ -1,0 +1,298 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "hi-IN",
+  "count": 36,
+  "articles": [
+    {
+      "slug": "मास्टर पासवर्ड",
+      "title": "मास्टर पासवर्ड",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "फ़ाइल लिंक-  बड़ी- आसक्ति",
+      "title": "फ़ाइल लिंक  बड़ी आसक्तियों के लिए",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "blocking-sender",
+      "title": "एक प्रेषक को ब्लॉक करना",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "मैनुअल खाता विन्यास",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "संदेश-हटा नहीं सकते",
+      "title": "संदेशों को हटा नहीं सकते",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "config-editor",
+      "title": "कॉन्फ़िग एडिटर",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Thunderbird डेस्कटॉप में नया",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "इन-ऐप नोटिफ़िकेशन",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "Thunderbird के लिए कस्टम OAuth",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird और Microsoft ईमेल (Office365, Hotmail, outlook.com, आदि)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "thunderbird-and-yahoo",
+      "title": "Yahoo, AOL और ATT के लिए OAuth2 प्रमाणीकरण",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "find-what-version-thunderbird-you-are-using",
+      "title": "पता लगाएं कि आप Thunderbird का कौन सा संस्करण उपयोग कर रहे हैं",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "microsoft-ews-graph-migration",
+      "title": "अक्टूबर 2026 में Microsoft EWS से Graph पर माइग्रेशन",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "compacting-folders-potential-complications",
+      "title": "फ़ोल्डरों को कॉम्पैक्ट करना - संभावित जटिलताएँ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Thunderbird for Android में सेटिंग्स और डेटा आयात करें",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "unify-your-pop-email-accounts-global-inbox",
+      "title": "एक ग्लोबल इनबॉक्स के साथ अपने POP ईमेल खातों को एकीकृत करें",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "thunderbird-and-exchange",
+      "title": "Thunderbird और Microsoft प्रोटोकॉल (Exchange और Graph)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Thunderbird Pro के साथ शुरुआत करना",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "how-create-and-use-mailing-lists-thunderbird",
+      "title": "Thunderbird पर मेलिंग लिस्ट कैसे बनाएं और उसका उपयोग कैसे करें",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "नया ईमेल पता",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "compacting-folders",
+      "title": "फ़ोल्डर कॉम्पैक्ट करना",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "thunderbird-beta",
+      "title": "Thunderbird बीटा",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "thunderbird-daily",
+      "title": "Thunderbird डेली",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "thunderbird-release",
+      "title": "Thunderbird रिलीज़",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "choosing-thunderbird-release-channel",
+      "title": "एक Thunderbird रिलीज़ चैनल कैसे चुनें",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "custom-oauth-advanced-users",
+      "title": "उन्नत उपयोगकर्ताओं के लिए कस्टम OAuth",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "custom-oauth-end-users",
+      "title": "अंतिम उपयोगकर्ताओं के लिए कस्टम OAuth",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "account-hub-thunderbird-desktop",
+      "title": "Thunderbird डेस्कटॉप के लिए अकाउंट हब",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "thunderbird-desktop-and-thundermail",
+      "title": "डेस्कटॉप के लिए Thunderbird और Thundermail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Thunderbird रिलीज़ नोट्स - नया क्या है और ज्ञात समस्याएँ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "what-mozilla-maintenance-service",
+      "title": "Mozilla Maintenance Service क्या है?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "installing-thunderbird-linux",
+      "title": "Linux पर Thunderbird इंस्टॉल करें",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "microsoft-oauth-authentication-and-thunderbird-202",
+      "title": "2026 में Microsoft OAuth प्रमाणीकरण और Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "tb-oauth",
+      "title": "Thunderbird के लिए OAuth2",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "close-tray-starting-154",
+      "title": "154 से ट्रे में बंद करें",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "channel-choices-thunderbird-snap-and-flatpak",
+      "title": "Thunderbird Snap और Flatpak के लिए चैनल के विकल्प",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hi-IN"
+    }
+  ]
+}

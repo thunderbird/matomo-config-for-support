@@ -1,0 +1,34 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,Ngjeshja e dosjeve,https://support.mozilla.org/sq/kb/compacting-folders,sq,5,3,5,yes
+2,Filelink për Bashkëngjitje të Mëdha,https://support.mozilla.org/sq/kb/filelink-large-attachments,sq,4,4,4,yes
+3,Hapat e Parë me Thunderbird Pro,https://support.mozilla.org/sq/kb/getting-started-thunderbird-pro,sq,4,4,4,yes
+4,Instaloni Thunderbird në Linux,https://support.mozilla.org/sq/kb/installing-thunderbird-linux,sq,4,1,4,yes
+5,Bllokimi i një dërguesi,https://support.mozilla.org/sq/kb/blocking-sender,sq,2,1,2,yes
+6,Si të zgjidhni një kanal hedhjeje në qarkullim të Thunderbird-it,https://support.mozilla.org/sq/kb/choosing-thunderbird-release-channel,sq,2,2,2,yes
+7,Formësim Dorazi Llogarish,https://support.mozilla.org/sq/kb/manual-account-configuration,sq,2,2,2,yes
+8,Mbroni fjalëkalimet tuaja në Thunderbird me një Fjalëkalim Parësor,https://support.mozilla.org/sq/kb/protect-your-thunderbird-passwords-primary-password,sq,2,1,2,yes
+9,Thunderbird dhe protokollet e Microsoft-it (Exchange dhe Graph),https://support.mozilla.org/sq/kb/thunderbird-and-exchange,sq,2,2,2,yes
+10,Importoni rregullime dhe të dhëna në Thunderbird for Android,https://support.mozilla.org/sq/kb/thunderbird-android-import,sq,2,2,2,yes
+11,Njësoni llogaritë tuaja të email-it POP me një kuti postare globale,https://support.mozilla.org/sq/kb/unify-your-pop-email-accounts-global-inbox,sq,2,2,2,yes
+12,Ngjeshja e dosjeve - Ndërlikime të mundshme,https://support.mozilla.org/sq/kb/compacting-folders-potential-complications,sq,1,1,1,yes
+13,Përpunues Formësimesh,https://support.mozilla.org/sq/kb/config-editor,sq,1,1,1,yes
+14,Si të krijoni dhe të përdorni lista postimesh në Thunderbird,https://support.mozilla.org/sq/kb/how-create-and-use-mailing-lists-thunderbird,sq,1,1,1,yes
+15,Shpërfillje rrjedhash,https://support.mozilla.org/sq/kb/ignore-threads,sq,1,1,1,yes
+16,Adresë e Re Email,https://support.mozilla.org/sq/kb/new-email-address,sq,1,1,1,yes
+17,E re në Thunderbird Desktop,https://support.mozilla.org/sq/kb/new-thunderbird-desktop,sq,1,1,1,yes
+18,OAuth e personalizuar për Thunderbird,https://support.mozilla.org/sq/kb/tb-custom-oauth,sq,1,1,1,yes
+19,"Thunderbird dhe email-i Microsoft (Office365, Hotmail, outlook.com, etj.)",https://support.mozilla.org/sq/kb/thunderbird-and-hotmail,sq,1,1,1,yes
+20,"Mirëfilltësim OAuth2 për Yahoo, AOL dhe ATT",https://support.mozilla.org/sq/kb/thunderbird-and-yahoo,sq,1,1,1,yes
+21,Thunderbird Beta,https://support.mozilla.org/sq/kb/thunderbird-beta,sq,1,1,1,yes
+22,Thunderbird-i i Përditshëm,https://support.mozilla.org/sq/kb/thunderbird-daily,sq,1,1,1,yes
+23,Thunderbird Release,https://support.mozilla.org/sq/kb/thunderbird-release,sq,1,1,1,yes
+24,Shënime hedhjesh në qarkullim të Thunderbird-it - Ç’ka të re dhe probleme të ditura,https://support.mozilla.org/sq/kb/thunderbird-release-notes-whats-new-and-known-issu,sq,1,1,1,yes
+25,Qendra e Llogarive për Thunderbird në Desktop,https://support.mozilla.org/sq/kb/account-hub-thunderbird-desktop,sq,0,0,0,no
+26,OAuth vetjak për përdorues të përparuar,https://support.mozilla.org/sq/kb/custom-oauth-advanced-users,sq,0,0,0,no
+27,OAuth vetjak për përdorues të thjeshtë,https://support.mozilla.org/sq/kb/custom-oauth-end-users,sq,0,0,0,no
+28,Gjeni ç’version të Thunderbird-it po përdorni,https://support.mozilla.org/sq/kb/find-what-version-thunderbird-you-are-using,sq,0,0,0,no
+29,Si të krijoj një pamje ekrani të problemit tim?,https://support.mozilla.org/sq/kb/how-do-i-create-screenshot-my-problem,sq,0,0,0,no
+30,"Migrimi nga Microsoft EWS në Graph, tetor 2026",https://support.mozilla.org/sq/kb/microsoft-ews-graph-migration,sq,0,0,0,no
+31,Njoftime brenda aplikacionit,https://support.mozilla.org/sq/kb/notifications-thunderbird,sq,0,0,0,no
+32,Thunderbird për Desktop dhe Thundermail,https://support.mozilla.org/sq/kb/thunderbird-desktop-and-thundermail,sq,0,0,0,no
+33,Çfarë është Shërbimi Mozilla i Mirëmbajtjes?,https://support.mozilla.org/sq/kb/what-mozilla-maintenance-service,sq,0,0,0,no

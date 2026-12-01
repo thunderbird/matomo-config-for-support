@@ -1,0 +1,722 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "fi",
+  "count": 89,
+  "articles": [
+    {
+      "slug": "miten-ongelmasta-otetaan-kuvakaappaus",
+      "title": "Miten ongelmasta otetaan kuvakaappaus?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "thunderbirdin-asentaminen-windowsissa",
+      "title": "Thunderbirdin asentaminen Windowsissa",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "sahkopostitilin-asetusten-maarittaminen-kasin",
+      "title": "Sähköpostitilin asetusten määrittäminen käsin",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "thunderbirdin-usein-kysytyt-kysymykset",
+      "title": "Thunderbirdin usein kysytyt kysymykset",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "thunderbirdin-nappainkomennot",
+      "title": "Thunderbirdin näppäinkomennot",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "tee-thunderbirdista-sahkopostien-oletusohjelma",
+      "title": "Tee Thunderbirdistä sähköpostien oletusohjelma",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "viestien-arkistointi",
+      "title": "Viestien arkistointi",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "thunderbirdin-valikoiden-ja-tyokalupalkkien-naytta",
+      "title": "Thunderbirdin valikoiden ja työkalupalkkien näyttäminen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "thunderbirdin-tietojen-siirtaminen-toiseen-koneeseen",
+      "title": "Thunderbirdin tietojen siirtäminen toiseen tietokoneeseen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "filelink-palvelu-suurille-liitetiedostoille",
+      "title": "Filelink-palvelu suurille liitetiedostoille",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "imap-synkronointi",
+      "title": "IMAP-synkronointi",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "viestiluettelon-sarakkeet",
+      "title": "Viestiluettelon sarakkeet",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "thunderbirdin-mozilla-kaatumisilmoitus",
+      "title": "Thunderbirdin Mozilla-kaatumisilmoitus",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "lightningin-asetusten-maaritteleminen",
+      "title": "Lightningin asetusten määritteleminen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "viestin-vastaanottajan-lisaaminen",
+      "title": "Viestin vastaanottajan lisääminen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "allekirjoitukset",
+      "title": "Allekirjoitukset",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "usein-kysytyt-kysymykset-lisaosista-laajennuksista",
+      "title": "Usein kysytyt kysymykset lisäosista ja laajennuksista",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "thunderbirdin-profiilit",
+      "title": "Thunderbirdin profiilit",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "viestiketjun-ohittaminen",
+      "title": "Viestiketjun ohittaminen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "thunderbird-ja-gmail",
+      "title": "Thunderbird ja Gmail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "thunderbirdin-paivittaminen",
+      "title": "Thunderbirdin päivittäminen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "lahettajan-estaminen",
+      "title": "Lähettäjän estäminen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "viestien-poistaminen-ei-onnistu",
+      "title": "Viestien poistaminen ei onnistu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "viestien-lahettaminen-ei-onnistu",
+      "title": "Viestien lähettäminen ei onnistu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "poissaolovastaus",
+      "title": "Poissaolovastaus",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "lightning-ja-google-kalenteri",
+      "title": "Lightning ja Google Kalenteri",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "mika-winmaildat-liitetiedosto",
+      "title": "Mikä on winmail.dat liitetiedosto?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "thunderbird-ja-hotmail",
+      "title": "Thunderbird ja Hotmail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "viestien-vastaanottaminen-tai-lahetys-ei-onnistu",
+      "title": "Viestien vastaanottaminen tai lähetys ei onnistu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "viestien-jarjesteleminen-viestisuodattimilla",
+      "title": "Viestien järjesteleminen viestisuodattimilla",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "thunderbirdiin-vaihtaminen",
+      "title": "Thunderbirdiin vaihtaminen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "viestien-etasisalto",
+      "title": "Viestien etäsisältö",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "thunderbirdin-paasalasana",
+      "title": "Thunderbirdin pääsalasana",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "thunderbird-ja-roskaposti",
+      "title": "Thunderbird ja roskaposti",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "useampien-profiilien-kaytto-thunderbirdissa",
+      "title": "Useampien profiilien käyttö Thunderbirdissa",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "viestien-digitaalinen-allekirjoittaminen-ja-salaus",
+      "title": "Viestien digitaalinen allekirjoittaminen ja salaus",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "thunderbird-hakutietokannan-uudelleenmuodostaminen",
+      "title": "Thunderbirdin hakutietokannan uudelleenmuodostaminen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "thunderbirdin-vikasietotila",
+      "title": "Thunderbirdin vikasietotila",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "thunderbirdin-asentaminen-linuxille",
+      "title": "Thunderbirdin asentaminen Linuxille",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "viestien-linkit-eivat-toimi",
+      "title": "Viestien linkit eivät toimi",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "kansioiden-tiivistaminen",
+      "title": "Kansioiden tiivistäminen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "thunderbirdin-aloitussivun-muuttaminen",
+      "title": "Thunderbirdin aloitussivun muuttaminen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "pop-tilin-vaihtaminen-imap-tiliksi",
+      "title": "POP-tilin vaihtaminen IMAP-tiliksi",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "suurien-liitetiedostojen-lahettaminen",
+      "title": "Suurien liitetiedostojen lähettäminen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "tyokalupalkkien-muokkaaminen",
+      "title": "Työkalupalkkien muokkaaminen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "pikaviestiminen-ja-chat",
+      "title": "Pikaviestiminen ja chat",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "asetusten-muokkain",
+      "title": "Asetusten muokkain",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "uusi-sahkopostiosoite",
+      "title": "Uusi sähköpostiosoite",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "thunderbirdin-asentaminen-maciin",
+      "title": "Thunderbirdin asentaminen Maciin",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "imap-tilin-vaihtaminen-pop-tiliksi",
+      "title": "IMAP-tilin vaihtaminen POP-tiliksi",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "hakujen-nappainkomennot-thunderbirdissa",
+      "title": "Hakujen näppäinkomennot Thunderbirdissä",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "kalenterin-vieminen-ja-jakaminen",
+      "title": "Kalenterin vieminen ja jakaminen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "lightningin-kayttoliittyma",
+      "title": "Lightningin käyttöliittymä",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "thunderbird-yhdistaa-internetiin-itsekseen",
+      "title": "Thunderbird yhdistää internetiin itsekseen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "thunderbirdin-automaattinen-paivitys-epaonnistui",
+      "title": "Thunderbirdin automaattinen päivitys epäonnistui",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "toistuvan-tapahtuman-luominen",
+      "title": "Toistuvan tapahtuman luominen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "tapahtuman-paivamaaran-tai-ajan-muuttaminen",
+      "title": "Tapahtuman päivämäärän tai ajan muuttaminen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "tapahtumien-kanssa-tyoskenteleminen",
+      "title": "Tapahtumien kanssa työskenteleminen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "thunderbirdin-huijaustentunnistus",
+      "title": "Thunderbirdin huijaustentunnistus",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "uuden-viestin-aanimerkin-muuttaminen",
+      "title": "Uuden viestin äänimerkin muuttaminen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "avoin-haku",
+      "title": "Avoin haku",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "yleishaku",
+      "title": "Yleishaku",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "liitetiedostojen-kayttaminen",
+      "title": "Liitetiedostojen käyttäminen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "osanottajien-kutsuminen-tapahtumaan",
+      "title": "Osanottajien kutsuminen tapahtumaan",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "kalenterin-ominaisuuksien-muuttaminen",
+      "title": "Kalenterin ominaisuuksien muuttaminen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "virtuaalisen-kayntikortin-kayttaminen",
+      "title": "Virtuaalisen käyntikortin käyttäminen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "pikasuodatuspalkki",
+      "title": "Pikasuodatuspalkki",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "kansiopaneelin-nakyman-muuttaminen",
+      "title": "Kansiopaneelin näkymän muuttaminen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "viestien-lahettaminen-ja-vastaanottaminen",
+      "title": "Viestien lähettäminen ja vastaanottaminen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "juhlapyhakalenterin-lisaaminen",
+      "title": "Juhlapyhäkalenterin lisääminen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "uuden-tapahtuman-tai-tehtavan-luominen",
+      "title": "Uuden tapahtuman tai tehtävän luominen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "kasitesanasto-ja-tilityypit",
+      "title": "Käsitesanasto ja tilityypit",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "oikoluvun-kayttaminen-kielisanastojen-asentaminen",
+      "title": "Oikoluvun käyttäminen ja kielisanastojen asentaminen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "thunderbirdin-asennuksen-poistaminen",
+      "title": "Thunderbirdin asennuksen poistaminen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "thunderbird-ja-yahoo",
+      "title": "Thunderbird ja Yahoo!",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "thunderbird-kaatui",
+      "title": "Thunderbird kaatui",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "vaihtoehtoisten-kayttajatietojen-kayttaminen",
+      "title": "Vaihtoehtoisten käyttäjätietojen käyttäminen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "syotteiden-ja-blogien-tilaaminen",
+      "title": "Syötteiden ja blogien tilaaminen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "keskusteluryhmatilin-luominen",
+      "title": "Keskusteluryhmätilin luominen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "lisaa-hakukone-avoimeen-hakuun",
+      "title": "Lisää hakukone avoimeen hakuun",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "postituslistojen-luominen-kayttaminen-thunderbirdissa",
+      "title": "Postituslistojen luominen ja käyttäminen Thunderbirdissä",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "maildirin-kaytto-thunderbirdissa",
+      "title": "Maildirin käyttö Thunderbirdissä",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "mozilla-tukihuijaukset-valta-niita-ja-raportoi-ne",
+      "title": "Mozilla-tukihuijaukset - vältä niitä ja raportoi ne",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "thunderbird-ei-enaa-tue-laitteistoasi",
+      "title": "Thunderbird ei enää tue laitteistoasi",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "salasanojen-hallinta-muista-poista-tai-muuta",
+      "title": "Salasanojen hallinta - muista, poista tai muuta Thunderbirdin tallentamia salasanoja",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "thunderbirdin-lisaosia-laajennuksia-tai-teemoja-ei",
+      "title": "Thunderbirdin lisäosia (laajennuksia tai teemoja) ei pysty asentamaan",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Uutta Thunderbirdin työpöytäversiossa",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "Sovelluksen sisäiset ilmoitukset",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "Mukautettu OAuth Thunderbirdille",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fi"
+    }
+  ]
+}

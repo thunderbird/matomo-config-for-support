@@ -1,0 +1,154 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "hsb",
+  "count": 18,
+  "articles": [
+    {
+      "slug": "filelink-za-wulke-datajowe-priweski",
+      "title": "Filelink za wulke datajowe přiwěški",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hsb"
+    },
+    {
+      "slug": "thunderbird-aktualizowac",
+      "title": "Thunderbird na najnowšu wersiju aktualizować",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hsb"
+    },
+    {
+      "slug": "sto-je-wothladowanska-sluzba-mozilla",
+      "title": "Što je wothladowanska słužba (Maintenance Service) Mozilla?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hsb"
+    },
+    {
+      "slug": "kak-mozece-druhu-rec-w-slowniku-w-thunderbird-inst",
+      "title": "Kak móžeće druhu rěč w słowniku w Thunderbird instalować a wužiwać",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hsb"
+    },
+    {
+      "slug": "daty-thunderbird-na-nowy-licak-prepolozic",
+      "title": "Daty Thunderbird na nowy ličak přepołožić",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hsb"
+    },
+    {
+      "slug": "menije-symbolowu-lajstu-thunderbird-pokazac",
+      "title": "Menije a symbolowu lajstu Thunderbird pokazać",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hsb"
+    },
+    {
+      "slug": "profile-hdze-thunderbird-wase-powesce-druhe-wuziwa",
+      "title": "Profile - hdźe Thunderbird waše powěsće a druhe wužiwarske daty składuje",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hsb"
+    },
+    {
+      "slug": "tastowe-skrotsenki-caste-prikazy-thunderbird-spesn",
+      "title": "Tastowe skrótšenki - časte přikazy Thunderbird spěšnje wuwjesć",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hsb"
+    },
+    {
+      "slug": "thunderbird-gmail",
+      "title": "Thunderbird a Gmail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hsb"
+    },
+    {
+      "slug": "manuelna-kontowa-konfiguracija",
+      "title": "Manuelna kontowa konfiguracija",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hsb"
+    },
+    {
+      "slug": "rozdzel-mjez-imap-pop3",
+      "title": "Rozdźěl mjez IMAP a POP3",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hsb"
+    },
+    {
+      "slug": "imap-synchronizacija",
+      "title": "IMAP-synchronizacija",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hsb"
+    },
+    {
+      "slug": "protyku-swjatkow-pridac",
+      "title": "Protyku swjatkow přidać",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hsb"
+    },
+    {
+      "slug": "thunderbird-na-windows-instalowac",
+      "title": "Thunderbird na Windows instalować",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hsb"
+    },
+    {
+      "slug": "prěnje-kroki-hłowne-wokno-thunderbird",
+      "title": "Prěnje kroki z hłownym woknom Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hsb"
+    },
+    {
+      "slug": "thunderbird-linux-instalować",
+      "title": "Thunderbird na Linux instalować",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hsb"
+    },
+    {
+      "slug": "thunderbird-mac-instalować",
+      "title": "Thunderbird na Mac instalować",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hsb"
+    },
+    {
+      "slug": "thunderbird-eksportować",
+      "title": "Waš profil Thunderbird eksportować",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "hsb"
+    }
+  ]
+}

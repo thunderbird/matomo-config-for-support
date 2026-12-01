@@ -1,0 +1,168 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,Introdução à janela principal do Thunderbird (Supernova e mais recentes),https://support.mozilla.org/pt-BR/kb/getting-started-thunderbird-main-window-supernova,pt-BR,4,4,4,yes
+2,Primeiros passos com o Thunderbird Pro,https://support.mozilla.org/pt-BR/kb/getting-started-thunderbird-pro,pt-BR,1,1,1,yes
+3,Instruções para obter um certificado S/MIME pessoal criando uma CSR,https://support.mozilla.org/pt-BR/kb/instructions-smime-certificate-using-csr,pt-BR,1,1,1,yes
+4,Central de Contas do Thunderbird para computador,https://support.mozilla.org/pt-BR/kb/account-hub-thunderbird-desktop,pt-BR,0,0,0,no
+5,Adicionar mecanismos de pesquisa ao Open Search,https://support.mozilla.org/pt-BR/kb/adicionar-mecanismos-de-pesquisa-ao-open-search,pt-BR,0,0,0,no
+6,Adicione uma agenda de feriados,https://support.mozilla.org/pt-BR/kb/adicione-uma-agenda-de-feriados,pt-BR,0,0,0,no
+7,Alterando a data ou a hora de um evento,https://support.mozilla.org/pt-BR/kb/alterando-data-ou-hora-de-um-evento,pt-BR,0,0,0,no
+8,Alterando de IMAP para POP,https://support.mozilla.org/pt-BR/kb/alterando-de-imap-para-pop,pt-BR,0,0,0,no
+9,Altere as preferências da agenda,https://support.mozilla.org/pt-BR/kb/altere-preferencias-da-agenda,pt-BR,0,0,0,no
+10,Alterne o modo de exibição do painel de pastas,https://support.mozilla.org/pt-BR/kb/alterne-o-modo-de-exibicao-do-painel-de-pastas,pt-BR,0,0,0,no
+11,"Painel de Aparência - Configurações de layout, lista de mensagens, visualização em cartões, visualização em tabela, ordenação e agrupamento por tópicos",https://support.mozilla.org/pt-BR/kb/appearance-panel-layout-message-list-card-view-tab,pt-BR,0,0,0,no
+12,Assinaturas,https://support.mozilla.org/pt-BR/kb/assinaturas,pt-BR,0,0,0,no
+13,Atalhos de teclado do Thunderbird,https://support.mozilla.org/pt-BR/kb/atalhos-de-teclado-do-thunderbird,pt-BR,0,0,0,no
+14,Atalhos de teclado para buscas,https://support.mozilla.org/pt-BR/kb/atalhos-de-teclado-para-buscas,pt-BR,0,0,0,no
+15,A atualização do Thunderbird falhou,https://support.mozilla.org/pt-BR/kb/atualizacao-do-thunderbird-falhou,pt-BR,0,0,0,no
+16,Atualizando de uma versão mais antiga do Thunderbird,https://support.mozilla.org/pt-BR/kb/atualizando-versao-mais-antiga-thunderbird,pt-BR,0,0,0,no
+17,Atualize o Thunderbird,https://support.mozilla.org/pt-BR/kb/atualize-o-thunderbird,pt-BR,0,0,0,no
+18,Autenticação OAuth da Microsoft e Thunderbird em 2023,https://support.mozilla.org/pt-BR/kb/autenticacao-oauth-microsoft-e-thunderbird-2023,pt-BR,0,0,0,no
+19,Barra de ferramentas da filtragem rápida,https://support.mozilla.org/pt-BR/kb/barra-ferramentas-filtragem-rapida,pt-BR,0,0,0,no
+20,Como bloquear um remetente,https://support.mozilla.org/pt-BR/kb/bloqueando-um-remetente,pt-BR,0,0,0,no
+21,Opções de canal para Thunderbird Snap e Flatpak,https://support.mozilla.org/pt-BR/kb/channel-choices-thunderbird-snap-and-flatpak,pt-BR,0,0,0,no
+22,Fechar para a bandeja a partir da 154,https://support.mozilla.org/pt-BR/kb/close-tray-starting-154,pt-BR,0,0,0,no
+23,Colunas da lista de mensagens,https://support.mozilla.org/pt-BR/kb/colunas-da-lista-de-mensagens,pt-BR,0,0,0,no
+24,Começando com a janela principal do Thunderbird,https://support.mozilla.org/pt-BR/kb/comecando-a-janela-principal-do-thunderbird,pt-BR,0,0,0,no
+25,Como assinar feeds de notícias e blogs,https://support.mozilla.org/pt-BR/kb/como-assinar-feeds-de-noticias-e-blogs,pt-BR,0,0,0,no
+26,Como criar e usar listas de e-mail no Thunderbird,https://support.mozilla.org/pt-BR/kb/como-criar-e-usar-listas-de-e-mail-no-thunderbird,pt-BR,0,0,0,no
+27,Como criar uma captura de tela do meu problema?,https://support.mozilla.org/pt-BR/kb/como-criar-uma-captura-de-tela-do-meu-problema,pt-BR,0,0,0,no
+28,Como escolher um canal de lançamento do Thunderbird,https://support.mozilla.org/pt-BR/kb/como-escolher-canal-lancamento-thunderbird,pt-BR,0,0,0,no
+29,Como instalar e usar um dicionário de outro idioma no Thunderbird,https://support.mozilla.org/pt-BR/kb/como-instalar-usar-dicionario-outro-idioma-thunderbird,pt-BR,0,0,0,no
+30,Como mover dados do Thunderbird para outro computador,https://support.mozilla.org/pt-BR/kb/como-mover-dados-thunderbird-para-outro-computador,pt-BR,0,0,0,no
+31,Como mudar o layout do Thunderbird,https://support.mozilla.org/pt-BR/kb/como-mudar-layout-thunderbird,pt-BR,0,0,0,no
+32,Como personalizar as barras de ferramentas,https://support.mozilla.org/pt-BR/kb/como-personalizar-barras-de-ferramentas,pt-BR,0,0,0,no
+33,Como personalizar o som de notificação de um novo e-mail,https://support.mozilla.org/pt-BR/kb/como-personalizar-o-som-de-notificacao-de-um-novo-,pt-BR,0,0,0,no
+34,Como posso enviar um anexo grande?,https://support.mozilla.org/pt-BR/kb/como-posso-enviar-um-anexo-grande,pt-BR,0,0,0,no
+35,Como posso obter a última versão do Thunderbird no Windows XP ou Vista?,https://support.mozilla.org/pt-BR/kb/como-posso-obter-ultima-versao-do-thunderbird-no-w,pt-BR,0,0,0,no
+36,Como usar anexos,https://support.mozilla.org/pt-BR/kb/como-usar-anexos,pt-BR,0,0,0,no
+37,Como usar um cartão virtual (vCard),https://support.mozilla.org/pt-BR/kb/como-usar-um-cartao-virtual-vcard,pt-BR,0,0,0,no
+38,Compactação de pastas,https://support.mozilla.org/pt-BR/kb/compactando-pastas,pt-BR,0,0,0,no
+39,Compactação de pastas - Possíveis complicações,https://support.mozilla.org/pt-BR/kb/compactando-pastas-complicacoes-potenciais,pt-BR,0,0,0,no
+40,complementos artigos de decorações ltda,https://support.mozilla.org/pt-BR/kb/complementos decorações,pt-BR,0,0,0,no
+41,Configuração manual de conta,https://support.mozilla.org/pt-BR/kb/configuracao-manual-de-conta,pt-BR,0,0,0,no
+42,"Painel de segurança - Spam, scam, antivírus, e configurações de senha no Thunderbird",https://support.mozilla.org/pt-BR/kb/configuracoes-do-painel-de-seguranca-em-thunderbird,pt-BR,0,0,0,no
+43,Configure o Lightning,https://support.mozilla.org/pt-BR/kb/configure-o-lightning,pt-BR,0,0,0,no
+44,Conteúdo remoto nas mensagens,https://support.mozilla.org/pt-BR/kb/conteudo-remoto-nas-mensagens,pt-BR,0,0,0,no
+45,Convide outras pessoas para eventos,https://support.mozilla.org/pt-BR/kb/convide-outras-pessoas-para-eventos,pt-BR,0,0,0,no
+46,Criando um evento recorrente,https://support.mozilla.org/pt-BR/kb/criando-um-evento-recorrente,pt-BR,0,0,0,no
+47,Criando uma conta de Newsgroup,https://support.mozilla.org/pt-BR/kb/criando-uma-conta-de-newsgroup,pt-BR,0,0,0,no
+48,Crie novas agendas,https://support.mozilla.org/pt-BR/kb/crie-novas-agendas,pt-BR,0,0,0,no
+49,Crie um novo evento ou tarefa,https://support.mozilla.org/pt-BR/kb/crie-um-novo-evento-ou-tarefa,pt-BR,0,0,0,no
+50,Criptografando e assinando digitalmente mensagens,https://support.mozilla.org/pt-BR/kb/criptografando-e-assinando-digitalmente-mensagens,pt-BR,0,0,0,no
+51,OAuth personalizado para usuários avançados,https://support.mozilla.org/pt-BR/kb/custom-oauth-advanced-users,pt-BR,0,0,0,no
+52,OAuth personalizado para usuários finais,https://support.mozilla.org/pt-BR/kb/custom-oauth-end-users,pt-BR,0,0,0,no
+53,Descubra qual versão do Thunderbird você está usando,https://support.mozilla.org/pt-BR/kb/descubra-qual-versao-do-thunderbird-voce-esta-usan,pt-BR,0,0,0,no
+54,Desinstale o Thunderbird do seu computador,https://support.mozilla.org/pt-BR/kb/desinstale-o-thunderbird-do-seu-computador,pt-BR,0,0,0,no
+55,Detecção de Scam do Thunderbird,https://support.mozilla.org/pt-BR/kb/deteccao-de-scam-do-thunderbird,pt-BR,0,0,0,no
+56,Diferença entre IMAP e POP3,https://support.mozilla.org/pt-BR/kb/diferenca-entre-imap-e-pop3,pt-BR,0,0,0,no
+57,Editor de configuração,https://support.mozilla.org/pt-BR/kb/editor-de-configuracao,pt-BR,0,0,0,no
+58,Endereçamento de email,https://support.mozilla.org/pt-BR/kb/enderecando-um-email,pt-BR,0,0,0,no
+59,Envie e receba mensagens no Thunderbird,https://support.mozilla.org/pt-BR/kb/envie-e-receba-mensagens-no-thunderbird,pt-BR,0,0,0,no
+60,Etiquetas de mensagem - Categorize o seu e-mail no Thunderbird,https://support.mozilla.org/pt-BR/kb/etiquetas-de-mensagem,pt-BR,0,0,0,no
+61,Evite e denuncie golpes de suporte técnico da Mozilla,https://support.mozilla.org/pt-BR/kb/evite-denuncie-golpes-suporte-tecnico-mozilla,pt-BR,0,0,0,no
+62,Como exportar seu perfil do Thunderbird,https://support.mozilla.org/pt-BR/kb/exportar-perfil-thunderbird,pt-BR,0,0,0,no
+63,Exporte e compartilhe uma agenda,https://support.mozilla.org/pt-BR/kb/exporte-e-compartilhe-uma-agenda,pt-BR,0,0,0,no
+64,Extensões do Thunderbird - perguntas frequentes,https://support.mozilla.org/pt-BR/kb/extensoes-do-thunderbird-perguntas-frequentes,pt-BR,0,0,0,no
+65,Perguntas frequentes sobre a transição de IMAP para POP,https://support.mozilla.org/pt-BR/kb/faq-transicao-imap-pop,pt-BR,0,0,0,no
+66,Filelink para anexos grandes,https://support.mozilla.org/pt-BR/kb/filelink-para-anexos-grandes,pt-BR,0,0,0,no
+67,Fim do suporte do Thunderbird para XP e Vista,https://support.mozilla.org/pt-BR/kb/fim-do-suporte-do-thunderbird-para-xp-e-vista,pt-BR,0,0,0,no
+68,Fontes conhecidas para baixar o software de e-mail Thunderbird,https://support.mozilla.org/pt-BR/kb/fontes-bem-conhecidas-para-baixar-thunderbird,pt-BR,0,0,0,no
+69,Gerenciador de perfis - Crie e remova perfis no Thunderbird,https://support.mozilla.org/pt-BR/kb/gerenciador-perfis-crie-remova-perfils-thunderbird,pt-BR,0,0,0,no
+70,Primeiros passos com o Thunderbird,https://support.mozilla.org/pt-BR/kb/getting-started-thunderbird,pt-BR,0,0,0,no
+71,Glossário de termos e tipos de contas,https://support.mozilla.org/pt-BR/kb/glossario-termos-tipos-contas,pt-BR,0,0,0,no
+72,Ignorando tópicos,https://support.mozilla.org/pt-BR/kb/ignorando-topicos,pt-BR,0,0,0,no
+73,Como instalar o Thunderbird no Linux,https://support.mozilla.org/pt-BR/kb/instalando-o-thunderbird-no-linux,pt-BR,0,0,0,no
+74,Instalando uma extensão no Thunderbird,https://support.mozilla.org/pt-BR/kb/instalando-uma-extensao-no-thunderbird,pt-BR,0,0,0,no
+75,Instale o Thunderbird no Mac,https://support.mozilla.org/pt-BR/kb/instale-o-thunderbird-no-mac,pt-BR,0,0,0,no
+76,Instale o Thunderbird no windows,https://support.mozilla.org/pt-BR/kb/instale-o-thunderbird-no-windows,pt-BR,0,0,0,no
+77,Instale temas para mudar o visual do Thunderbird,https://support.mozilla.org/pt-BR/kb/instale-temas-para-mudar-o-visual-do-thunderbird,pt-BR,0,0,0,no
+78,Interface do usuário do Lightning,https://support.mozilla.org/pt-BR/kb/interface-do-usuario-do-lightning,pt-BR,0,0,0,no
+79,Introdução à criptografia de ponta a ponta no Thunderbird,https://support.mozilla.org/pt-BR/kb/introducao-criptografia-ponta-a-ponta-thunderbird,pt-BR,0,0,0,no
+80,Maildir no Thunderbird,https://support.mozilla.org/pt-BR/kb/maildir-thunderbird,pt-BR,0,0,0,no
+81,Gerenciando atualizações do Thunderbird,https://support.mozilla.org/pt-BR/kb/managing-thunderbird-updates,pt-BR,0,0,0,no
+82,"Gerenciador de senhas - Memorizar, excluir e alterar senhas no Thunderbird",https://support.mozilla.org/pt-BR/kb/memorizar-excluir-alterar-senhas-thunderbird,pt-BR,0,0,0,no
+83,Mensagens arquivadas,https://support.mozilla.org/pt-BR/kb/mensagens-arquivadas,pt-BR,0,0,0,no
+84,Mensagens instantâneas e bate-papo,https://support.mozilla.org/pt-BR/kb/mensagens-instantaneas-e-bate-papo,pt-BR,0,0,0,no
+85,Mensagens de pedidos de permissão de extensões do Thunderbird,https://support.mozilla.org/pt-BR/kb/mensagens-pedidos-permissao-extensoes-thunderbird,pt-BR,0,0,0,no
+86,Migração do Microsoft EWS para o Graph em outubro de 2026,https://support.mozilla.org/pt-BR/kb/microsoft-ews-graph-migration,pt-BR,0,0,0,no
+87,Migre de uma conta POP para IMAP,https://support.mozilla.org/pt-BR/kb/migre-de-uma-conta-pop-para-imap,pt-BR,0,0,0,no
+88,Modo de solução de problemas do Thunderbird,https://support.mozilla.org/pt-BR/kb/modo-solucao-problemas-thunderbird,pt-BR,0,0,0,no
+89,Mudando para o Thunderbird,https://support.mozilla.org/pt-BR/kb/mudando-para-o-thunderbird,pt-BR,0,0,0,no
+90,Não consegui desinstalar uma extensão ou tema,https://support.mozilla.org/pt-BR/kb/nao-consegui-desinstalar-uma-extensao-ou-tema,pt-BR,0,0,0,no
+91,Não consigo excluir mensagens,https://support.mozilla.org/pt-BR/kb/nao-consigo-excluir-mensagens,pt-BR,0,0,0,no
+92,Não consigo receber mensagens,https://support.mozilla.org/pt-BR/kb/nao-consigo-receber-mensagens,pt-BR,0,0,0,no
+93,Não consigo usar um perfil ao abrir uma versão antiga do Thunderbird,https://support.mozilla.org/pt-BR/kb/nao-consigo-usar-uma-versao-antiga-no-perfil,pt-BR,0,0,0,no
+94,Não é possível enviar mensagens,https://support.mozilla.org/pt-BR/kb/nao-e-possivel-enviar-mensagens,pt-BR,0,0,0,no
+95,Novas notificações de e-mail no Thunderbird,https://support.mozilla.org/pt-BR/kb/new-email-notifications-thunderbird,pt-BR,0,0,0,no
+96,Novidades no Thunderbird Desktop,https://support.mozilla.org/pt-BR/kb/new-thunderbird-desktop,pt-BR,0,0,0,no
+97,Os nomes são mostrados mas os endereços de email não,https://support.mozilla.org/pt-BR/kb/nomes-sao-mostrados-mas-os-enderecos-de-email-nao,pt-BR,0,0,0,no
+98,Notificações no aplicativo,https://support.mozilla.org/pt-BR/kb/notifications-thunderbird,pt-BR,0,0,0,no
+99,Novidades no Thunderbird 102,https://support.mozilla.org/pt-BR/kb/novidades-thunderbird-102,pt-BR,0,0,0,no
+100,Novidades no Thunderbird 115 Supernova,https://support.mozilla.org/pt-BR/kb/novidades-thunderbird-115-supernova,pt-BR,0,0,0,no
+101,Novo Endereço de Email,https://support.mozilla.org/pt-BR/kb/novo-endereco-de-email,pt-BR,0,0,0,no
+102,O que é o anexo winmail.dat,https://support.mozilla.org/pt-BR/kb/o-que-e-o-anexo-winmaildat,pt-BR,0,0,0,no
+103,O que é o Serviço de Manutenção Mozilla,https://support.mozilla.org/pt-BR/kb/o-que-e-o-servico-de-manutencao-mozilla,pt-BR,0,0,0,no
+104,O Thunderbird faz conexões não solicitadas,https://support.mozilla.org/pt-BR/kb/o-thunderbird-faz-conexoes-nao-solicitadas,pt-BR,0,0,0,no
+105,Opções de configuração de contas,https://support.mozilla.org/pt-BR/kb/opcoes-de-configuracao-de-contas,pt-BR,0,0,0,no
+106,Opções de configuração para anexos,https://support.mozilla.org/pt-BR/kb/opcoes-de-configuracao-para-anexos,pt-BR,0,0,0,no
+107,Opções de configuração para Identidade,https://support.mozilla.org/pt-BR/kb/opcoes-de-configuracao-para-identidade,pt-BR,0,0,0,no
+108,Organize suas mensagens usando filtros,https://support.mozilla.org/pt-BR/kb/organize-suas-mensagens-usando-filtros,pt-BR,0,0,0,no
+109,Os links nas mensagens não funcionam,https://support.mozilla.org/pt-BR/kb/os-links-nas-mensagens-nao-funcionam,pt-BR,0,0,0,no
+110,"Painel Avançado - Sistema, rede, atualizações e outras configurações avançadas no Thunderbird",https://support.mozilla.org/pt-BR/kb/painel-de-configuracoes-avancadas-no-thunderbird,pt-BR,0,0,0,no
+111,Painel de privacidade - Configurações de conteúdo remoto e cookies no Thunderbird,https://support.mozilla.org/pt-BR/kb/painel-privacidade-configuracoes-thunderbird,pt-BR,0,0,0,no
+112,Perfil dedicado por instalação do Thunderbird,https://support.mozilla.org/pt-BR/kb/perfil-dedicado-por-instalacao-do-thunderbird,pt-BR,0,0,0,no
+113,Perfis - Onde o Thunderbird armazena as suas mensagens e outros dados de usuário,https://support.mozilla.org/pt-BR/kb/perfis-onde-thunderbird-armazena-dados-usuario,pt-BR,0,0,0,no
+114,Perguntas frequentes do Thunderbird,https://support.mozilla.org/pt-BR/kb/perguntas-frequentes-do-thunderbird,pt-BR,0,0,0,no
+115,Como personalizar formatos de data e hora no Thunderbird,https://support.mozilla.org/pt-BR/kb/personalizar-formatos-data-hora-thunderbird,pt-BR,0,0,0,no
+116,Personalize a página inicial,https://support.mozilla.org/pt-BR/kb/personalize-pagina-inicial,pt-BR,0,0,0,no
+117,Pesquisa aberta,https://support.mozilla.org/pt-BR/kb/pesquisa-aberta,pt-BR,0,0,0,no
+118,Pesquisa global,https://support.mozilla.org/pt-BR/kb/pesquisa-global,pt-BR,0,0,0,no
+119,Problemas ao instalar complementos (extensões ou temas) no Thunderbird,https://support.mozilla.org/pt-BR/kb/problemas-ao-instalar-complementos-no-thunderbird,pt-BR,0,0,0,no
+120,Problemas de atualização da agenda no Thunderbird,https://support.mozilla.org/pt-BR/kb/problemas-de-atualizacao-da-agenda-no-thunderbird,pt-BR,0,0,0,no
+121,Análise de perfil de desempenho do Thunderbird,https://support.mozilla.org/pt-BR/kb/profiling-thunderbird-performance,pt-BR,0,0,0,no
+122,Reconstrua o banco de dados global,https://support.mozilla.org/pt-BR/kb/reconstrua-o-banco-de-dados-global,pt-BR,0,0,0,no
+123,Recursos de acessibilidade no Thunderbird,https://support.mozilla.org/pt-BR/kb/recursos-acessibilidade-thunderbird,pt-BR,0,0,0,no
+124,Relatório de travamento do Thunderbird,https://support.mozilla.org/pt-BR/kb/relatorio-de-travamento-do-thunderbird,pt-BR,0,0,0,no
+125,Resposta de férias,https://support.mozilla.org/pt-BR/kb/resposta-de-ferias,pt-BR,0,0,0,no
+126,Proteja suas senhas no Thunderbird com uma senha principal,https://support.mozilla.org/pt-BR/kb/senha-mestra,pt-BR,0,0,0,no
+127,O termo 'senha principal' substituiu 'senha mestra' no Thunderbird,https://support.mozilla.org/pt-BR/kb/senha-principal-substituindo-mestra-thunderbird,pt-BR,0,0,0,no
+128,Seu hardware não é mais suportado pelo Thunderbird,https://support.mozilla.org/pt-BR/kb/seu-hardware-nao-e-mais-suportado-pelo-thunderbird,pt-BR,0,0,0,no
+129,Sincronização IMAP,https://support.mozilla.org/pt-BR/kb/sincronizacao-IMAP,pt-BR,0,0,0,no
+130,Spam e mensagens indesejadas no Thunderbird,https://support.mozilla.org/pt-BR/kb/spam-e-mensagens-indesejadas-no-thunderbird,pt-BR,0,0,0,no
+131,"Suporte ao Thunderbird é descontinuado para Mac OS X 10.6, 10.7 e 10.8",https://support.mozilla.org/pt-BR/kb/suporte-thunderbird-macosx,pt-BR,0,0,0,no
+132,OAuth personalizado para o Thunderbird,https://support.mozilla.org/pt-BR/kb/tb-custom-oauth,pt-BR,0,0,0,no
+133,OAuth2 para o Thunderbird,https://support.mozilla.org/pt-BR/kb/tb-oauth,pt-BR,0,0,0,no
+134,Telemetria Thunderbird,https://support.mozilla.org/pt-BR/kb/telemetria-thunderbird,pt-BR,0,0,0,no
+135,"Agrupar tópicos de mensagens no Thunderbird, mantenha mensagens agrupadas por conversas",https://support.mozilla.org/pt-BR/kb/threading-de-mensagens-no-thunderbird-mantenha-men,pt-BR,0,0,0,no
+136,Perguntas frequentes sobre o Thunderbird 115 Supernova,https://support.mozilla.org/pt-BR/kb/thunderbird-115-supernova-faq,pt-BR,0,0,0,no
+137,Perguntas frequentes do Thunderbird 128 Nebula,https://support.mozilla.org/pt-BR/kb/thunderbird-128-nebula-faq,pt-BR,0,0,0,no
+138,Thunderbird 78 - Perguntas frequentes,https://support.mozilla.org/pt-BR/kb/thunderbird-78-faq,pt-BR,0,0,0,no
+139,Configure sua conta de e-mail para usar criptografia de ponta a ponta,https://support.mozilla.org/pt-BR/kb/thunderbird-ajuda-configurar-conta-e2ee,pt-BR,0,0,0,no
+140,Pré-requisito para enviar uma mensagem de e-mail criptografada,https://support.mozilla.org/pt-BR/kb/thunderbird-ajuda-nao-pode-criptografar,pt-BR,0,0,0,no
+141,Thunderbird e OpenPGP Alias Keys,https://support.mozilla.org/pt-BR/kb/thunderbird-ajuda-openpgp-alias,pt-BR,0,0,0,no
+142,Thunderbird e Exchange,https://support.mozilla.org/pt-BR/kb/thunderbird-and-exchange,pt-BR,0,0,0,no
+143,Importe configurações e dados para o Thunderbird para Android,https://support.mozilla.org/pt-BR/kb/thunderbird-android-import,pt-BR,0,0,0,no
+144,Thunderbird Beta,https://support.mozilla.org/pt-BR/kb/thunderbird-beta,pt-BR,0,0,0,no
+145,Thunderbird Diário,https://support.mozilla.org/pt-BR/kb/thunderbird-daily,pt-BR,0,0,0,no
+146,Thunderbird para desktop e Thundermail,https://support.mozilla.org/pt-BR/kb/thunderbird-desktop-and-thundermail,pt-BR,0,0,0,no
+147,Thunderbird e AT&T,https://support.mozilla.org/pt-BR/kb/thunderbird-e-att,pt-BR,0,0,0,no
+148,Thunderbird e Comcast,https://support.mozilla.org/pt-BR/kb/thunderbird-e-comcast,pt-BR,0,0,0,no
+149,Thunderbird e Gmail,https://support.mozilla.org/pt-BR/kb/thunderbird-e-gmail,pt-BR,0,0,0,no
+150,Thunderbird e Hotmail,https://support.mozilla.org/pt-BR/kb/thunderbird-e-hotmail,pt-BR,0,0,0,no
+151,Thunderbird e Logjam,https://support.mozilla.org/pt-BR/kb/thunderbird-e-logjam,pt-BR,0,0,0,no
+152,Thunderbird e Sympatico,https://support.mozilla.org/pt-BR/kb/thunderbird-e-sympatico,pt-BR,0,0,0,no
+153,Thunderbird e Yahoo,https://support.mozilla.org/pt-BR/kb/thunderbird-e-yahoo,pt-BR,0,0,0,no
+154,Thunderbird ESR,https://support.mozilla.org/pt-BR/kb/thunderbird-esr,pt-BR,0,0,0,no
+155,Notas de lançamento do Thunderbird - Quais são os problemas novos e conhecidos,https://support.mozilla.org/pt-BR/kb/thunderbird-notas-lancamento-quais-novidades-e-problemas-conhecidos,pt-BR,0,0,0,no
+156,Thunderbird Release,https://support.mozilla.org/pt-BR/kb/thunderbird-release,pt-BR,0,0,0,no
+157,Corrigir o Thunderbird que não abre no macOS devido ao Rosetta,https://support.mozilla.org/pt-BR/kb/thunderbird-rosetta-macos,pt-BR,0,0,0,no
+158,Torne o Thunderbird o cliente de e-mail padrão,https://support.mozilla.org/pt-BR/kb/torne-o-thunderbird-o-cliente-de-e-mail-padrao,pt-BR,0,0,0,no
+159,Trabalhando com eventos,https://support.mozilla.org/pt-BR/kb/trabalhando-com-eventos,pt-BR,0,0,0,no
+160,Travamentos no Thunderbird,https://support.mozilla.org/pt-BR/kb/travamentos-no-thunderbird,pt-BR,0,0,0,no
+161,Unifique suas contas de e-mail POP com uma caixa de entrada global,https://support.mozilla.org/pt-BR/kb/unifique-sua-pop-contas-de-e-mail-caixa-de-entrada-global,pt-BR,0,0,0,no
+162,Usando identidades,https://support.mozilla.org/pt-BR/kb/usando-identidades,pt-BR,0,0,0,no
+163,Usando o Lightning com a Agenda do Google,https://support.mozilla.org/pt-BR/kb/usando-lightning-agenda-google,pt-BR,0,0,0,no
+164,Usando pesquisas salvas,https://support.mozilla.org/pt-BR/kb/usando-pesquisas-salvas,pt-BR,0,0,0,no
+165,Como usar vários perfis no Thunderbird,https://support.mozilla.org/pt-BR/kb/usando-varios-perfis,pt-BR,0,0,0,no
+166,userChrome.css e .js e userContent não são mais suportados,https://support.mozilla.org/pt-BR/kb/userchromecss-js-usercontent-nao-suportado,pt-BR,0,0,0,no
+167,Visualize os menus e a barra de ferramentas do Thunderbird,https://support.mozilla.org/pt-BR/kb/visualize-menus-barra-de-ferramentas-thunderbird,pt-BR,0,0,0,no

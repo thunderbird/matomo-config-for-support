@@ -1,0 +1,174 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,Aktualizace Thunderbirdu,https://support.mozilla.org/cs/kb/aktualizace-thunderbirdu,cs,133,133,158,yes
+2,Nemohu odeslat e-mail,https://support.mozilla.org/cs/kb/nemohu-odeslat-e-mail,cs,128,128,142,yes
+3,Ruční konfigurace poštovního účtu,https://support.mozilla.org/cs/kb/rucni-konfigurace-postovniho-uctu,cs,98,98,111,yes
+4,Konfigurační možnosti pro přílohy,https://support.mozilla.org/cs/kb/konfiguracni-moznosti-pro-prilohy,cs,28,28,40,yes
+5,Klávesové zkratky pro vyhledávání,https://support.mozilla.org/cs/kb/klavesove-zkratky-pro-vyhledávání,cs,25,25,29,yes
+6,Vlastní OAuth pro Thunderbird,https://support.mozilla.org/cs/kb/tb-custom-oauth,cs,23,23,25,yes
+7,Často kladené dotazy k Thunderbirdu,https://support.mozilla.org/cs/kb/casto-kladene-dotazy-k-thunderbirdu,cs,20,20,22,yes
+8,Začněte s Thunderbirdem,https://support.mozilla.org/cs/kb/getting-started-thunderbird,cs,5,5,5,yes
+9,Zavření do oznamovací oblasti od verze 154,https://support.mozilla.org/cs/kb/close-tray-starting-154,cs,3,3,4,yes
+10,Upozornění na nové e-maily v Thunderbird,https://support.mozilla.org/cs/kb/new-email-notifications-thunderbird,cs,2,2,2,yes
+11,Vlastní OAuth pro pokročilé uživatele,https://support.mozilla.org/cs/kb/custom-oauth-advanced-users,cs,1,1,1,yes
+12,Začínáme s Thunderbird Pro,https://support.mozilla.org/cs/kb/getting-started-thunderbird-pro,cs,1,1,1,yes
+13,Centrum účtů Thunderbirdu pro počítače,https://support.mozilla.org/cs/kb/account-hub-thunderbird-desktop,cs,0,0,0,no
+14,Aktualizace ze starší verze Thunderbirdu,https://support.mozilla.org/cs/kb/aktualizace-ze-starsi-verze-thunderbirdu,cs,0,0,0,no
+15,Archivace zpráv,https://support.mozilla.org/cs/kb/archivace-zprav,cs,0,0,0,no
+16,Autentizace OAuth od Microsoftu a Thunderbird v roce 2024,https://support.mozilla.org/cs/kb/autentizace-oauth-spolecnosti-microsoft-thunderbir,cs,0,0,0,no
+17,Automatická odpověď v nepřítomnosti,https://support.mozilla.org/cs/kb/automaticka-odpoved-v-nepritomnosti,cs,0,0,0,no
+18,Blokování odesílatele,https://support.mozilla.org/cs/kb/blokovani-odesilatele,cs,0,0,0,no
+19,Časté dotazy k doplňkům Thunderbirdu,https://support.mozilla.org/cs/kb/caste-dotazy-k-doplnkum-thunderbirdu,cs,0,0,0,no
+20,Co je Mozilla Maintenance Service?,https://support.mozilla.org/cs/kb/co-je-mozilla-maintenance-service,cs,0,0,0,no
+21,Co je příloha winmail.dat?,https://support.mozilla.org/cs/kb/co-je-priloha-winmaildat,cs,0,0,0,no
+22,Vlastní OAuth pro koncové uživatele,https://support.mozilla.org/cs/kb/custom-oauth-end-users,cs,0,0,0,no
+23,Detekce podvodných emailů v Thunderbirdu,https://support.mozilla.org/cs/kb/detekce-podvodnych-emailu-v-thunderbirdu,cs,0,0,0,no
+24,Editor předvoleb Thunderbirdu,https://support.mozilla.org/cs/kb/editor-predvoleb-thunderbirdu,cs,0,0,0,no
+25,Export profilu Thunderbirdu,https://support.mozilla.org/cs/kb/export-profilu-thunderbirdu,cs,0,0,0,no
+26,Export a sdílení kalendáře,https://support.mozilla.org/cs/kb/export-sdileni-kalendare,cs,0,0,0,no
+27,Často kladené dotazy ohledně změny z IMAP na POP,https://support.mozilla.org/cs/kb/faq-ke-zmene-z-imap-na-pop,cs,0,0,0,no
+28,Funkce usnadnění přístupu v Thunderbirdu,https://support.mozilla.org/cs/kb/funkce-usnadneni-pristupu-v-thunderbirdu,cs,0,0,0,no
+29,Globální vyhledávání,https://support.mozilla.org/cs/kb/globalni-vyhledavani,cs,0,0,0,no
+30,Ignorování vláken,https://support.mozilla.org/cs/kb/ignorovani-vlaken,cs,0,0,0,no
+31,Import nastavení a dat do Thunderbirdu,https://support.mozilla.org/cs/kb/import-nastaveni-a-dat-do-thunderbirdu,cs,0,0,0,no
+32,Import nastavení a dat do Thunderbirdu pro Android,https://support.mozilla.org/cs/kb/import-nastaveni-dat-do-thunderbirdu-pro-android,cs,0,0,0,no
+33,Instalace doplňku v Thunderbirdu,https://support.mozilla.org/cs/kb/instalace-doplnku-v-thunderbirdu,cs,0,0,0,no
+34,Instalace motivů vzhledu v Thunderbirdu,https://support.mozilla.org/cs/kb/instalace-motivu-vzhledu-v-thunderbirdu,cs,0,0,0,no
+35,Instalace Thunderbirdu na Macu,https://support.mozilla.org/cs/kb/instalace-thunderbirdu-na-macu,cs,0,0,0,no
+36,Instalace Thunderbirdu v Linuxu,https://support.mozilla.org/cs/kb/instalace-thunderbirdu-v-linuxu,cs,0,0,0,no
+37,Instalace Thunderbirdu ve Windows,https://support.mozilla.org/cs/kb/instalace-thunderbirdu-ve-windows,cs,0,0,0,no
+38,Instant messaging a chat v Thunderbirdu,https://support.mozilla.org/cs/kb/instant-messaging-chat-v-thunderbirdu,cs,0,0,0,no
+39,Jak mohu odeslat objemnou přílohu?,https://support.mozilla.org/cs/kb/jak-mohu-odeslat-objemnou-prilohu,cs,0,0,0,no
+40,Jak nainstalovat a používat další jazykové slovníky v Thunderbirdu,https://support.mozilla.org/cs/kb/jak-nainstalovat-pouzivat-dalsi-jazykove-slovniky-,cs,0,0,0,no
+41,Jak si pořídit osobní certifikát S/MIME vytvořením žádosti CSR,https://support.mozilla.org/cs/kb/jak-poridit-osobni-certifikat-smime-vytvorenim-zadosti-csr,cs,0,0,0,no
+42,Jak používat virtuální vizitky (vCard),https://support.mozilla.org/cs/kb/jak-pouzivat-virtualni-vizitky-vcard,cs,0,0,0,no
+43,Jak pracovat s přílohami,https://support.mozilla.org/cs/kb/jak-pracovat-s-prilohami,cs,0,0,0,no
+44,Jak se přihlásit k odběru kanálů v Thunderbirdu,https://support.mozilla.org/cs/kb/jak-se-prihlasit-k-odberu-kanalu-v-thunderbirdu,cs,0,0,0,no
+45,Jak si přizpůsobit lišty,https://support.mozilla.org/cs/kb/jak-si-prizpusobit-listy,cs,0,0,0,no
+46,Jak si přizpůsobit zvuk nově příchozí pošty,https://support.mozilla.org/cs/kb/jak-si-prizpusobit-zvuk-nove-prichozi-posty,cs,0,0,0,no
+47,Jak užívat uložená hledání,https://support.mozilla.org/cs/kb/jak-uzivat-ulozena-hledani,cs,0,0,0,no
+48,Jak v Thunderbirdu vytvořit a použít skupinu kontaktů,https://support.mozilla.org/cs/kb/jak-v-thunderbirdu-vytvorit-pouzit-skupinu-kontakt,cs,0,0,0,no
+49,Jak vybrat distribuční kanál Thunderbirdu,https://support.mozilla.org/cs/kb/jak-vybrat-distribucni-kanal-thunderbirdu,cs,0,0,0,no
+50,Jak vytvořit snímek obrazovky zachycující problém s aplikací,https://support.mozilla.org/cs/kb/jak-vytvorit-snimek-obrazovky-zachycujici-problem-,cs,0,0,0,no
+51,Jak získám poslední verzi Thunderbirdu ve Windows XP či Vista?,https://support.mozilla.org/cs/kb/jak-ziskam-posledni-verzi-thunderbirdu-ve-windows-,cs,0,0,0,no
+52,Jak změnit rozložení panelů v Thunderbirdu,https://support.mozilla.org/cs/kb/jak-zmenit-rozlozeni-panelu-v-thunderbirdu,cs,0,0,0,no
+53,Jednotná nástrojová lišta,https://support.mozilla.org/cs/kb/jednotna-nastrojova-lista,cs,0,0,0,no
+54,Klávesové zkratky Thunderbirdu,https://support.mozilla.org/cs/kb/klavesove-zkratky-thunderbirdu,cs,0,0,0,no
+55,Klíče OpenPGP mohou být pravé nebo padělané,https://support.mozilla.org/cs/kb/klice-openpgp-mohou-byt-prave-nebo-padelane,cs,0,0,0,no
+56,Lišta rychlého filtru,https://support.mozilla.org/cs/kb/lista-rychleho-filtru,cs,0,0,0,no
+57,Maildir v Thunderbirdu,https://support.mozilla.org/cs/kb/maildir-v-thunderbirdu,cs,0,0,0,no
+58,Migrace z Microsoft EWS na Graph – říjen 2026,https://support.mozilla.org/cs/kb/microsoft-ews-graph-migration,cs,0,0,0,no
+59,Možnosti nastavení pro identity,https://support.mozilla.org/cs/kb/moznosti-nastaveni-pro-identity,cs,0,0,0,no
+60,Možnosti nastavení pro účty,https://support.mozilla.org/cs/kb/moznosti-nastaveni-pro-ucty,cs,0,0,0,no
+61,Nastavení e-mailového účtu pro použití koncového šifrování,https://support.mozilla.org/cs/kb/nastaveni-e-mailoveho-uctu-pro-pouziti-koncoveho-s,cs,0,0,0,no
+62,Nastavení Lightningu,https://support.mozilla.org/cs/kb/nastaveni-lightningu,cs,0,0,0,no
+63,Nastavení předvoleb kalendáře,https://support.mozilla.org/cs/kb/nastaveni-predvoleb-kalendare,cs,0,0,0,no
+64,Nastavení Thunderbirdu – sekce Rozšířené,https://support.mozilla.org/cs/kb/nastaveni-thunderbirdu-sekce-rozsirene,cs,0,0,0,no
+65,Nastavení Thunderbirdu – sekce Soukromí,https://support.mozilla.org/cs/kb/nastaveni-thunderbirdu-sekce-soukromi,cs,0,0,0,no
+66,Nastavení Thunderbirdu – sekce Zabezpečení,https://support.mozilla.org/cs/kb/nastaveni-thunderbirdu-sekce-zabezpeceni,cs,0,0,0,no
+67,Nebezpečné adresáře,https://support.mozilla.org/cs/kb/nebezpecne-adresare,cs,0,0,0,no
+68,Nebezpečné vlastnosti klíčů OpenPGP mohou být ignorovány,https://support.mozilla.org/cs/kb/nebezpecne-vlastnosti-klicu-openpgp-mohou-byt-igno,cs,0,0,0,no
+69,Nelze odinstalovat doplňky (rozšíření nebo motivy vzhledu),https://support.mozilla.org/cs/kb/nelze-odinstalovat-doplnky-rozsireni-nebo-motivy-v,cs,0,0,0,no
+70,Nemohu odstranit zprávy,https://support.mozilla.org/cs/kb/nemohu-odstranit-zpravy,cs,0,0,0,no
+71,Nemohu přijímat zprávy,https://support.mozilla.org/cs/kb/nemohu-prijimat-zpravy,cs,0,0,0,no
+72,Nemohu spustit starší verzi Thunderbirdu s daným profilem,https://support.mozilla.org/cs/kb/nemohu-spustit-starsi-verzi-thunderbirdu-s-danym-p,cs,0,0,0,no
+73,Novinky v Thunderbirdu pro počítače,https://support.mozilla.org/cs/kb/new-thunderbird-desktop,cs,0,0,0,no
+74,Oznámení v aplikaci,https://support.mozilla.org/cs/kb/notifications-thunderbird,cs,0,0,0,no
+75,Nová e-mailová adresa,https://support.mozilla.org/cs/kb/nova-e-mailova-adresa,cs,0,0,0,no
+76,Novinky v Thunderbirdu 102,https://support.mozilla.org/cs/kb/novinky-v-thunderbirdu-102,cs,0,0,0,no
+77,Novinky v Thunderbirdu 128 Nebula,https://support.mozilla.org/cs/kb/novinky-v-thunderbirdu-128-nebula,cs,0,0,0,no
+78,Ochrana uložených hesel v Thunderbirdu pomocí hlavního hesla,https://support.mozilla.org/cs/kb/ochrana-ulozenych-hesel-v-thunderbirdu-pomoci-hlav,cs,0,0,0,no
+79,Odesílání a přijímání zpráv v Thunderbirdu,https://support.mozilla.org/cs/kb/odesilani-prijimani-zprav-v-thunderbirdu,cs,0,0,0,no
+80,Odinstalace Thunderbirdu,https://support.mozilla.org/cs/kb/odinstalace-thunderbirdu,cs,0,0,0,no
+81,Hypertextové odkazy ve zprávách nefungují,https://support.mozilla.org/cs/kb/odkazy-ve-zpravach-nefunguji,cs,0,0,0,no
+82,Odpověď nad nebo pod zprávu,https://support.mozilla.org/cs/kb/odpoved-nad-nebo-pod-zpravu,cs,0,0,0,no
+83,Open Search,https://support.mozilla.org/cs/kb/open-search,cs,0,0,0,no
+84,OpenPGP v Thunderbirdu – praktický návod a často kladené dotazy,https://support.mozilla.org/cs/kb/openpgp-v-thunderbirdu-prakticky-navod-casto-klade,cs,0,0,0,no
+85,Funkce hlášení pádů v Thunderbirdu,https://support.mozilla.org/cs/kb/oznamovatel-padu-aplikaci-mozilla-v-thunderbirdu,cs,0,0,0,no
+86,Podpisy,https://support.mozilla.org/cs/kb/podpisy,cs,0,0,0,no
+87,Podvody s technickou podporou Mozilly – jak nenaletět a jak je nahlásit,https://support.mozilla.org/cs/kb/podvody-s-technickou-podporou-mozilly-jak-nenalete,cs,0,0,0,no
+88,Pomocné identity,https://support.mozilla.org/cs/kb/pomocne-identity,cs,0,0,0,no
+89,Použití několika profilů v Thunderbirdu,https://support.mozilla.org/cs/kb/pouziti-nekolika-profilu-v-thunderbirdu,cs,0,0,0,no
+90,Používání Thunderbirdu s kalendářem Google,https://support.mozilla.org/cs/kb/pouzivani-thunderbirdu-s-google-kalendarem,cs,0,0,0,no
+91,Poznámky k vydání Thunderbirdu – co je nového a známé problémy,https://support.mozilla.org/cs/kb/poznamky-vydani-thunderbirdu-co-je-noveho-zname,cs,0,0,0,no
+92,Pozvání dalších osob na akce,https://support.mozilla.org/cs/kb/pozvani-dalsich-osob-na-akce,cs,0,0,0,no
+93,Práce s událostmi,https://support.mozilla.org/cs/kb/prace-s-udalostmi,cs,0,0,0,no
+94,Přechod na Thunderbird,https://support.mozilla.org/cs/kb/prechod-na-thunderbird,cs,0,0,0,no
+95,Přechod z účtu POP na účet IMAP,https://support.mozilla.org/cs/kb/prechod-z-protokolu-pop-na-imap,cs,0,0,0,no
+96,Předpoklady pro odeslání zašifrované e-mailové zprávy,https://support.mozilla.org/cs/kb/predpoklady-pro-odeslani-zasifrovane-e-mailove-zpr,cs,0,0,0,no
+97,Přesunutí dat Thunderbirdu na nový počítač,https://support.mozilla.org/cs/kb/presunuti-dat-thunderbirdu-na-novy-pocitac,cs,0,0,0,no
+98,Přidání kalendáře státních svátků,https://support.mozilla.org/cs/kb/pridani-kalendare-statnich-svatku,cs,0,0,0,no
+99,Přidání vyhledávače do Open Search,https://support.mozilla.org/cs/kb/pridani-vyhledavace-do-open-search,cs,0,0,0,no
+100,Primary Password is replacing Master Password in Thunderbird,https://support.mozilla.org/cs/kb/primary-password-replacing-master-password-thunder,cs,0,0,0,no
+101,Připojení objemných příloh ke zprávě skrze úložiště,https://support.mozilla.org/cs/kb/pripojeni-objemnych-priloh-ke-zprave-skrze-ulozist,cs,0,0,0,no
+102,Přizpůsobená instalace Thunderbirdu ve Windows,https://support.mozilla.org/cs/kb/prizpusobena-instalace-thunderbirdu-ve-windows,cs,0,0,0,no
+103,Přizpůsobení formátu data a času v Thunderbirdu,https://support.mozilla.org/cs/kb/prizpusobeni-formatu-data-casu-v-thunderbirdu,cs,0,0,0,no
+104,Problémy s kalendářem Thunderbirdu spojené s aktualizací,https://support.mozilla.org/cs/kb/problemy-s-kalendarem-thunderbirdu-spojene-s-aktua,cs,0,0,0,no
+105,Profily Thunderbirdu,https://support.mozilla.org/cs/kb/profily-thunderbirdu,cs,0,0,0,no
+106,Provedení údržby složek,https://support.mozilla.org/cs/kb/provedeni-udrzby-slozek,cs,0,0,0,no
+107,Provedení údržby složek – možné komplikace,https://support.mozilla.org/cs/kb/provedeni-udrzby-slozek-mozne-komplikace,cs,0,0,0,no
+108,Režim řešení potíží v Thunderbirdu,https://support.mozilla.org/cs/kb/rezim-reseni-potizi-v-thunderbirdu,cs,0,0,0,no
+109,Rozdíl mezi protokoly IMAP a POP3,https://support.mozilla.org/cs/kb/rozdil-mezi-protokoly-imap-pop3,cs,0,0,0,no
+110,Samostatné profily pro jednotlivé instalace Thunderbirdu,https://support.mozilla.org/cs/kb/samostatne-profily-pro-jednotlive-instalace-thunde,cs,0,0,0,no
+111,Sdružení zpráv do vláken – mějte zprávy seskupené podle konverzací,https://support.mozilla.org/cs/kb/sdruzeni-zprav-do-vlaken-mejte-zpravy-seskupene-po,cs,0,0,0,no
+112,Selhání aktualizace Thunderbirdu,https://support.mozilla.org/cs/kb/selhani-aktualizace-thunderbirdu,cs,0,0,0,no
+113,Seznámení s hlavním oknem Thunderbirdu (Supernova a novější verze),https://support.mozilla.org/cs/kb/seznameni-hlavnim-oknem-thunderbirdu-supernova,cs,0,0,0,no
+114,Seznámení s hlavním oknem Thunderbirdu,https://support.mozilla.org/cs/kb/seznameni-s-hlavnim-oknem-thunderbirdu,cs,0,0,0,no
+115,Šifrování a digitální podepisování zpráv,https://support.mozilla.org/cs/kb/sifrovani-digitalni-podepisovani-zprav,cs,0,0,0,no
+116,Sjednocení účtů POP pomocí globální doručené pošty,https://support.mozilla.org/cs/kb/sjednoceni-uctu-pop-pomoci-globalni-dorucene-posty,cs,0,0,0,no
+117,Sloupce v seznamu zpráv,https://support.mozilla.org/cs/kb/sloupce-v-seznamu-zprav,cs,0,0,0,no
+118,Slovníček pojmů,https://support.mozilla.org/cs/kb/slovnicek-pojmu,cs,0,0,0,no
+119,Správa aktualizací Thunderbirdu,https://support.mozilla.org/cs/kb/sprava-aktualizaci-thunderbirdu,cs,0,0,0,no
+120,Správa profilů v Thunderbirdu,https://support.mozilla.org/cs/kb/sprava-profilu-v-thunderbirdu,cs,0,0,0,no
+121,"Správce hesel – zapamatování, mazání či změna hesel v Thunderbirdu",https://support.mozilla.org/cs/kb/spravce-hesel-zapamatovani-mazani-ci-zmena-thunder,cs,0,0,0,no
+122,Štítky zpráv – třídění zpráv v Thunderbirdu,https://support.mozilla.org/cs/kb/stitky-zprav-trideni-zprav-v-thunderbirdu,cs,0,0,0,no
+123,Synchronizace přes protokol IMAP,https://support.mozilla.org/cs/kb/synchronizace-pres-protokol-imap,cs,0,0,0,no
+124,Tabulky – strukturování zpráv pomocí řádků a sloupců,https://support.mozilla.org/cs/kb/tabulky-strukturovani-zprav-pomoci-radku-sloupcu,cs,0,0,0,no
+125,OAuth2 pro Thunderbird,https://support.mozilla.org/cs/kb/tb-oauth,cs,0,0,0,no
+126,Telemetrie v Thunderbirdu,https://support.mozilla.org/cs/kb/telemetrie-v-thunderbirdu,cs,0,0,0,no
+127,Thunderbird 78 – často kladené dotazy,https://support.mozilla.org/cs/kb/thunderbird-78-casto-kladene-dotazy,cs,0,0,0,no
+128,Thunderbird a Exchange,https://support.mozilla.org/cs/kb/thunderbird-a-exchange,cs,0,0,0,no
+129,Thunderbird a alias klíče OpenPGP,https://support.mozilla.org/cs/kb/thunderbird-alias-klice-openpgp,cs,0,0,0,no
+130,Thunderbird Beta,https://support.mozilla.org/cs/kb/thunderbird-beta,cs,0,0,0,no
+131,Thunderbird a Comcast,https://support.mozilla.org/cs/kb/thunderbird-comcast,cs,0,0,0,no
+132,Thunderbird Daily,https://support.mozilla.org/cs/kb/thunderbird-daily,cs,0,0,0,no
+133,Thunderbird pro počítač a Thundermail,https://support.mozilla.org/cs/kb/thunderbird-desktop-and-thundermail,cs,0,0,0,no
+134,Thunderbird ESR,https://support.mozilla.org/cs/kb/thunderbird-esr,cs,0,0,0,no
+135,Thunderbird a Hotmail,https://support.mozilla.org/cs/kb/thunderbird-hotmail,cs,0,0,0,no
+136,Thunderbird jako výchozí poštovní klient,https://support.mozilla.org/cs/kb/thunderbird-jako-vychozi-postovni-klient,cs,0,0,0,no
+137,Thunderbird a Logjam,https://support.mozilla.org/cs/kb/thunderbird-logjam,cs,0,0,0,no
+138,Thunderbird a nevyžádaná pošta,https://support.mozilla.org/cs/kb/thunderbird-nevyzadana-posta,cs,0,0,0,no
+139,Thunderbird padá,https://support.mozilla.org/cs/kb/thunderbird-pada,cs,0,0,0,no
+140,Oprava problému se spouštěním Thunderbirdu na macOS kvůli Rosettě,https://support.mozilla.org/cs/kb/thunderbird-rosetta-macos,cs,0,0,0,no
+141,Thunderbird a služba Gmail,https://support.mozilla.org/cs/kb/thunderbird-sluzba-gmail,cs,0,0,0,no
+142,Thunderbird a Sympatico,https://support.mozilla.org/cs/kb/thunderbird-sympatico,cs,0,0,0,no
+143,Thunderbird a AT&T,https://support.mozilla.org/cs/kb/thunderbird-t,cs,0,0,0,no
+144,Thunderbird: ukončení podpory pro systémy Windows XP a Vista,https://support.mozilla.org/cs/kb/thunderbird-ukonceni-podpory-pro-systemy-windows-x,cs,0,0,0,no
+145,Thunderbird vytváří nevyžádaná spojení do Internetu,https://support.mozilla.org/cs/kb/thunderbird-vytvari-nevyzadana-spojeni-do-internet,cs,0,0,0,no
+146,Thunderbird a Yahoo,https://support.mozilla.org/cs/kb/thunderbird-yahoo,cs,0,0,0,no
+147,"Ukončení podpory Thunderbirdu pro systémy OS X 10.6, 10.7 a 10.8",https://support.mozilla.org/cs/kb/ukonceni-podpory-thunderbirdu-pro-systemy-os-x-106,cs,0,0,0,no
+148,Uspořádání zpráv pomocí filtrů,https://support.mozilla.org/cs/kb/usporadani-zprav-pomoci-filtru,cs,0,0,0,no
+149,Úvod do koncového šifrování v Thunderbirdu,https://support.mozilla.org/cs/kb/uvod-do-koncoveho-sifrovani-v-thunderbirdu,cs,0,0,0,no
+150,Uživatelské rozhraní Lightningu,https://support.mozilla.org/cs/kb/uzivatelske-rozhrani-lightningu,cs,0,0,0,no
+151,"V hlavičce zpráv se zobrazují jména, ale ne e-mailové adresy",https://support.mozilla.org/cs/kb/v-hlavicce-zprav-se-zobrazuji-jmena-ale-ne-e-mailo,cs,0,0,0,no
+152,V Thunderbirdu nelze nainstalovat doplněk (rozšíření nebo motiv vzhledu),https://support.mozilla.org/cs/kb/v-thunderbirdu-nelze-nainstalovat-doplnek-rozsiren,cs,0,0,0,no
+153,Váš hardware již není Thunderbirdem podporován,https://support.mozilla.org/cs/kb/vas-hardware-jiz-neni-thunderbirdem-podporovan,cs,0,0,0,no
+154,Vkládání příjemců do zpráv v Thunderbirdu,https://support.mozilla.org/cs/kb/vkladani-prijemcu-do-zprav-v-thunderbirdu,cs,0,0,0,no
+155,Výběr kanálu Thunderbirdu ve Snapu a Flatpaku,https://support.mozilla.org/cs/kb/vyber-kanalu-thunderbirdu-ve-snapu-flatpaku,cs,0,0,0,no
+156,Standardní verze Thunderbirdu,https://support.mozilla.org/cs/kb/vydani-thunderbirdu,cs,0,0,0,no
+157,Vytváření nových kalendářů,https://support.mozilla.org/cs/kb/vytvareni-novych-kalendaru,cs,0,0,0,no
+158,Vytváření účtu pro diskusní skupiny,https://support.mozilla.org/cs/kb/vytvareni-uctu-pro-diskusni-skupiny,cs,0,0,0,no
+159,Vytvoření nové události nebo úkolu,https://support.mozilla.org/cs/kb/vytvoreni-nove-udalosti-nebo-ukolu,cs,0,0,0,no
+160,Vytvoření opakující se události,https://support.mozilla.org/cs/kb/vytvoreni-opakujici-se-udalosti,cs,0,0,0,no
+161,Vytvoření profilu výkonu Thunderbirdu,https://support.mozilla.org/cs/kb/vytvoreni-profilu-vykonu-thunderbirdu,cs,0,0,0,no
+162,Vzdálený obsah ve zprávách,https://support.mozilla.org/cs/kb/vzdaleny-obsah-ve-zpravach,cs,0,0,0,no
+163,"Panel Vzhled – nastavení rozvržení, seznamu zpráv, zobrazení karet, zobrazení tabulky, řazení a vlákna",https://support.mozilla.org/cs/kb/vzhled-panel-rozvržení-zpráv-seznam-karta-zobrazení-karta,cs,0,0,0,no
+164,Zakázání nebo změna úvodní stránky Thunderbirdu,https://support.mozilla.org/cs/kb/zakazani-nebo-zmena-uvodni-stranky-thunderbirdu,cs,0,0,0,no
+165,Zapnutí e-mailových pozvání pro servery CalDAV,https://support.mozilla.org/cs/kb/zapnuti-e-mailovych-pozvani-pro-servery-caldav,cs,0,0,0,no
+166,"Zjištění, jakou verzi Thunderbirdu používáte",https://support.mozilla.org/cs/kb/zjisteni-jakou-verzi-thunderbirdu-pouzivate,cs,0,0,0,no
+167,Změna data nebo čas události,https://support.mozilla.org/cs/kb/zmena-data-nebo-cas-udalosti,cs,0,0,0,no
+168,Změna účtu z IMAP na POP,https://support.mozilla.org/cs/kb/zmena-uctu-z-imap-na-pop,cs,0,0,0,no
+169,Změna zobrazení obsahu panelu složek,https://support.mozilla.org/cs/kb/zmena-zobrazeni-obsahu-panelu-slozek,cs,0,0,0,no
+170,Známé zdroje pro stažení e-mailového softwaru Thunderbird,https://support.mozilla.org/cs/kb/zname-zdroje-pro-stazeni-e-mailoveho-softwaru-thunderbird,cs,0,0,0,no
+171,Znovuvytvoření globální databáze,https://support.mozilla.org/cs/kb/znovuvytvoreni-globalni-databaze,cs,0,0,0,no
+172,Zobrazení nabídek a nástrojové lišty v Thunderbirdu,https://support.mozilla.org/cs/kb/zobrazeni-nabidek-nastrojove-listy-v-thunderbirdu,cs,0,0,0,no
+173,Zprávy s žádostí o oprávnění pro rozšíření Thunderbirdu,https://support.mozilla.org/cs/kb/zpravy-s-zadosti-o-opravneni-pro-rozsireni-thunder,cs,0,0,0,no

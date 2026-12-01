@@ -1,0 +1,74 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "km",
+  "count": 8,
+  "articles": [
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird និងអ៊ីមែលរបស់ Microsoft (Office365, Hotmail, outlook.com ជាដើម)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "km"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "ការកំណត់រចនាសម្ព័ន្ធគណនីដោយដៃ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "km"
+    },
+    {
+      "slug": "config-editor",
+      "title": "កម្មវិធីកែសម្រួលការកំណត់រចនាសម្ព័ន្ធ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "km"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "អ្វីដែលថ្មីនៅក្នុង Thunderbird Desktop",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "km"
+    },
+    {
+      "slug": "filelink-large-attachments",
+      "title": "Filelink សម្រាប់ឯកសារភ្ជាប់ធំៗ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "km"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "អាសយដ្ឋានអ៊ីមែលថ្មី",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "km"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "ការជូនដំណឹងក្នុងកម្មវិធី",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "km"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "ការមិនអើពើនឹងខ្សែស្រឡាយមតិ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "km"
+    }
+  ]
+}

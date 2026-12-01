@@ -1,0 +1,610 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "ko",
+  "count": 75,
+  "articles": [
+    {
+      "slug": "what-mozilla-maintenance-service",
+      "title": "Mozilla Maintenance Service 프로그램 소개",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "how-do-i-create-screenshot-my-problem",
+      "title": "지원 포럼 문의 용 스크린샷 생성 방법",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "thunderbird-faq",
+      "title": "Thunderbird FAQ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "keyboard-shortcuts",
+      "title": "키보드 단축키 TB",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "add-search-engine-open-search",
+      "title": "Open Search에 검색 사이트 추가하기",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "open-search",
+      "title": "Open Search",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "blocking-sender",
+      "title": "발신자 차단하기",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "archived-messages",
+      "title": "보관된 메시지",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "글타래 무시",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "moving-thunderbird-data-to-a-new-computer",
+      "title": "Thunderbird 데이터를 새로운 컴퓨터로 옮기기",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "filelink-large-attachments",
+      "title": "대용량 파일 링크 첨부하기",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "profiles-tb",
+      "title": "프로파일 관리 방법",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "display-thunderbird-menus-and-toolbar",
+      "title": "Thunderbird 메뉴와 툴바 표시하기",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "새로운 이메일 주소",
+      "title": "새로운 이메일 주소",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "creating-a-new-event-or-task",
+      "title": "새로운 일정 또는 업무 추가하기",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "수동으로 계정 설정하기",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "addressing-email",
+      "title": "이메일 주소 작성하기",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "cannot-receive-messages",
+      "title": "메시지를 받을 수 없습니다",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "사전에서 다른 언어를 설치하고 사용하는 방법",
+      "title": "사전에서 다른 언어를 설치하고 사용하는 방법",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "thunderbird-and-gmail",
+      "title": "Thunderbird와 Gmail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "what-winmaildat-attachment",
+      "title": "WINMAIL.DAT 첨부 파일은 무엇입니까?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "rebuilding-global-database",
+      "title": "전역 데이터베이스 재구축",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "bug1031721",
+      "title": "bug1031721",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "using-lightning-google-calendar",
+      "title": "Google 캘린더에서 Lightning 사용하기",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "cannot-send-messages",
+      "title": "메시지를 보낼 수 없습니다",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "switching-thunderbird",
+      "title": "기본 메일 클라이언트를 Thunderbird로 변경하기",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "installing-thunderbird-linux",
+      "title": "Linux에서 Thunderbird 설치하기",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "vacation-response",
+      "title": "부재중 메시지 답장",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "remote-content-in-messages",
+      "title": "메시지의 외부 콘텐츠",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "organize-your-messages-using-filters",
+      "title": "필터를 사용하여 메시지 정리하기",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "imap-synchronization",
+      "title": "IMAP 동기화",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "changing-calendar-preferences",
+      "title": "캘린더 환경 설정 변경하기",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "updating-thunderbird",
+      "title": "Thunderbird 업데이트하기",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "thunderbird-software-update-failed",
+      "title": "Thunderbird 업데이트 실패하는 경우",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "installing-thunderbird-windows",
+      "title": "windows 에 thunderbird 설치하기",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "protect-your-thunderbird-passwords-master-password",
+      "title": "Thunderbird에서 기본 비밀번호를 통해 비밀번호 보호하기",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "installing-thunderbird-on-mac",
+      "title": "맥에서 Thunderbird 설치하기",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "uninstall-thunderbird",
+      "title": "Thunderbird 제거하기",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "avoid-and-report-mozilla-tech-support-scams",
+      "title": "Mozilla 기술 지원 사기 방지 및 신고하기",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "calendar-updates-issues-thunderbird",
+      "title": "Thunderbird 캘린더 업데이트 이슈",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "creating-new-calendars",
+      "title": "새 캘린더 만들기",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "thunderbird 안전 모드",
+      "title": "Thunderbird 안전 모드",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "thunderbird-and-junk-spam-messages",
+      "title": "Thunderbird로 정크/스팸 메세지 관리",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "위험한 디렉토리-Thunderbird-계정 설정",
+      "title": "위험한 디렉토리",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "microsoft-oauth-authentication-and-thunderbird-202",
+      "title": "2023년의 Thunderbird와 Microsoft OAuth 인증",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "compacting-folders",
+      "title": "폴더 압축하기",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "thunderbird-release",
+      "title": "Thunderbird Release 채널",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "thunderbird-rosetta-macos",
+      "title": "Rosetta로 인해 macOS에서 Thunderbird가 열리지 않는 문제 해결",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "channel-choices-thunderbird-snap-and-flatpak",
+      "title": "Thunderbird Snap 및 Flatpak 채널 선택",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Thunderbird for Android로 설정 및 데이터 가져오기",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "tb-oauth",
+      "title": "Thunderbird용 OAuth2",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Thunderbird 데스크톱의 새로운 기능",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "thunderbird-beta",
+      "title": "Thunderbird Beta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Thunderbird 릴리스 노트 - 새로운 기능 및 알려진 문제",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "thunderbird-desktop-and-thundermail",
+      "title": "Thunderbird 데스크톱용 및 Thundermail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "account-hub-thunderbird-desktop",
+      "title": "Thunderbird 데스크톱용 계정 허브",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "how-create-and-use-mailing-lists-thunderbird",
+      "title": "Thunderbird에서 메일링 리스트를 만들고 사용하는 방법",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "thunderbird-and-exchange",
+      "title": "Thunderbird 및 Microsoft 프로토콜 (Exchange 및 Graph)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "microsoft-ews-graph-migration",
+      "title": "Microsoft EWS to Graph 마이그레이션 2026년 10월",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "unify-your-pop-email-accounts-global-inbox",
+      "title": "전역 받은 편지함으로 POP 이메일 계정 통합하기",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "close-tray-starting-154",
+      "title": "154 버전부터 트레이로 닫기",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird 및 Microsoft 이메일 (Office365, Hotmail, outlook.com 등)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "thunderbird-and-yahoo",
+      "title": "Yahoo, AOL, ATT OAuth2 인증",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "custom-oauth-end-users",
+      "title": "최종 사용자를 위한 사용자 지정 OAuth",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "custom-oauth-advanced-users",
+      "title": "고급 사용자를 위한 사용자 지정 OAuth",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "Thunderbird용 사용자 지정 OAuth",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "new-email-notifications-thunderbird",
+      "title": "Thunderbird의 새 이메일 알림",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "choosing-thunderbird-release-channel",
+      "title": "Thunderbird 릴리스 채널을 선택하는 방법",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "dedicated-profile-thunderbird-installation",
+      "title": "Thunderbird 설치별 전용 프로필",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "thunderbird-daily",
+      "title": "Thunderbird 데일리",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Thunderbird Pro 시작하기",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "find-what-version-thunderbird-you-are-using",
+      "title": "사용 중인 Thunderbird 버전 확인하기",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "config-editor",
+      "title": "설정 편집기",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "compacting-folders-potential-complications",
+      "title": "폴더 압축 - 잠재적인 문제점",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "앱 내 알림",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ko"
+    }
+  ]
+}

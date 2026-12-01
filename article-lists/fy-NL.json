@@ -1,0 +1,242 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "fy-NL",
+  "count": 29,
+  "articles": [
+    {
+      "slug": "config-editor",
+      "title": "Konfiguraasjebewurker",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fy-NL"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Nij yn Thunderbird Desktop",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fy-NL"
+    },
+    {
+      "slug": "filelink-large-attachments",
+      "title": "Filelink foar grutte bylagen",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fy-NL"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "Yn-app-notifikaasjes",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fy-NL"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "Konversaasjes negearje",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fy-NL"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "Oanpaste OAuth foar Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fy-NL"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird en Microsoft-e-mail (Office365, Hotmail, outlook.com, ensfh.)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fy-NL"
+    },
+    {
+      "slug": "thunderbird-and-yahoo",
+      "title": "OAuth2-autentikaasje foar Yahoo, AOL en ATT",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fy-NL"
+    },
+    {
+      "slug": "find-what-version-thunderbird-you-are-using",
+      "title": "Fyn út hokker ferzje fan Thunderbird jo brûke",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fy-NL"
+    },
+    {
+      "slug": "microsoft-ews-graph-migration",
+      "title": "Microsoft EWS nei Graph-migraasje oktober 2026",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fy-NL"
+    },
+    {
+      "slug": "compacting-folders-potential-complications",
+      "title": "Mappen komprimearje - Mooglike komplikaasjes",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fy-NL"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Ynstellingen en gegevens ymportearje yn Thunderbird for Android",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fy-NL"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "Hânmjittige accountkonfiguraasje",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fy-NL"
+    },
+    {
+      "slug": "unify-your-pop-email-accounts-global-inbox",
+      "title": "Kombinerje jo POP-e-mailaccounts yn in globale Postfek YN",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fy-NL"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "Nij e-mailadres",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fy-NL"
+    },
+    {
+      "slug": "thunderbird-and-exchange",
+      "title": "Thunderbird en Microsoft-protokollen (Exchange en Graph)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fy-NL"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Begjinne mei Thunderbird Pro",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fy-NL"
+    },
+    {
+      "slug": "how-create-and-use-mailing-lists-thunderbird",
+      "title": "Hoe’t jo ferstjoerlisten oanmeitsje en brûke kinne yn Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fy-NL"
+    },
+    {
+      "slug": "compacting-folders",
+      "title": "Mappen komprimearje",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fy-NL"
+    },
+    {
+      "slug": "thunderbird-daily",
+      "title": "Thunderbird Daily",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fy-NL"
+    },
+    {
+      "slug": "thunderbird-beta",
+      "title": "Thunderbird Beta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fy-NL"
+    },
+    {
+      "slug": "thunderbird-release",
+      "title": "Thunderbird-útjefte",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fy-NL"
+    },
+    {
+      "slug": "choosing-thunderbird-release-channel",
+      "title": "Hoe kinne jo in Thunderbird-útjeftekanaal selektearje",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fy-NL"
+    },
+    {
+      "slug": "custom-oauth-advanced-users",
+      "title": "Oanpaste OAuth foar avansearre brûkers",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fy-NL"
+    },
+    {
+      "slug": "custom-oauth-end-users",
+      "title": "Oanpaste OAuth foar einbrûkers",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fy-NL"
+    },
+    {
+      "slug": "account-hub-thunderbird-desktop",
+      "title": "Account Hub foar Thunderbird Desktop",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fy-NL"
+    },
+    {
+      "slug": "thunderbird-desktop-and-thundermail",
+      "title": "Thunderbird foar Desktop en Thundermail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fy-NL"
+    },
+    {
+      "slug": "how-do-i-create-screenshot-my-problem",
+      "title": "Hoe meitsje ik in skermôfdruk fan myn probleem?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fy-NL"
+    },
+    {
+      "slug": "blocking-sender",
+      "title": "Ofstjoerder blokkearje",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "fy-NL"
+    }
+  ]
+}

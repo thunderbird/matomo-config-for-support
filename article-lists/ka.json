@@ -1,0 +1,106 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "ka",
+  "count": 12,
+  "articles": [
+    {
+      "slug": "archived-messages",
+      "title": "შეტყობინებების დაარქივება",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ka"
+    },
+    {
+      "slug": "thunderbird-jarti-spam-tserilebi",
+      "title": "Thunderbird და ჯართი / უსარგებლო წერილები",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ka"
+    },
+    {
+      "slug": "airidet-da-mogvakhsenet-Mozilla-tech-mkhardacheris-taghlitobebi",
+      "title": "აირიდეთ თაღლითობები Mozilla-ს ტექნიკური მხარდაჭერის გვერდზე",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ka"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird და Microsoft-ის ელფოსტა (Office365, Hotmail, outlook.com და ა.შ.)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ka"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "ანგარიშის ხელით გამართვა",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ka"
+    },
+    {
+      "slug": "config-editor",
+      "title": "პარამეტრების რედაქტორი",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ka"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "სიახლეები Thunderbird-ის კომპიუტერის ვერსიაში",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ka"
+    },
+    {
+      "slug": "filelink-didi-danartebistvis",
+      "title": "Filelink დიდი ზომის დანართებისთვის",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ka"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "შიდა აპლიკაციის შეტყობინებები",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ka"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "მიმოწერების უგულებელყოფა",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ka"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "ახალი ელფოსტის მისამართი",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ka"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "მორგებული OAuth პროგრამისთვის Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ka"
+    }
+  ]
+}

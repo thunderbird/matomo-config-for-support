@@ -1,0 +1,33 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,Thunderbird издание,https://support.mozilla.org/mk/kb/thunderbird-release,mk,3,3,3,yes
+2,Блокирање на испраќач,https://support.mozilla.org/mk/kb/blocking-sender,mk,2,1,2,yes
+3,Како да изберете канал на изданија за Thunderbird,https://support.mozilla.org/mk/kb/choosing-thunderbird-release-channel,mk,2,2,2,yes
+4,Како да креирате и користите поштенски листи на Thunderbird,https://support.mozilla.org/mk/kb/how-create-and-use-mailing-lists-thunderbird,mk,2,2,2,yes
+5,Рачна конфигурација на сметка,https://support.mozilla.org/mk/kb/manual-account-configuration,mk,2,2,2,yes
+6,Уредувач на конфигурација,https://support.mozilla.org/mk/kb/config-editor,mk,1,1,1,yes
+7,Инсталирајте го Thunderbird на Linux,https://support.mozilla.org/mk/kb/installing-thunderbird-linux,mk,1,0,1,yes
+8,Нова е-поштенска адреса,https://support.mozilla.org/mk/kb/new-email-address,mk,1,1,1,yes
+9,Прилагоден OAuth за Thunderbird,https://support.mozilla.org/mk/kb/tb-custom-oauth,mk,1,1,1,yes
+10,Thunderbird и Microsoft протоколи (Exchange и Graph),https://support.mozilla.org/mk/kb/thunderbird-and-exchange,mk,1,1,1,yes
+11,Thunderbird Бета,https://support.mozilla.org/mk/kb/thunderbird-beta,mk,1,1,1,yes
+12,Обединете ги вашите сметки за е-пошта со POP во едно глобално сандаче,https://support.mozilla.org/mk/kb/unify-your-pop-email-accounts-global-inbox,mk,1,1,1,yes
+13,Центар за сметки за десктоп верзијата на Thunderbird,https://support.mozilla.org/mk/kb/account-hub-thunderbird-desktop,mk,0,0,0,no
+14,Компактирање на папки,https://support.mozilla.org/mk/kb/compacting-folders,mk,0,0,0,no
+15,Набивање на папки - Потенцијални компликации,https://support.mozilla.org/mk/kb/compacting-folders-potential-complications,mk,0,0,0,no
+16,Сопствен OAuth за напредни корисници,https://support.mozilla.org/mk/kb/custom-oauth-advanced-users,mk,0,0,0,no
+17,Приспособен OAuth за крајни корисници,https://support.mozilla.org/mk/kb/custom-oauth-end-users,mk,0,0,0,no
+18,Filelink за големи прилози,https://support.mozilla.org/mk/kb/filelink-large-attachments,mk,0,0,0,no
+19,Пронајдете која верзија на Thunderbird ја користите,https://support.mozilla.org/mk/kb/find-what-version-thunderbird-you-are-using,mk,0,0,0,no
+20,Започнување со Thunderbird Pro,https://support.mozilla.org/mk/kb/getting-started-thunderbird-pro,mk,0,0,0,no
+21,Како да направам слика од екранот за мојот проблем?,https://support.mozilla.org/mk/kb/how-do-i-create-screenshot-my-problem,mk,0,0,0,no
+22,Миграција на Microsoft EWS во Graph октомври 2026,https://support.mozilla.org/mk/kb/microsoft-ews-graph-migration,mk,0,0,0,no
+23,Ново во Thunderbird за десктоп,https://support.mozilla.org/mk/kb/new-thunderbird-desktop,mk,0,0,0,no
+24,Известувања во апликацијата,https://support.mozilla.org/mk/kb/notifications-thunderbird,mk,0,0,0,no
+25,Заштитете ги вашите лозинки во Thunderbird со главна лозинка,https://support.mozilla.org/mk/kb/protect-your-thunderbird-passwords-primary-password,mk,0,0,0,no
+26,"Thunderbird и е-пошта од Microsoft (Office365, Hotmail, outlook.com итн.)",https://support.mozilla.org/mk/kb/thunderbird-and-hotmail,mk,0,0,0,no
+27,"OAuth2 автентикација за Yahoo, AOL и ATT",https://support.mozilla.org/mk/kb/thunderbird-and-yahoo,mk,0,0,0,no
+28,Увоз на поставки и податоци во Thunderbird for Android,https://support.mozilla.org/mk/kb/thunderbird-android-import,mk,0,0,0,no
+29,Thunderbird Daily,https://support.mozilla.org/mk/kb/thunderbird-daily,mk,0,0,0,no
+30,Thunderbird за компјутер и Thundermail,https://support.mozilla.org/mk/kb/thunderbird-desktop-and-thundermail,mk,0,0,0,no
+31,Белешки за изданието на Thunderbird - Што има ново и познати проблеми,https://support.mozilla.org/mk/kb/thunderbird-release-notes-whats-new-and-known-issu,mk,0,0,0,no
+32,Што е Mozilla Maintenance Service?,https://support.mozilla.org/mk/kb/what-mozilla-maintenance-service,mk,0,0,0,no

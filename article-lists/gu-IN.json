@@ -1,0 +1,274 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "gu-IN",
+  "count": 33,
+  "articles": [
+    {
+      "slug": "વિન્ડોઝ-થન્ડરબર્ડ-સ્થાપિત",
+      "title": "વિન્ડોઝ પર થન્ડરબર્ડ સ્થાપિત",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "config-editor",
+      "title": "રૂપરેખા સંપાદક",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Thunderbird ડેસ્કટોપમાં નવું",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "filelink-large-attachments",
+      "title": "મોટા જોડાણો માટે Filelink",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "થ્રેડોને અવગણી રહ્યા છીએ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "ઍપમાં સૂચનાઓ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "Thunderbird માટે કસ્ટમ OAuth",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird અને માઈક્રોસોફ્ટ ઈમેલ (Office365, Hotmail, outlook.com, વગેરે)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "thunderbird-and-yahoo",
+      "title": "Yahoo, AOL અને ATT માટે OAuth2 પ્રમાણીકરણ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "find-what-version-thunderbird-you-are-using",
+      "title": "તમે Thunderbird નું કયું સંસ્કરણ વાપરી રહ્યા છો તે શોધો",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "microsoft-ews-graph-migration",
+      "title": "Microsoft EWS થી Graph માઇગ્રેશન ઓક્ટોબર 2026",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "compacting-folders-potential-complications",
+      "title": "ફોલ્ડર્સ કોમ્પેક્ટ કરવા - સંભવિત ગૂંચવણો",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Thunderbird for Android માં સેટિંગ્સ અને ડેટા આયાત કરો",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "મેન્યુઅલ એકાઉન્ટ કન્ફિગરેશન",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "unify-your-pop-email-accounts-global-inbox",
+      "title": "વૈશ્વિક ઇનબોક્સ સાથે તમારા POP ઇમેઇલ ખાતાઓને એકીકૃત કરો",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "thunderbird-and-exchange",
+      "title": "Thunderbird અને Microsoft પ્રોટોકોલ્સ (Exchange અને Graph)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "નવું ઇમેઇલ સરનામું",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Thunderbird Pro ની શરૂઆત કરવી",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "how-create-and-use-mailing-lists-thunderbird",
+      "title": "Thunderbird પર મેઇલિંગ લિસ્ટ કેવી રીતે બનાવવું અને તેનો ઉપયોગ કેવી રીતે કરવો",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "thunderbird-daily",
+      "title": "Thunderbird દૈનિક",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "compacting-folders",
+      "title": "ફોલ્ડર્સ સંકુચિત કરવા",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "thunderbird-release",
+      "title": "Thunderbird રીલીઝ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "thunderbird-beta",
+      "title": "Thunderbird Beta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "choosing-thunderbird-release-channel",
+      "title": "Thunderbird રિલીઝ ચેનલ કેવી રીતે પસંદ કરવી",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "custom-oauth-advanced-users",
+      "title": "અદ્યતન વપરાશકર્તાઓ માટે કસ્ટમ OAuth",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "custom-oauth-end-users",
+      "title": "અંતિમ વપરાશકર્તાઓ માટે કસ્ટમ OAuth",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "account-hub-thunderbird-desktop",
+      "title": "Thunderbird ડેસ્કટોપ માટે એકાઉન્ટ હબ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "thunderbird-desktop-and-thundermail",
+      "title": "ડેસ્કટોપ માટે Thunderbird અને Thundermail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "how-do-i-create-screenshot-my-problem",
+      "title": "મારી સમસ્યાનો સ્ક્રીનશોટ હું કેવી રીતે બનાવી શકું?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Thunderbird પ્રકાશન નોંધો - નવું શું છે અને જાણીતી સમસ્યાઓ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "what-mozilla-maintenance-service",
+      "title": "Mozilla Maintenance Service શું છે?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "installing-thunderbird-linux",
+      "title": "Linux પર Thunderbird ઇન્સ્ટોલ કરો",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "blocking-sender",
+      "title": "મોકલનારને અવરોધિત કરવું",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "gu-IN"
+    }
+  ]
+}

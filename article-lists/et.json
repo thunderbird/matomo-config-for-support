@@ -1,0 +1,266 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "et",
+  "count": 32,
+  "articles": [
+    {
+      "slug": "config-editor",
+      "title": "Seadistuste redaktor",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "et"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Uut Thunderbirdi töölauaversioonis",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "et"
+    },
+    {
+      "slug": "filelink-large-attachments",
+      "title": "Filelink suurte manuste jaoks",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "et"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "Teemade eiramine",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "et"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "Rakendusesisesed teavitused",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "et"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "Kohandatud OAuth Thunderbirdile",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "et"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird ja Microsofti e-post (Office365, Hotmail, outlook.com jne)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "et"
+    },
+    {
+      "slug": "thunderbird-and-yahoo",
+      "title": "OAuth2 autentimine Yahoo, AOLi ja ATT jaoks",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "et"
+    },
+    {
+      "slug": "find-what-version-thunderbird-you-are-using",
+      "title": "Leia, millist Thunderbirdi versiooni sa kasutad",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "et"
+    },
+    {
+      "slug": "microsoft-ews-graph-migration",
+      "title": "Microsoft EWS-ist Graphile üleminek oktoobris 2026",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "et"
+    },
+    {
+      "slug": "compacting-folders-potential-complications",
+      "title": "Kaustade tihendamine - võimalikud komplikatsioonid",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "et"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Sätete ja andmete importimine rakendusse Thunderbird for Android",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "et"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "Käsitsi konto seadistamine",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "et"
+    },
+    {
+      "slug": "unify-your-pop-email-accounts-global-inbox",
+      "title": "Ühenda oma POP-i e-posti kontod globaalsesse postkasti",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "et"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "Uus e-posti aadress",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "et"
+    },
+    {
+      "slug": "thunderbird-and-exchange",
+      "title": "Thunderbird ja Microsofti protokollid (Exchange ja Graph)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "et"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Algustamine teenusega Thunderbird Pro",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "et"
+    },
+    {
+      "slug": "how-create-and-use-mailing-lists-thunderbird",
+      "title": "Kuidas luua ja kasutada postiloendeid Thunderbirdis",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "et"
+    },
+    {
+      "slug": "compacting-folders",
+      "title": "Kaustade tihendamine",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "et"
+    },
+    {
+      "slug": "thunderbird-daily",
+      "title": "Thunderbird Daily",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "et"
+    },
+    {
+      "slug": "thunderbird-release",
+      "title": "Thunderbirdi väljalase",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "et"
+    },
+    {
+      "slug": "thunderbird-beta",
+      "title": "Thunderbird Beta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "et"
+    },
+    {
+      "slug": "choosing-thunderbird-release-channel",
+      "title": "Kuidas valida Thunderbirdi väljalaskekanal",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "et"
+    },
+    {
+      "slug": "custom-oauth-advanced-users",
+      "title": "Kohandatud OAuth edasijõudnud kasutajatele",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "et"
+    },
+    {
+      "slug": "custom-oauth-end-users",
+      "title": "Kohandatud OAuth lõppkasutajatele",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "et"
+    },
+    {
+      "slug": "account-hub-thunderbird-desktop",
+      "title": "Account Hub Thunderbirdi töölauaversioonile",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "et"
+    },
+    {
+      "slug": "thunderbird-desktop-and-thundermail",
+      "title": "Thunderbird töölauale ja Thundermail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "et"
+    },
+    {
+      "slug": "how-do-i-create-screenshot-my-problem",
+      "title": "Kuidas teha ekraanipilt oma probleemist?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "et"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Thunderbirdi väljalasketeated - Mis on uut ja teadaolevad probleemid",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "et"
+    },
+    {
+      "slug": "what-mozilla-maintenance-service",
+      "title": "Mis on Mozilla Maintenance Service?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "et"
+    },
+    {
+      "slug": "installing-thunderbird-linux",
+      "title": "Paigalda Thunderbird Linuxile",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "et"
+    },
+    {
+      "slug": "blocking-sender",
+      "title": "Saatja blokeerimine",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "et"
+    }
+  ]
+}

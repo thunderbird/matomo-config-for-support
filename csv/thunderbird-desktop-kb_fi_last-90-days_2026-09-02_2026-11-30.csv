@@ -1,0 +1,90 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,Mukautettu OAuth Thunderbirdille,https://support.mozilla.org/fi/kb/tb-custom-oauth,fi,7,7,8,yes
+2,Uutta Thunderbirdin työpöytäversiossa,https://support.mozilla.org/fi/kb/new-thunderbird-desktop,fi,2,2,2,yes
+3,Allekirjoitukset,https://support.mozilla.org/fi/kb/allekirjoitukset,fi,0,0,0,no
+4,Asetusten muokkain,https://support.mozilla.org/fi/kb/asetusten-muokkain,fi,0,0,0,no
+5,Avoin haku,https://support.mozilla.org/fi/kb/avoin-haku,fi,0,0,0,no
+6,Filelink-palvelu suurille liitetiedostoille,https://support.mozilla.org/fi/kb/filelink-palvelu-suurille-liitetiedostoille,fi,0,0,0,no
+7,Hakujen näppäinkomennot Thunderbirdissä,https://support.mozilla.org/fi/kb/hakujen-nappainkomennot-thunderbirdissa,fi,0,0,0,no
+8,IMAP-synkronointi,https://support.mozilla.org/fi/kb/imap-synkronointi,fi,0,0,0,no
+9,IMAP-tilin vaihtaminen POP-tiliksi,https://support.mozilla.org/fi/kb/imap-tilin-vaihtaminen-pop-tiliksi,fi,0,0,0,no
+10,Juhlapyhäkalenterin lisääminen,https://support.mozilla.org/fi/kb/juhlapyhakalenterin-lisaaminen,fi,0,0,0,no
+11,Kalenterin ominaisuuksien muuttaminen,https://support.mozilla.org/fi/kb/kalenterin-ominaisuuksien-muuttaminen,fi,0,0,0,no
+12,Kalenterin vieminen ja jakaminen,https://support.mozilla.org/fi/kb/kalenterin-vieminen-ja-jakaminen,fi,0,0,0,no
+13,Kansioiden tiivistäminen,https://support.mozilla.org/fi/kb/kansioiden-tiivistaminen,fi,0,0,0,no
+14,Kansiopaneelin näkymän muuttaminen,https://support.mozilla.org/fi/kb/kansiopaneelin-nakyman-muuttaminen,fi,0,0,0,no
+15,Käsitesanasto ja tilityypit,https://support.mozilla.org/fi/kb/kasitesanasto-ja-tilityypit,fi,0,0,0,no
+16,Keskusteluryhmätilin luominen,https://support.mozilla.org/fi/kb/keskusteluryhmatilin-luominen,fi,0,0,0,no
+17,Lähettäjän estäminen,https://support.mozilla.org/fi/kb/lahettajan-estaminen,fi,0,0,0,no
+18,Lightning ja Google Kalenteri,https://support.mozilla.org/fi/kb/lightning-ja-google-kalenteri,fi,0,0,0,no
+19,Lightningin asetusten määritteleminen,https://support.mozilla.org/fi/kb/lightningin-asetusten-maaritteleminen,fi,0,0,0,no
+20,Lightningin käyttöliittymä,https://support.mozilla.org/fi/kb/lightningin-kayttoliittyma,fi,0,0,0,no
+21,Liitetiedostojen käyttäminen,https://support.mozilla.org/fi/kb/liitetiedostojen-kayttaminen,fi,0,0,0,no
+22,Lisää hakukone avoimeen hakuun,https://support.mozilla.org/fi/kb/lisaa-hakukone-avoimeen-hakuun,fi,0,0,0,no
+23,Maildirin käyttö Thunderbirdissä,https://support.mozilla.org/fi/kb/maildirin-kaytto-thunderbirdissa,fi,0,0,0,no
+24,Mikä on winmail.dat liitetiedosto?,https://support.mozilla.org/fi/kb/mika-winmaildat-liitetiedosto,fi,0,0,0,no
+25,Miten ongelmasta otetaan kuvakaappaus?,https://support.mozilla.org/fi/kb/miten-ongelmasta-otetaan-kuvakaappaus,fi,0,0,0,no
+26,Mozilla-tukihuijaukset - vältä niitä ja raportoi ne,https://support.mozilla.org/fi/kb/mozilla-tukihuijaukset-valta-niita-ja-raportoi-ne,fi,0,0,0,no
+27,Sovelluksen sisäiset ilmoitukset,https://support.mozilla.org/fi/kb/notifications-thunderbird,fi,0,0,0,no
+28,Oikoluvun käyttäminen ja kielisanastojen asentaminen,https://support.mozilla.org/fi/kb/oikoluvun-kayttaminen-kielisanastojen-asentaminen,fi,0,0,0,no
+29,Osanottajien kutsuminen tapahtumaan,https://support.mozilla.org/fi/kb/osanottajien-kutsuminen-tapahtumaan,fi,0,0,0,no
+30,Pikasuodatuspalkki,https://support.mozilla.org/fi/kb/pikasuodatuspalkki,fi,0,0,0,no
+31,Pikaviestiminen ja chat,https://support.mozilla.org/fi/kb/pikaviestiminen-ja-chat,fi,0,0,0,no
+32,Poissaolovastaus,https://support.mozilla.org/fi/kb/poissaolovastaus,fi,0,0,0,no
+33,POP-tilin vaihtaminen IMAP-tiliksi,https://support.mozilla.org/fi/kb/pop-tilin-vaihtaminen-imap-tiliksi,fi,0,0,0,no
+34,Postituslistojen luominen ja käyttäminen Thunderbirdissä,https://support.mozilla.org/fi/kb/postituslistojen-luominen-kayttaminen-thunderbirdissa,fi,0,0,0,no
+35,Sähköpostitilin asetusten määrittäminen käsin,https://support.mozilla.org/fi/kb/sahkopostitilin-asetusten-maarittaminen-kasin,fi,0,0,0,no
+36,"Salasanojen hallinta - muista, poista tai muuta Thunderbirdin tallentamia salasanoja",https://support.mozilla.org/fi/kb/salasanojen-hallinta-muista-poista-tai-muuta,fi,0,0,0,no
+37,Suurien liitetiedostojen lähettäminen,https://support.mozilla.org/fi/kb/suurien-liitetiedostojen-lahettaminen,fi,0,0,0,no
+38,Syötteiden ja blogien tilaaminen,https://support.mozilla.org/fi/kb/syotteiden-ja-blogien-tilaaminen,fi,0,0,0,no
+39,Tapahtuman päivämäärän tai ajan muuttaminen,https://support.mozilla.org/fi/kb/tapahtuman-paivamaaran-tai-ajan-muuttaminen,fi,0,0,0,no
+40,Tapahtumien kanssa työskenteleminen,https://support.mozilla.org/fi/kb/tapahtumien-kanssa-tyoskenteleminen,fi,0,0,0,no
+41,Tee Thunderbirdistä sähköpostien oletusohjelma,https://support.mozilla.org/fi/kb/tee-thunderbirdista-sahkopostien-oletusohjelma,fi,0,0,0,no
+42,Thunderbird ei enää tue laitteistoasi,https://support.mozilla.org/fi/kb/thunderbird-ei-enaa-tue-laitteistoasi,fi,0,0,0,no
+43,Thunderbirdin hakutietokannan uudelleenmuodostaminen,https://support.mozilla.org/fi/kb/thunderbird-hakutietokannan-uudelleenmuodostaminen,fi,0,0,0,no
+44,Thunderbird ja Gmail,https://support.mozilla.org/fi/kb/thunderbird-ja-gmail,fi,0,0,0,no
+45,Thunderbird ja Hotmail,https://support.mozilla.org/fi/kb/thunderbird-ja-hotmail,fi,0,0,0,no
+46,Thunderbird ja roskaposti,https://support.mozilla.org/fi/kb/thunderbird-ja-roskaposti,fi,0,0,0,no
+47,Thunderbird ja Yahoo!,https://support.mozilla.org/fi/kb/thunderbird-ja-yahoo,fi,0,0,0,no
+48,Thunderbird kaatui,https://support.mozilla.org/fi/kb/thunderbird-kaatui,fi,0,0,0,no
+49,Thunderbird yhdistää internetiin itsekseen,https://support.mozilla.org/fi/kb/thunderbird-yhdistaa-internetiin-itsekseen,fi,0,0,0,no
+50,Thunderbirdiin vaihtaminen,https://support.mozilla.org/fi/kb/thunderbirdiin-vaihtaminen,fi,0,0,0,no
+51,Thunderbirdin aloitussivun muuttaminen,https://support.mozilla.org/fi/kb/thunderbirdin-aloitussivun-muuttaminen,fi,0,0,0,no
+52,Thunderbirdin asennuksen poistaminen,https://support.mozilla.org/fi/kb/thunderbirdin-asennuksen-poistaminen,fi,0,0,0,no
+53,Thunderbirdin asentaminen Linuxille,https://support.mozilla.org/fi/kb/thunderbirdin-asentaminen-linuxille,fi,0,0,0,no
+54,Thunderbirdin asentaminen Maciin,https://support.mozilla.org/fi/kb/thunderbirdin-asentaminen-maciin,fi,0,0,0,no
+55,Thunderbirdin asentaminen Windowsissa,https://support.mozilla.org/fi/kb/thunderbirdin-asentaminen-windowsissa,fi,0,0,0,no
+56,Thunderbirdin automaattinen päivitys epäonnistui,https://support.mozilla.org/fi/kb/thunderbirdin-automaattinen-paivitys-epaonnistui,fi,0,0,0,no
+57,Thunderbirdin huijaustentunnistus,https://support.mozilla.org/fi/kb/thunderbirdin-huijaustentunnistus,fi,0,0,0,no
+58,Thunderbirdin lisäosia (laajennuksia tai teemoja) ei pysty asentamaan,https://support.mozilla.org/fi/kb/thunderbirdin-lisaosia-laajennuksia-tai-teemoja-ei,fi,0,0,0,no
+59,Thunderbirdin Mozilla-kaatumisilmoitus,https://support.mozilla.org/fi/kb/thunderbirdin-mozilla-kaatumisilmoitus,fi,0,0,0,no
+60,Thunderbirdin näppäinkomennot,https://support.mozilla.org/fi/kb/thunderbirdin-nappainkomennot,fi,0,0,0,no
+61,Thunderbirdin pääsalasana,https://support.mozilla.org/fi/kb/thunderbirdin-paasalasana,fi,0,0,0,no
+62,Thunderbirdin päivittäminen,https://support.mozilla.org/fi/kb/thunderbirdin-paivittaminen,fi,0,0,0,no
+63,Thunderbirdin profiilit,https://support.mozilla.org/fi/kb/thunderbirdin-profiilit,fi,0,0,0,no
+64,Thunderbirdin tietojen siirtäminen toiseen tietokoneeseen,https://support.mozilla.org/fi/kb/thunderbirdin-tietojen-siirtaminen-toiseen-koneeseen,fi,0,0,0,no
+65,Thunderbirdin usein kysytyt kysymykset,https://support.mozilla.org/fi/kb/thunderbirdin-usein-kysytyt-kysymykset,fi,0,0,0,no
+66,Thunderbirdin valikoiden ja työkalupalkkien näyttäminen,https://support.mozilla.org/fi/kb/thunderbirdin-valikoiden-ja-tyokalupalkkien-naytta,fi,0,0,0,no
+67,Thunderbirdin vikasietotila,https://support.mozilla.org/fi/kb/thunderbirdin-vikasietotila,fi,0,0,0,no
+68,Toistuvan tapahtuman luominen,https://support.mozilla.org/fi/kb/toistuvan-tapahtuman-luominen,fi,0,0,0,no
+69,Työkalupalkkien muokkaaminen,https://support.mozilla.org/fi/kb/tyokalupalkkien-muokkaaminen,fi,0,0,0,no
+70,Useampien profiilien käyttö Thunderbirdissa,https://support.mozilla.org/fi/kb/useampien-profiilien-kaytto-thunderbirdissa,fi,0,0,0,no
+71,Usein kysytyt kysymykset lisäosista ja laajennuksista,https://support.mozilla.org/fi/kb/usein-kysytyt-kysymykset-lisaosista-laajennuksista,fi,0,0,0,no
+72,Uuden tapahtuman tai tehtävän luominen,https://support.mozilla.org/fi/kb/uuden-tapahtuman-tai-tehtavan-luominen,fi,0,0,0,no
+73,Uuden viestin äänimerkin muuttaminen,https://support.mozilla.org/fi/kb/uuden-viestin-aanimerkin-muuttaminen,fi,0,0,0,no
+74,Uusi sähköpostiosoite,https://support.mozilla.org/fi/kb/uusi-sahkopostiosoite,fi,0,0,0,no
+75,Vaihtoehtoisten käyttäjätietojen käyttäminen,https://support.mozilla.org/fi/kb/vaihtoehtoisten-kayttajatietojen-kayttaminen,fi,0,0,0,no
+76,Viestien arkistointi,https://support.mozilla.org/fi/kb/viestien-arkistointi,fi,0,0,0,no
+77,Viestien digitaalinen allekirjoittaminen ja salaus,https://support.mozilla.org/fi/kb/viestien-digitaalinen-allekirjoittaminen-ja-salaus,fi,0,0,0,no
+78,Viestien etäsisältö,https://support.mozilla.org/fi/kb/viestien-etasisalto,fi,0,0,0,no
+79,Viestien järjesteleminen viestisuodattimilla,https://support.mozilla.org/fi/kb/viestien-jarjesteleminen-viestisuodattimilla,fi,0,0,0,no
+80,Viestien lähettäminen ei onnistu,https://support.mozilla.org/fi/kb/viestien-lahettaminen-ei-onnistu,fi,0,0,0,no
+81,Viestien lähettäminen ja vastaanottaminen,https://support.mozilla.org/fi/kb/viestien-lahettaminen-ja-vastaanottaminen,fi,0,0,0,no
+82,Viestien linkit eivät toimi,https://support.mozilla.org/fi/kb/viestien-linkit-eivat-toimi,fi,0,0,0,no
+83,Viestien poistaminen ei onnistu,https://support.mozilla.org/fi/kb/viestien-poistaminen-ei-onnistu,fi,0,0,0,no
+84,Viestien vastaanottaminen tai lähetys ei onnistu,https://support.mozilla.org/fi/kb/viestien-vastaanottaminen-tai-lahetys-ei-onnistu,fi,0,0,0,no
+85,Viestiketjun ohittaminen,https://support.mozilla.org/fi/kb/viestiketjun-ohittaminen,fi,0,0,0,no
+86,Viestiluettelon sarakkeet,https://support.mozilla.org/fi/kb/viestiluettelon-sarakkeet,fi,0,0,0,no
+87,Viestin vastaanottajan lisääminen,https://support.mozilla.org/fi/kb/viestin-vastaanottajan-lisaaminen,fi,0,0,0,no
+88,Virtuaalisen käyntikortin käyttäminen,https://support.mozilla.org/fi/kb/virtuaalisen-kayntikortin-kayttaminen,fi,0,0,0,no
+89,Yleishaku,https://support.mozilla.org/fi/kb/yleishaku,fi,0,0,0,no

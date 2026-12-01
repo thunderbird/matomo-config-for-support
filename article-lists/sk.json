@@ -1,0 +1,234 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "sk",
+  "count": 28,
+  "articles": [
+    {
+      "slug": "ako-vytvorim-snimku-obrazovky-ktora-zachytava-moj-problem",
+      "title": "Ako vytvorím snímku obrazovky, ktorá zachytáva môj problém?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sk"
+    },
+    {
+      "slug": "ako-sa-prihlasit-k-odberu-clankov-a-sledovaniu-blogov",
+      "title": "Ako sa prihlásiť k odberu článkov a sledovaniu blogov",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sk"
+    },
+    {
+      "slug": "instalacia-thunderbirdu-na-windows",
+      "title": "Inštalácia Thunderbirdu na Windows",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sk"
+    },
+    {
+      "slug": "podvody-s-technickou-podporou-mozilly",
+      "title": "Podvody s technickou podporou Mozilly - ako sa chrániť a nahlásiť ich",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sk"
+    },
+    {
+      "slug": "ako-pracovat-s-prilohami",
+      "title": "Ako pracovať s prílohami",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sk"
+    },
+    {
+      "slug": "aktualizacia-thunderbirdu-na-najnovsiu-verziu",
+      "title": "Aktualizácia Thunderbirdu na najnovšiu verziu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sk"
+    },
+    {
+      "slug": "zobrazenie-ponuk-panelov-s-nastrojmi-v-thunderbird",
+      "title": "Zobrazenie ponúk a panelov s nástrojmi v Thunderbirde",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sk"
+    },
+    {
+      "slug": "ako-prisposobit-panely-s-nastrojmi",
+      "title": "Ako prispôsobiť panely s nástrojmi",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sk"
+    },
+    {
+      "slug": "ako-zakazat-alebo-zmenit-uvodnu-stranku-v-aplikacii-thunderbird",
+      "title": "Ako zakázať alebo zmeniť úvodnú stránku v aplikácii Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sk"
+    },
+    {
+      "slug": "ako-upravit-v-thunderbirde-zvuk-novej-spravy",
+      "title": "Ako upraviť v Thunderbirde zvuk novej správy",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sk"
+    },
+    {
+      "slug": "stpce-v-zozname-sprav",
+      "title": "Stĺpce v zozname správ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sk"
+    },
+    {
+      "slug": "co-je-mozilla-maintenance-service",
+      "title": "Čo je Mozilla Maintenance Service?",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sk"
+    },
+    {
+      "slug": "odinstalovanie-thunderbirdu-z-vasho-pocitaca",
+      "title": "Odinštalovanie Thunderbirdu z vášho počítača",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sk"
+    },
+    {
+      "slug": "zmena-datumu-alebo-casu-udalosti",
+      "title": "Zmena dátumu alebo času udalosti",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sk"
+    },
+    {
+      "slug": "thunderbird-t",
+      "title": "Thunderbird a AT&T",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sk"
+    },
+    {
+      "slug": "vyhadavanie-vyrazov-priamo-z-thunderbirdu",
+      "title": "Vyhľadávanie výrazov priamo z Thunderbirdu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sk"
+    },
+    {
+      "slug": "vzdialeny-obsah-v-e-mailovych-spravach",
+      "title": "Vzdialený obsah v e‑mailových správach",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sk"
+    },
+    {
+      "slug": "thunderbird-a-nevyziadana-posta",
+      "title": "Thunderbird a nevyžiadaná pošta",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sk"
+    },
+    {
+      "slug": "thunderbird-a-e-mail-od-microsoftu-office365-hotmail-outlookcom-atd",
+      "title": "Thunderbird a e‑mail od Microsoftu (Office365, Hotmail, outlook.com atď.)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sk"
+    },
+    {
+      "slug": "editor-konfiguracie",
+      "title": "Editor konfigurácie",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sk"
+    },
+    {
+      "slug": "novinky-vo-verzii-thunderbirdu-pre-pocitace",
+      "title": "Novinky v Thunderbirde pre počítače",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sk"
+    },
+    {
+      "slug": "priloha-na-ulozisku-pre-velke-prilohy",
+      "title": "Príloha na úložisku pre veľké prílohy",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sk"
+    },
+    {
+      "slug": "oznamenia-v-aplikacii-thunderbird",
+      "title": "Oznámenia v aplikácii",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sk"
+    },
+    {
+      "slug": "ignorovanie-vlakien",
+      "title": "Ignorovanie vlákien",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sk"
+    },
+    {
+      "slug": "manualne-nastavenie-uctu",
+      "title": "Manuálne nastavenie účtu",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sk"
+    },
+    {
+      "slug": "vlastne-oauth-pre-thunderbird",
+      "title": "Vlastné OAuth pre Thunderbird",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sk"
+    },
+    {
+      "slug": "nova-emailova-adresa",
+      "title": "Nová e‑mailová adresa",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sk"
+    },
+    {
+      "slug": "overenie-oauth2-pre-yahoo-aol-a-att",
+      "title": "Overenie OAuth2 pre Yahoo, AOL a ATT",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "sk"
+    }
+  ]
+}
