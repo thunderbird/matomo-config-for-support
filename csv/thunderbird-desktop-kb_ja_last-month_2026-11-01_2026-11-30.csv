@@ -1,0 +1,144 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,大きな添付ファイルのための Filelink 機能,https://support.mozilla.org/ja/kb/filelink-large-attachments,ja,26043,26040,33837,yes
+2,送信者のブロック,https://support.mozilla.org/ja/kb/blocking-sender,ja,2852,2852,3369,yes
+3,スレッド単位で無視する,https://support.mozilla.org/ja/kb/ignore-threads,ja,2057,2055,2525,yes
+4,メッセージが送信できない,https://support.mozilla.org/ja/kb/cannot-send-messages,ja,2039,2039,2492,yes
+5,Thunderbird の更新,https://support.mozilla.org/ja/kb/updating-thunderbird,ja,1088,1088,1431,yes
+6,Thunderbird で Gmail を使う,https://support.mozilla.org/ja/kb/thunderbird-and-gmail,ja,1062,1062,1233,yes
+7,署名について,https://support.mozilla.org/ja/kb/signatures,ja,570,570,611,yes
+8,複数のプロファイルを使用する,https://support.mozilla.org/ja/kb/using-multiple-profiles,ja,393,393,456,yes
+9,アカウントに関する設定項目,https://support.mozilla.org/ja/kb/configuration-options-accounts,ja,369,369,407,yes
+10,Thunderbird で Hotmail を使う,https://support.mozilla.org/ja/kb/thunderbird-and-hotmail,ja,280,280,307,yes
+11,メッセージの保管,https://support.mozilla.org/ja/kb/archived-messages,ja,277,273,302,yes
+12,IMAP から POP への変更,https://support.mozilla.org/ja/kb/changing-imap-pop,ja,254,254,278,yes
+13,メッセージ中のハイパーリンクが機能しない,https://support.mozilla.org/ja/kb/hyperlinks-in-messages-not-working,ja,194,194,224,yes
+14,IMAP による同期,https://support.mozilla.org/ja/kb/imap-synchronization,ja,187,187,199,yes
+15,Thunderbird への移行,https://support.mozilla.org/ja/kb/switching-thunderbird,ja,161,152,200,yes
+16,グローバル検索,https://support.mozilla.org/ja/kb/global-search,ja,134,134,144,yes
+17,グローバル検索データベースの再構築,https://support.mozilla.org/ja/kb/rebuilding-global-database,ja,128,127,161,yes
+18,添付ファイルに関する設定項目,https://support.mozilla.org/ja/kb/configuration-options-attachments,ja,126,126,141,yes
+19,Lightning で Google カレンダーを使用する,https://support.mozilla.org/ja/kb/using-lightning-google-calendar,ja,118,118,195,yes
+20,メッセージリストに表示する列,https://support.mozilla.org/ja/kb/message-list-columns,ja,113,113,123,yes
+21,差出人情報を使用する,https://support.mozilla.org/ja/kb/using-identities,ja,107,107,115,yes
+22,新しい予定や ToDo を作成する,https://support.mozilla.org/ja/kb/creating-a-new-event-or-task,ja,88,88,99,yes
+23,休日カレンダーを追加する,https://support.mozilla.org/ja/kb/adding-a-holiday-calendar,ja,85,85,123,yes
+24,差出人情報に関する設定項目,https://support.mozilla.org/ja/kb/configuration-options-identity,ja,74,74,79,yes
+25,Thunderbird を既定のメールクライアントにする,https://support.mozilla.org/ja/kb/make-thunderbird-default-mail-client,ja,72,72,82,yes
+26,カレンダーのエクスポートや共有を行う,https://support.mozilla.org/ja/kb/exporting-and-sharing-a-calendar,ja,65,65,78,yes
+27,名前は表示されるがメールアドレスは表示されない,https://support.mozilla.org/ja/kb/names-bug-no-email-addresses-are-displayed,ja,63,63,79,yes
+28,カレンダーの設定を変更する,https://support.mozilla.org/ja/kb/changing-calendar-preferences,ja,61,61,66,yes
+29,Thunderbird のリリースチャンネルを選択する方法,https://support.mozilla.org/ja/kb/choosing-thunderbird-release-channel,ja,59,59,65,yes
+30,Thunderbird がクラッシュする,https://support.mozilla.org/ja/kb/thunderbird-crashes,ja,53,53,69,yes
+31,Thunderbird 向けのカスタム OAuth,https://support.mozilla.org/ja/kb/tb-custom-oauth,ja,44,44,53,yes
+32,新しいカレンダーを作成する,https://support.mozilla.org/ja/kb/creating-new-calendars,ja,43,43,43,yes
+33,Thunderbird ESR,https://support.mozilla.org/ja/kb/thunderbird-esr,ja,29,29,31,yes
+34,検索機能のキーボードショートカット,https://support.mozilla.org/ja/kb/keyboard-shortcuts-searching,ja,28,28,29,yes
+35,Lightning のユーザインタフェース,https://support.mozilla.org/ja/kb/lightning-user-interface,ja,17,17,19,yes
+36,Thunderbird Pro を使い始める,https://support.mozilla.org/ja/kb/getting-started-thunderbird-pro,ja,13,13,14,yes
+37,繰り返される予定を作成する,https://support.mozilla.org/ja/kb/creating-a-recurring-event,ja,12,12,13,yes
+38,Thunderbird での Maildir,https://support.mozilla.org/ja/kb/maildir-thunderbird,ja,9,9,10,yes
+39,外観パネル - レイアウト、メッセージリスト、カードビュー、テーブルビュー、並べ替えとスレッドの設定,https://support.mozilla.org/ja/kb/appearance-panel-layout-message-list-card-view-tab,ja,8,8,9,yes
+40,Lightning の設定を行う,https://support.mozilla.org/ja/kb/configuring-lightning,ja,8,8,9,yes
+41,ニュースグループアカウントの作成,https://support.mozilla.org/ja/kb/creating-newsgroup-account,ja,8,8,8,yes
+42,検索バーに検索エンジンを追加する,https://support.mozilla.org/ja/kb/add-search-engine-open-search,ja,7,7,7,yes
+43,Thunderbird のインストールごとの専用プロファイル,https://support.mozilla.org/ja/kb/dedicated-profile-thunderbird-installation,ja,5,5,6,yes
+44,他の人を予定に招待する,https://support.mozilla.org/ja/kb/inviting-other-people-events,ja,5,5,5,yes
+45,予定を操作する,https://support.mozilla.org/ja/kb/working-events,ja,5,5,6,yes
+46,予定の日時を変更する,https://support.mozilla.org/ja/kb/changing-date-or-time-event,ja,2,2,2,yes
+47,上級者向けのカスタム OAuth,https://support.mozilla.org/ja/kb/custom-oauth-advanced-users,ja,1,1,1,yes
+48,Thunderbird の新着メール通知,https://support.mozilla.org/ja/kb/new-email-notifications-thunderbird,ja,1,1,1,yes
+49,アプリ内通知,https://support.mozilla.org/ja/kb/notifications-thunderbird,ja,1,1,1,yes
+50,Thunderbird デイリー,https://support.mozilla.org/ja/kb/thunderbird-daily,ja,1,1,1,yes
+51,Thunderbird デスクトップ版のアカウントハブ,https://support.mozilla.org/ja/kb/account-hub-thunderbird-desktop,ja,0,0,0,no
+52,メールの宛先を入力する,https://support.mozilla.org/ja/kb/addressing-email,ja,0,0,0,no
+53,技術サポート詐欺を避け、Mozilla に報告する,https://support.mozilla.org/ja/kb/avoid-and-report-mozilla-tech-support-scams,ja,0,0,0,no
+54,Thunderbird のカレンダーアドオン更新の問題,https://support.mozilla.org/ja/kb/calendar-updates-issues-thunderbird,ja,0,0,0,no
+55,Thunderbird でメッセージが削除できない,https://support.mozilla.org/ja/kb/cannot-delete-messages,ja,0,0,0,no
+56,メッセージを受信できない,https://support.mozilla.org/ja/kb/cannot-receive-messages,ja,0,0,0,no
+57,Snap 版および Flatpak 版 Thunderbird のチャンネル選択,https://support.mozilla.org/ja/kb/channel-choices-thunderbird-snap-and-flatpak,ja,0,0,0,no
+58,バージョン 154 からトレイに格納,https://support.mozilla.org/ja/kb/close-tray-starting-154,ja,0,0,0,no
+59,フォルダーの最適化,https://support.mozilla.org/ja/kb/compacting-folders,ja,0,0,0,no
+60,フォルダーの最適化 - 起こりうる問題,https://support.mozilla.org/ja/kb/compacting-folders-potential-complications,ja,0,0,0,no
+61,設定エディター,https://support.mozilla.org/ja/kb/config-editor,ja,0,0,0,no
+62,エンドユーザー向けのカスタム OAuth,https://support.mozilla.org/ja/kb/custom-oauth-end-users,ja,0,0,0,no
+63,Thunderbird のスタートページのカスタマイズ,https://support.mozilla.org/ja/kb/customizing-the-start-page,ja,0,0,0,no
+64,IMAP と POP3 の違い,https://support.mozilla.org/ja/kb/difference-between-imap-and-pop3,ja,0,0,0,no
+65,メッセージのデジタル署名と暗号化,https://support.mozilla.org/ja/kb/digitally-signing-and-encrypting-messages,ja,0,0,0,no
+66,Thunderbird のメニューとツールバーを表示する,https://support.mozilla.org/ja/kb/display-thunderbird-menus-and-toolbar,ja,0,0,0,no
+67,FAQ - IMAP から POP に変更する方法,https://support.mozilla.org/ja/kb/faq-changing-imap-pop,ja,0,0,0,no
+68,使用中の Thunderbird のバージョンの確認方法,https://support.mozilla.org/ja/kb/find-what-version-thunderbird-you-are-using,ja,0,0,0,no
+69,Windows XP や Vista で Thunderbird の最新バージョンを入手するには？,https://support.mozilla.org/ja/kb/get-latest-version-thunderbird-windows-xp-vista,ja,0,0,0,no
+70,Thunderbird を始めよう,https://support.mozilla.org/ja/kb/getting-started-thunderbird,ja,0,0,0,no
+71,Thunderbird のレイアウト変更方法,https://support.mozilla.org/ja/kb/how-change-thunderbird-layout,ja,0,0,0,no
+72,Thunderbird でのアドレスリストの作成と使い方,https://support.mozilla.org/ja/kb/how-create-and-use-mailing-lists-thunderbird,ja,0,0,0,no
+73,新着メールの通知音をカスタマイズするには,https://support.mozilla.org/ja/kb/how-customize-new-mail-sound,ja,0,0,0,no
+74,Thunderbird のツールバーのカスタマイズ,https://support.mozilla.org/ja/kb/how-customize-toolbars,ja,0,0,0,no
+75,問題のスクリーンショットを作成するには,https://support.mozilla.org/ja/kb/how-do-i-create-screenshot-my-problem,ja,0,0,0,no
+76,Thunderbird で辞書に他言語を追加して使用する方法,https://support.mozilla.org/ja/kb/how-install-and-use-another-language-dictionary-th,ja,0,0,0,no
+77,ニュースとブログのフィードを購読するには,https://support.mozilla.org/ja/kb/how-subscribe-news-feeds-and-blogs,ja,0,0,0,no
+78,添付ファイルの扱い方,https://support.mozilla.org/ja/kb/how-use-attachments,ja,0,0,0,no
+79,電子名刺 (vCard) の使い方,https://support.mozilla.org/ja/kb/how-use-virtual-card-vcard,ja,0,0,0,no
+80,Thunderbird でアドオンをインストールする,https://support.mozilla.org/ja/kb/installing-addon-thunderbird,ja,0,0,0,no
+81,Thunderbird を Linux にインストールする,https://support.mozilla.org/ja/kb/installing-thunderbird-linux,ja,0,0,0,no
+82,Thunderbird を Mac にインストールする,https://support.mozilla.org/ja/kb/installing-thunderbird-on-mac,ja,0,0,0,no
+83,Thunderbird を Windows にインストールする,https://support.mozilla.org/ja/kb/installing-thunderbird-windows,ja,0,0,0,no
+84,インスタントメッセージとチャット,https://support.mozilla.org/ja/kb/instant-messaging-and-chat,ja,0,0,0,no
+85,Thunderbird におけるエンドツーエンド暗号化の紹介,https://support.mozilla.org/ja/kb/introduction-to-e2e-encryption,ja,0,0,0,no
+86,Thunderbird のキーボードショートカット,https://support.mozilla.org/ja/kb/keyboard-shortcuts-tb,ja,0,0,0,no
+87,Thunderbird の更新を管理する,https://support.mozilla.org/ja/kb/managing-thunderbird-updates,ja,0,0,0,no
+88,アカウントの手動設定,https://support.mozilla.org/ja/kb/manual-account-configuration,ja,0,0,0,no
+89,Thunderbird のメッセージスレッドで会話ごとにメッセージをグループ化する,https://support.mozilla.org/ja/kb/message-threading-thunderbird,ja,0,0,0,no
+90,Microsoft EWS から Graph への移行 2026年10月,https://support.mozilla.org/ja/kb/microsoft-ews-graph-migration,ja,0,0,0,no
+91,Microsoft OAuth 認証と Thunderbird (2024年),https://support.mozilla.org/ja/kb/microsoft-oauth-authentication-and-thunderbird-202,ja,0,0,0,no
+92,Thunderbird のデータを新しいコンピューターに移動する,https://support.mozilla.org/ja/kb/moving-thunderbird-data-to-a-new-computer,ja,0,0,0,no
+93,Mozilla クラッシュレポーター TB,https://support.mozilla.org/ja/kb/mozilla-crash-reporter-tb,ja,0,0,0,no
+94,新しいメールアドレスの取得,https://support.mozilla.org/ja/kb/new-email-address,ja,0,0,0,no
+95,Thunderbird デスクトップ版の新機能,https://support.mozilla.org/ja/kb/new-thunderbird-desktop,ja,0,0,0,no
+96,Open Search (ウェブで検索をする),https://support.mozilla.org/ja/kb/open-search,ja,0,0,0,no
+97,フィルター機能でメッセージを管理する,https://support.mozilla.org/ja/kb/organize-your-messages-using-filters,ja,0,0,0,no
+98,パスワードマネージャー - Thunderbird でパスワードを記憶、削除、変更する,https://support.mozilla.org/ja/kb/password-manager-remember-delete-change-tb,ja,0,0,0,no
+99,Thunderbird 拡張機能の権限要求メッセージ,https://support.mozilla.org/ja/kb/permission-request-messages-thunderbird-extensions,ja,0,0,0,no
+100,アドオン (拡張機能やテーマ) をアンインストールできない,https://support.mozilla.org/ja/kb/policies-extensions-locked,ja,0,0,0,no
+101,プロファイルマネージャーで Thunderbird プロファイルを作成または削除する,https://support.mozilla.org/ja/kb/profile-manager-create-and-remove-thunderbird-profiles,ja,0,0,0,no
+102,Thunderbird のプロファイル,https://support.mozilla.org/ja/kb/profiles-where-thunderbird-stores-user-data,ja,0,0,0,no
+103,Thunderbird のパフォーマンスのプロファイリング,https://support.mozilla.org/ja/kb/profiling-thunderbird-performance,ja,0,0,0,no
+104,Thunderbird のパスワードをマスターパスワードで保護する,https://support.mozilla.org/ja/kb/protect-your-thunderbird-passwords-master-password,ja,0,0,0,no
+105,クイックフィルターバー,https://support.mozilla.org/ja/kb/quick-filter-toolbar,ja,0,0,0,no
+106,メッセージ内のリモートコンテンツ,https://support.mozilla.org/ja/kb/remote-content-in-messages,ja,0,0,0,no
+107,Thunderbird のメッセージの送信と受信,https://support.mozilla.org/ja/kb/sending-and-receiving-messages-thunderbird,ja,0,0,0,no
+108,POP アカウントを IMAP アカウントに切り替える,https://support.mozilla.org/ja/kb/switch-pop-imap-account,ja,0,0,0,no
+109,フォルダーペインの表示切り替え,https://support.mozilla.org/ja/kb/switching-folder-pane-view,ja,0,0,0,no
+110,Thunderbird 向けの OAuth2,https://support.mozilla.org/ja/kb/tb-oauth,ja,0,0,0,no
+111,Thunderbird 115 Supernova よくある質問,https://support.mozilla.org/ja/kb/thunderbird-115-supernova-faq,ja,0,0,0,no
+112,Thunderbird 128 Nebula よくあるご質問,https://support.mozilla.org/ja/kb/thunderbird-128-nebula-faq,ja,0,0,0,no
+113,Thunderbird 78 FAQ,https://support.mozilla.org/ja/kb/thunderbird-78-faq,ja,0,0,0,no
+114,Thunderbird のアクセシビリティ機能,https://support.mozilla.org/ja/kb/thunderbird-accessibility-features,ja,0,0,0,no
+115,Thunderbird アドオンについてのよくある質問,https://support.mozilla.org/ja/kb/thunderbird-add-ons-frequently-asked-questions,ja,0,0,0,no
+116,Thunderbird と Exchange,https://support.mozilla.org/ja/kb/thunderbird-and-exchange,ja,0,0,0,no
+117,Thunderbird と迷惑メール,https://support.mozilla.org/ja/kb/thunderbird-and-junk-spam-messages,ja,0,0,0,no
+118,Thunderbird と Logjam 攻撃,https://support.mozilla.org/ja/kb/thunderbird-and-logjam,ja,0,0,0,no
+119,Thunderbird と Yahoo,https://support.mozilla.org/ja/kb/thunderbird-and-yahoo,ja,0,0,0,no
+120,設定とデータを Android 版 Thunderbird にインポートする,https://support.mozilla.org/ja/kb/thunderbird-android-import,ja,0,0,0,no
+121,Thunderbird ベータ,https://support.mozilla.org/ja/kb/thunderbird-beta,ja,0,0,0,no
+122,デスクトップ版 Thunderbird と Thundermail,https://support.mozilla.org/ja/kb/thunderbird-desktop-and-thundermail,ja,0,0,0,no
+123,Thunderbird は XP と Vista のサポートを終了しました,https://support.mozilla.org/ja/kb/thunderbird-end-support-xp-and-vista,ja,0,0,0,no
+124,Thunderbird のプロファイルをエクスポートする,https://support.mozilla.org/ja/kb/thunderbird-export,ja,0,0,0,no
+125,Thunderbird についてのよくある質問,https://support.mozilla.org/ja/kb/thunderbird-faq,ja,0,0,0,no
+126,メールアカウントにエンドツーエンド暗号化をセットアップする,https://support.mozilla.org/ja/kb/thunderbird-help-setup-account-e2ee,ja,0,0,0,no
+127,設定とデータを Thunderbird にインポートする,https://support.mozilla.org/ja/kb/thunderbird-import,ja,0,0,0,no
+128,Thunderbird は Mac OS X の 10.6、10.7、10.8 のサポートを終了しました,https://support.mozilla.org/ja/kb/thunderbird-mac-os-x-106107108,ja,0,0,0,no
+129,Thunderbird で要求していない通信が行われる,https://support.mozilla.org/ja/kb/thunderbird-makes-unrequested-connections,ja,0,0,0,no
+130,Thunderbird Release チャンネル,https://support.mozilla.org/ja/kb/thunderbird-release,ja,0,0,0,no
+131,Thunderbird リリースノート - 新機能と既知の問題,https://support.mozilla.org/ja/kb/thunderbird-release-notes-whats-new-and-known-issu,ja,0,0,0,no
+132,macOS で Rosetta が原因で Thunderbird が起動しない問題の修正,https://support.mozilla.org/ja/kb/thunderbird-rosetta-macos,ja,0,0,0,no
+133,Thunderbird ソフトウェアの更新に失敗しました,https://support.mozilla.org/ja/kb/thunderbird-software-update-failed,ja,0,0,0,no
+134,Thunderbird のトラブルシューティングモード,https://support.mozilla.org/ja/kb/troubleshoot-mode-thunderbird,ja,0,0,0,no
+135,Thunderbird にアドオン (拡張機能またはテーマ) がインストールできない,https://support.mozilla.org/ja/kb/unable-install-add-on-extension-theme-thunderbird,ja,0,0,0,no
+136,古いバージョンの Thunderbird を起動するとプロファイルが使えない,https://support.mozilla.org/ja/kb/unable-launch-older-version-profile,ja,0,0,0,no
+137,グローバル受信トレイで POP メールアカウントを統合する,https://support.mozilla.org/ja/kb/unify-your-pop-email-accounts-global-inbox,ja,0,0,0,no
+138,Thunderbird をコンピュータからアンインストールする,https://support.mozilla.org/ja/kb/uninstall-thunderbird,ja,0,0,0,no
+139,検索フォルダの使い方,https://support.mozilla.org/ja/kb/using-saved-searches,ja,0,0,0,no
+140,不在時の自動返信,https://support.mozilla.org/ja/kb/vacation-response,ja,0,0,0,no
+141,Mozilla Maintenance Service とは？,https://support.mozilla.org/ja/kb/what-mozilla-maintenance-service,ja,0,0,0,no
+142,添付ファイルの winmail.dat とは何か？,https://support.mozilla.org/ja/kb/what-winmaildat-attachment,ja,0,0,0,no
+143,ご使用のハードウェアは Thunderbird の動作対象外です,https://support.mozilla.org/ja/kb/your-hardware-no-longer-supported-tb,ja,0,0,0,no

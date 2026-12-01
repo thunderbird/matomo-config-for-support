@@ -24,11 +24,12 @@ The script also saves the full Matomo responses in `raw/<today>/`, which git ign
 
 - The Matomo token is in `~/.matomo_token`. The script sends it in the POST body. Never put the token in a URL, a file in this repository, or the chat.
 - Matomo does not know which product an article belongs to. The list of Thunderbird Desktop articles comes from the sumo-linter repository (`corpus/index.public.json`). The script keeps articles whose `products` include `thunderbird`.
-- The sumo-linter index has only en-US. Other locales need sumo-linter issue #64. Snapshot updates are sumo-linter issue #65.
+- For en-US, use the sumo-linter index. For other locales, `article-lists/<locale>.json` holds the public Thunderbird articles. To make a new list, run `node scrape.mjs --base https://support.mozilla.org --products thunderbird --locale XX --list-only --profile /tmp/anon-profile` in `sumo-linter/tools/scrape`. It needs no login and no source scrape.
 - Do not call the SUMO API with `curl`. A Fastly client challenge blocks it. Use the sumo-linter scraper, which runs in a real browser.
 - Matomo has data for site 8 only from 2026-05-29. Until 2027-05-29, a "last year" report contains less than one year of data.
 - Matomo page URLs that are not in the index (old or renamed slugs) are not in the CSV files.
-- Matomo keeps only the busiest URLs in an archived report and puts the rest in an "Others" row. An article with `in_report` set to `no` has an unknown visit count, not zero.
+- Matomo keeps only the busiest URLs in an archived report and puts the rest in an "Others" row. For this reason, the script adds up daily reports, which have fewer hidden rows. It keeps them in `raw/daily/` (about 0.5 MB to 2.2 MB per day) and downloads only the days that are missing. An article with `in_report` set to `no` has an unknown visit count, not zero.
+- Italian (`it`) KB pages have almost no visits in Matomo (111 since October), but other Italian pages have 36,060. The cause is not known.
 - Ad hoc segments (filters that you send with an API call) return 0 on this Matomo instance, because it does not process them.
 
 ## Project rules

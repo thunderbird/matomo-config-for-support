@@ -1,0 +1,1154 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird --list-only (anonymous)",
+  "sumo_linter_commit": "7a6efb27134cf4c58fd4457091e00fd1225a48f2",
+  "date": "2026-12-01",
+  "base": "https://support.mozilla.org",
+  "locale": "ja",
+  "count": 143,
+  "articles": [
+    {
+      "slug": "what-mozilla-maintenance-service",
+      "title": "Mozilla Maintenance Service とは？",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "how-do-i-create-screenshot-my-problem",
+      "title": "問題のスクリーンショットを作成するには",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "faq-changing-imap-pop",
+      "title": "FAQ - IMAP から POP に変更する方法",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "updating-thunderbird",
+      "title": "Thunderbird の更新",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "troubleshoot-mode-thunderbird",
+      "title": "Thunderbird のトラブルシューティングモード",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "signatures",
+      "title": "署名について",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "keyboard-shortcuts-tb",
+      "title": "Thunderbird のキーボードショートカット",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "archived-messages",
+      "title": "メッセージの保管",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "global-search",
+      "title": "グローバル検索",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "thunderbird-software-update-failed",
+      "title": "Thunderbird ソフトウェアの更新に失敗しました",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "cannot-receive-messages",
+      "title": "メッセージを受信できない",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "mozilla-crash-reporter-tb",
+      "title": "Mozilla クラッシュレポーター TB",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "cannot-send-messages",
+      "title": "メッセージが送信できない",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "using-identities",
+      "title": "差出人情報を使用する",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "imap-synchronization",
+      "title": "IMAP による同期",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "creating-newsgroup-account",
+      "title": "ニュースグループアカウントの作成",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "manual-account-configuration",
+      "title": "アカウントの手動設定",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "customizing-the-start-page",
+      "title": "Thunderbird のスタートページのカスタマイズ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "using-multiple-profiles",
+      "title": "複数のプロファイルを使用する",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "make-thunderbird-default-mail-client",
+      "title": "Thunderbird を既定のメールクライアントにする",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "moving-thunderbird-data-to-a-new-computer",
+      "title": "Thunderbird のデータを新しいコンピューターに移動する",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "switching-thunderbird",
+      "title": "Thunderbird への移行",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "thunderbird-add-ons-frequently-asked-questions",
+      "title": "Thunderbird アドオンについてのよくある質問",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "changing-imap-pop",
+      "title": "IMAP から POP への変更",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "message-list-columns",
+      "title": "メッセージリストに表示する列",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "hyperlinks-in-messages-not-working",
+      "title": "メッセージ中のハイパーリンクが機能しない",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "compacting-folders",
+      "title": "フォルダーの最適化",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "names-bug-no-email-addresses-are-displayed",
+      "title": "名前は表示されるがメールアドレスは表示されない",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "quick-filter-toolbar",
+      "title": "クイックフィルターバー",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "protect-your-thunderbird-passwords-master-password",
+      "title": "Thunderbird のパスワードをマスターパスワードで保護する",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "keyboard-shortcuts-searching",
+      "title": "検索機能のキーボードショートカット",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "thunderbird-and-gmail",
+      "title": "Thunderbird で Gmail を使う",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "thunderbird-and-hotmail",
+      "title": "Thunderbird で Hotmail を使う",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "thunderbird-crashes",
+      "title": "Thunderbird がクラッシュする",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "thunderbird-makes-unrequested-connections",
+      "title": "Thunderbird で要求していない通信が行われる",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "configuration-options-accounts",
+      "title": "アカウントに関する設定項目",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "configuration-options-attachments",
+      "title": "添付ファイルに関する設定項目",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "configuration-options-identity",
+      "title": "差出人情報に関する設定項目",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "configuring-lightning",
+      "title": "Lightning の設定を行う",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "lightning-user-interface",
+      "title": "Lightning のユーザインタフェース",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "changing-calendar-preferences",
+      "title": "カレンダーの設定を変更する",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "creating-a-new-event-or-task",
+      "title": "新しい予定や ToDo を作成する",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "creating-a-recurring-event",
+      "title": "繰り返される予定を作成する",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "changing-date-or-time-event",
+      "title": "予定の日時を変更する",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "working-events",
+      "title": "予定を操作する",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "inviting-other-people-events",
+      "title": "他の人を予定に招待する",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "creating-new-calendars",
+      "title": "新しいカレンダーを作成する",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "adding-a-holiday-calendar",
+      "title": "休日カレンダーを追加する",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "exporting-and-sharing-a-calendar",
+      "title": "カレンダーのエクスポートや共有を行う",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "using-lightning-google-calendar",
+      "title": "Lightning で Google カレンダーを使用する",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "blocking-sender",
+      "title": "送信者のブロック",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "rebuilding-global-database",
+      "title": "グローバル検索データベースの再構築",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "filelink-large-attachments",
+      "title": "大きな添付ファイルのための Filelink 機能",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "display-thunderbird-menus-and-toolbar",
+      "title": "Thunderbird のメニューとツールバーを表示する",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "add-search-engine-open-search",
+      "title": "検索バーに検索エンジンを追加する",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "open-search",
+      "title": "Open Search (ウェブで検索をする)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "how-install-and-use-another-language-dictionary-th",
+      "title": "Thunderbird で辞書に他言語を追加して使用する方法",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "ignore-threads",
+      "title": "スレッド単位で無視する",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "profiles-where-thunderbird-stores-user-data",
+      "title": "Thunderbird のプロファイル",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "installing-thunderbird-windows",
+      "title": "Thunderbird を Windows にインストールする",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "addressing-email",
+      "title": "メールの宛先を入力する",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "what-winmaildat-attachment",
+      "title": "添付ファイルの winmail.dat とは何か？",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "organize-your-messages-using-filters",
+      "title": "フィルター機能でメッセージを管理する",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "installing-thunderbird-linux",
+      "title": "Thunderbird を Linux にインストールする",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "thunderbird-and-junk-spam-messages",
+      "title": "Thunderbird と迷惑メール",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "how-customize-toolbars",
+      "title": "Thunderbird のツールバーのカスタマイズ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "switch-pop-imap-account",
+      "title": "POP アカウントを IMAP アカウントに切り替える",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "how-use-virtual-card-vcard",
+      "title": "電子名刺 (vCard) の使い方",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "vacation-response",
+      "title": "不在時の自動返信",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "digitally-signing-and-encrypting-messages",
+      "title": "メッセージのデジタル署名と暗号化",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "cannot-delete-messages",
+      "title": "Thunderbird でメッセージが削除できない",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "installing-thunderbird-on-mac",
+      "title": "Thunderbird を Mac にインストールする",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "how-use-attachments",
+      "title": "添付ファイルの扱い方",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "remote-content-in-messages",
+      "title": "メッセージ内のリモートコンテンツ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "how-customize-new-mail-sound",
+      "title": "新着メールの通知音をカスタマイズするには",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "sending-and-receiving-messages-thunderbird",
+      "title": "Thunderbird のメッセージの送信と受信",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "config-editor",
+      "title": "設定エディター",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "thunderbird-and-logjam",
+      "title": "Thunderbird と Logjam 攻撃",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "avoid-and-report-mozilla-tech-support-scams",
+      "title": "技術サポート詐欺を避け、Mozilla に報告する",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "get-latest-version-thunderbird-windows-xp-vista",
+      "title": "Windows XP や Vista で Thunderbird の最新バージョンを入手するには？",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "how-create-and-use-mailing-lists-thunderbird",
+      "title": "Thunderbird でのアドレスリストの作成と使い方",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "new-email-address",
+      "title": "新しいメールアドレスの取得",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "instant-messaging-and-chat",
+      "title": "インスタントメッセージとチャット",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "how-subscribe-news-feeds-and-blogs",
+      "title": "ニュースとブログのフィードを購読するには",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "switching-folder-pane-view",
+      "title": "フォルダーペインの表示切り替え",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "uninstall-thunderbird",
+      "title": "Thunderbird をコンピュータからアンインストールする",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "using-saved-searches",
+      "title": "検索フォルダの使い方",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "thunderbird-accessibility-features",
+      "title": "Thunderbird のアクセシビリティ機能",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "thunderbird-faq",
+      "title": "Thunderbird についてのよくある質問",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "installing-addon-thunderbird",
+      "title": "Thunderbird でアドオンをインストールする",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "password-manager-remember-delete-change-tb",
+      "title": "パスワードマネージャー - Thunderbird でパスワードを記憶、削除、変更する",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "find-what-version-thunderbird-you-are-using",
+      "title": "使用中の Thunderbird のバージョンの確認方法",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "thunderbird-mac-os-x-106107108",
+      "title": "Thunderbird は Mac OS X の 10.6、10.7、10.8 のサポートを終了しました",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "calendar-updates-issues-thunderbird",
+      "title": "Thunderbird のカレンダーアドオン更新の問題",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "your-hardware-no-longer-supported-tb",
+      "title": "ご使用のハードウェアは Thunderbird の動作対象外です",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "how-change-thunderbird-layout",
+      "title": "Thunderbird のレイアウト変更方法",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "thunderbird-end-support-xp-and-vista",
+      "title": "Thunderbird は XP と Vista のサポートを終了しました",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "unable-install-add-on-extension-theme-thunderbird",
+      "title": "Thunderbird にアドオン (拡張機能またはテーマ) がインストールできない",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "thunderbird-78-faq",
+      "title": "Thunderbird 78 FAQ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "unable-launch-older-version-profile",
+      "title": "古いバージョンの Thunderbird を起動するとプロファイルが使えない",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "introduction-to-e2e-encryption",
+      "title": "Thunderbird におけるエンドツーエンド暗号化の紹介",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "policies-extensions-locked",
+      "title": "アドオン (拡張機能やテーマ) をアンインストールできない",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "difference-between-imap-and-pop3",
+      "title": "IMAP と POP3 の違い",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "permission-request-messages-thunderbird-extensions",
+      "title": "Thunderbird 拡張機能の権限要求メッセージ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "profile-manager-create-and-remove-thunderbird-profiles",
+      "title": "プロファイルマネージャーで Thunderbird プロファイルを作成または削除する",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "message-threading-thunderbird",
+      "title": "Thunderbird のメッセージスレッドで会話ごとにメッセージをグループ化する",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "thunderbird-export",
+      "title": "Thunderbird のプロファイルをエクスポートする",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "thunderbird-import",
+      "title": "設定とデータを Thunderbird にインポートする",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "microsoft-oauth-authentication-and-thunderbird-202",
+      "title": "Microsoft OAuth 認証と Thunderbird (2024年)",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "thunderbird-release",
+      "title": "Thunderbird Release チャンネル",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "thunderbird-and-exchange",
+      "title": "Thunderbird と Exchange",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "thunderbird-help-setup-account-e2ee",
+      "title": "メールアカウントにエンドツーエンド暗号化をセットアップする",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "設定とデータを Android 版 Thunderbird にインポートする",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "new-thunderbird-desktop",
+      "title": "Thunderbird デスクトップ版の新機能",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "profiling-thunderbird-performance",
+      "title": "Thunderbird のパフォーマンスのプロファイリング",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "thunderbird-128-nebula-faq",
+      "title": "Thunderbird 128 Nebula よくあるご質問",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "thunderbird-115-supernova-faq",
+      "title": "Thunderbird 115 Supernova よくある質問",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "thunderbird-and-yahoo",
+      "title": "Thunderbird と Yahoo",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "getting-started-thunderbird",
+      "title": "Thunderbird を始めよう",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "channel-choices-thunderbird-snap-and-flatpak",
+      "title": "Snap 版および Flatpak 版 Thunderbird のチャンネル選択",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "thunderbird-rosetta-macos",
+      "title": "macOS で Rosetta が原因で Thunderbird が起動しない問題の修正",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "tb-oauth",
+      "title": "Thunderbird 向けの OAuth2",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "thunderbird-beta",
+      "title": "Thunderbird ベータ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Thunderbird リリースノート - 新機能と既知の問題",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "thunderbird-desktop-and-thundermail",
+      "title": "デスクトップ版 Thunderbird と Thundermail",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "account-hub-thunderbird-desktop",
+      "title": "Thunderbird デスクトップ版のアカウントハブ",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "microsoft-ews-graph-migration",
+      "title": "Microsoft EWS から Graph への移行 2026年10月",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "unify-your-pop-email-accounts-global-inbox",
+      "title": "グローバル受信トレイで POP メールアカウントを統合する",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "close-tray-starting-154",
+      "title": "バージョン 154 からトレイに格納",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "custom-oauth-end-users",
+      "title": "エンドユーザー向けのカスタム OAuth",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "custom-oauth-advanced-users",
+      "title": "上級者向けのカスタム OAuth",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "tb-custom-oauth",
+      "title": "Thunderbird 向けのカスタム OAuth",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "new-email-notifications-thunderbird",
+      "title": "Thunderbird の新着メール通知",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "choosing-thunderbird-release-channel",
+      "title": "Thunderbird のリリースチャンネルを選択する方法",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "dedicated-profile-thunderbird-installation",
+      "title": "Thunderbird のインストールごとの専用プロファイル",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "thunderbird-daily",
+      "title": "Thunderbird デイリー",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Thunderbird Pro を使い始める",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "compacting-folders-potential-complications",
+      "title": "フォルダーの最適化 - 起こりうる問題",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "notifications-thunderbird",
+      "title": "アプリ内通知",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "managing-thunderbird-updates",
+      "title": "Thunderbird の更新を管理する",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "thunderbird-esr",
+      "title": "Thunderbird ESR",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "maildir-thunderbird",
+      "title": "Thunderbird での Maildir",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "appearance-panel-layout-message-list-card-view-tab",
+      "title": "外観パネル - レイアウト、メッセージリスト、カードビュー、テーブルビュー、並べ替えとスレッドの設定",
+      "products": [
+        "thunderbird"
+      ],
+      "locale": "ja"
+    }
+  ]
+}
