@@ -1,0 +1,186 @@
+rank,title,url,locale,visits,visits_main_url,pageviews,in_report
+1,Thunderbird and Junk / Spam Messages,https://support.mozilla.org/en-US/kb/thunderbird-and-junk-spam-messages,en-US,352307,352307,501829,yes
+2,Filelink for Large Attachments,https://support.mozilla.org/en-US/kb/filelink-large-attachments,en-US,54276,54266,64155,yes
+3,Compacting folders,https://support.mozilla.org/en-US/kb/compacting-folders,en-US,13362,13310,14449,yes
+4,Thunderbird add-ons - frequently asked questions,https://support.mozilla.org/en-US/kb/thunderbird-add-ons-frequently-asked-questions,en-US,12769,12749,16389,yes
+5,Remote Content in Messages,https://support.mozilla.org/en-US/kb/remote-content-in-messages,en-US,9381,9381,10618,yes
+6,Channel Choices for Thunderbird Snap and Flatpak,https://support.mozilla.org/en-US/kb/channel-choices-thunderbird-snap-and-flatpak,en-US,7865,7865,8348,yes
+7,Profiles - Where Thunderbird stores your messages and other user data,https://support.mozilla.org/en-US/kb/profiles-where-thunderbird-stores-user-data,en-US,7848,7657,8945,yes
+8,Keyboard shortcuts - perform common Thunderbird tasks quickly,https://support.mozilla.org/en-US/kb/keyboard-shortcuts-thunderbird,en-US,7775,2157,8567,yes
+9,Move Thunderbird data to a new computer,https://support.mozilla.org/en-US/kb/moving-thunderbird-data-to-a-new-computer,en-US,7090,6984,7902,yes
+10,Permission request messages for Thunderbird extensions,https://support.mozilla.org/en-US/kb/permission-request-messages-thunderbird-extensions,en-US,6171,6171,7253,yes
+11,Import settings and data into Thunderbird,https://support.mozilla.org/en-US/kb/thunderbird-import,en-US,6119,6075,7572,yes
+12,Thunderbird and Gmail,https://support.mozilla.org/en-US/kb/thunderbird-and-gmail,en-US,5511,5511,6287,yes
+13,Install Thunderbird on Linux,https://support.mozilla.org/en-US/kb/installing-thunderbird-linux,en-US,5380,5335,6390,yes
+14,Manual Account Configuration,https://support.mozilla.org/en-US/kb/manual-account-configuration,en-US,5326,5319,6126,yes
+15,Automatic Account Configuration,https://support.mozilla.org/en-US/kb/automatic-account-configuration,en-US,5123,5123,5755,yes
+16,Export your Thunderbird Profile,https://support.mozilla.org/en-US/kb/thunderbird-export,en-US,4984,4984,5763,yes
+17,Organize your messages with filters,https://support.mozilla.org/en-US/kb/organize-your-messages-using-filters,en-US,4907,4907,5327,yes
+18,Troubleshoot Mode Thunderbird,https://support.mozilla.org/en-US/kb/troubleshoot-mode-thunderbird,en-US,4492,4102,5036,yes
+19,OAuth2 for Thunderbird,https://support.mozilla.org/en-US/kb/tb-oauth,en-US,4409,4409,5068,yes
+20,Blocking a sender,https://support.mozilla.org/en-US/kb/blocking-sender,en-US,4049,4042,4534,yes
+21,Microsoft OAuth Authentication and Thunderbird in 2026,https://support.mozilla.org/en-US/kb/microsoft-oauth-authentication-and-thunderbird-202,en-US,4008,3966,4541,yes
+22,Setup your email account for using End-To-End Encryption,https://support.mozilla.org/en-US/kb/thunderbird-help-setup-account-e2ee,en-US,3880,3880,4494,yes
+23,Microsoft EWS to Graph Migration October 2026,https://support.mozilla.org/en-US/kb/microsoft-ews-graph-migration,en-US,3763,3763,4118,yes
+24,Ignoring threads,https://support.mozilla.org/en-US/kb/ignore-threads,en-US,3692,3692,4346,yes
+25,Signatures,https://support.mozilla.org/en-US/kb/signatures,en-US,3624,3624,3925,yes
+26,"OAuth2 Authentication for Yahoo, AOL and ATT",https://support.mozilla.org/en-US/kb/thunderbird-and-yahoo,en-US,3599,3593,4253,yes
+27,Install Thunderbird on Windows,https://support.mozilla.org/en-US/kb/installing-thunderbird-windows,en-US,3558,3558,4390,yes
+28,Introduction to End-to-end encryption in Thunderbird,https://support.mozilla.org/en-US/kb/introduction-to-e2e-encryption,en-US,3557,3557,4288,yes
+29,"Password Manager - Remember, delete and change passwords in Thunderbird",https://support.mozilla.org/en-US/kb/password-manager-remember-delete-change-tb,en-US,3467,3458,3868,yes
+30,Update Thunderbird to the latest version,https://support.mozilla.org/en-US/kb/updating-thunderbird,en-US,3249,3249,4050,yes
+31,Thunderbird and Microsoft protocols (Exchange and Graph),https://support.mozilla.org/en-US/kb/thunderbird-and-exchange,en-US,3085,3074,3645,yes
+32,Profile Manager - Create and remove Thunderbird profiles,https://support.mozilla.org/en-US/kb/profile-manager-create-and-remove-thunderbird-profiles,en-US,2915,2899,3273,yes
+33,Cannot send messages,https://support.mozilla.org/en-US/kb/cannot-send-messages,en-US,2891,2891,3382,yes
+34,Unable to use profile when you launch an older version of Thunderbird,https://support.mozilla.org/en-US/kb/unable-launch-older-version-profile,en-US,2829,2829,3276,yes
+35,How to select a Thunderbird release channel,https://support.mozilla.org/en-US/kb/choosing-thunderbird-release-channel,en-US,2816,2814,3377,yes
+36,Using Thunderbird with Google Calendar,https://support.mozilla.org/en-US/kb/using-lightning-google-calendar,en-US,2622,2586,3266,yes
+37,Cannot receive messages,https://support.mozilla.org/en-US/kb/cannot-receive-messages,en-US,2437,2434,2830,yes
+38,Import settings and data into Thunderbird for Android,https://support.mozilla.org/en-US/kb/thunderbird-android-import,en-US,2137,2137,2547,yes
+39,Install themes to change the look of Thunderbird,https://support.mozilla.org/en-US/kb/install-themes-change-look-thunderbird,en-US,1997,1997,2159,yes
+40,Getting Started with the Thunderbird main window (Supernova and newer),https://support.mozilla.org/en-US/kb/getting-started-thunderbird-main-window-supernova,en-US,1896,1896,2219,yes
+41,Thunderbird ESR,https://support.mozilla.org/en-US/kb/thunderbird-esr,en-US,1875,1875,2149,yes
+42,Get started with Thunderbird,https://support.mozilla.org/en-US/kb/getting-started-thunderbird,en-US,1758,1713,2084,yes
+43,Installing an Add-on in Thunderbird,https://support.mozilla.org/en-US/kb/installing-addon-thunderbird,en-US,1731,1731,2009,yes
+44,Archived Messages,https://support.mozilla.org/en-US/kb/archived-messages,en-US,1685,1679,1856,yes
+45,Instructions for obtaining a personal S/MIME certificate by creating a CSR,https://support.mozilla.org/en-US/kb/instructions-smime-certificate-using-csr,en-US,1667,1667,2192,yes
+46,"Thunderbird and Microsoft email (Office365, Hotmail, outlook.com, etc)",https://support.mozilla.org/en-US/kb/thunderbird-and-hotmail,en-US,1666,1666,1922,yes
+47,How to change the Thunderbird layout,https://support.mozilla.org/en-US/kb/how-change-thunderbird-layout,en-US,1662,1662,1772,yes
+48,Custom OAuth for Thunderbird,https://support.mozilla.org/en-US/kb/tb-custom-oauth,en-US,1586,1586,1990,yes
+49,OpenPGP in Thunderbird - HOWTO and FAQ,https://support.mozilla.org/en-US/kb/openpgp-thunderbird-howto-and-faq,en-US,1561,1561,1809,yes
+50,Configuration Options for Accounts,https://support.mozilla.org/en-US/kb/configuration-options-accounts,en-US,1493,1493,1632,yes
+51,Message threading in Thunderbird - keep messages grouped by conversation,https://support.mozilla.org/en-US/kb/message-threading-thunderbird,en-US,1482,1482,1600,yes
+52,"Appearance Panel - Layout, Message List, Card View, Table View, Sorting and Threading settings",https://support.mozilla.org/en-US/kb/appearance-panel-layout-message-list-card-view-tab,en-US,1466,1466,1619,yes
+53,New in Thunderbird Desktop,https://support.mozilla.org/en-US/kb/new-thunderbird-desktop,en-US,1406,1406,1618,yes
+54,Install Thunderbird on Mac,https://support.mozilla.org/en-US/kb/installing-thunderbird-on-mac,en-US,1398,1398,1611,yes
+55,How to create and use mailing lists on Thunderbird,https://support.mozilla.org/en-US/kb/how-create-and-use-mailing-lists-thunderbird,en-US,1388,1388,1531,yes
+56,Use multiple profiles in Thunderbird,https://support.mozilla.org/en-US/kb/using-multiple-profiles,en-US,1350,1350,1513,yes
+57,IMAP Synchronization,https://support.mozilla.org/en-US/kb/imap-synchronization,en-US,1344,1344,1472,yes
+58,New Email Address,https://support.mozilla.org/en-US/kb/new-email-address,en-US,1249,1249,1465,yes
+59,Customize Date and Time formats in Thunderbird,https://support.mozilla.org/en-US/kb/customize-date-time-formats-thunderbird,en-US,1223,1223,1433,yes
+60,Protect your Thunderbird passwords with a Primary Password,https://support.mozilla.org/en-US/kb/protect-your-thunderbird-passwords-primary-password,en-US,1187,1123,1363,yes
+61,Switch from POP to IMAP account,https://support.mozilla.org/en-US/kb/switch-pop-imap-account,en-US,1174,1169,1350,yes
+62,Rebuilding the Global Database,https://support.mozilla.org/en-US/kb/rebuilding-global-database,en-US,1146,1117,1356,yes
+63,Send and receive messages in Thunderbird,https://support.mozilla.org/en-US/kb/sending-and-receiving-messages-thunderbird,en-US,1141,1124,1286,yes
+64,Thunderbird Release,https://support.mozilla.org/en-US/kb/thunderbird-release,en-US,1120,1120,1337,yes
+65,Config Editor,https://support.mozilla.org/en-US/kb/config-editor,en-US,992,981,1100,yes
+66,How to Subscribe to News Feeds and Blogs,https://support.mozilla.org/en-US/kb/how-subscribe-news-feeds-and-blogs,en-US,902,902,1008,yes
+67,Global Search,https://support.mozilla.org/en-US/kb/global-search,en-US,844,844,914,yes
+68,Account Hub for Thunderbird Desktop,https://support.mozilla.org/en-US/kb/account-hub-thunderbird-desktop,en-US,825,825,913,yes
+69,Thunderbird for Desktop and Thundermail,https://support.mozilla.org/en-US/kb/thunderbird-desktop-and-thundermail,en-US,822,822,956,yes
+70,Thunderbird Telemetry,https://support.mozilla.org/en-US/kb/thunderbird-telemetry,en-US,816,816,940,yes
+71,Prerequisite for sending an encrypted email message,https://support.mozilla.org/en-US/kb/thunderbird-help-cannot-encrypt,en-US,782,782,916,yes
+72,FAQ Changing IMAP to POP,https://support.mozilla.org/en-US/kb/faq-changing-imap-pop,en-US,779,779,879,yes
+73,How to Use Attachments,https://support.mozilla.org/en-US/kb/how-use-attachments,en-US,765,765,838,yes
+74,Using Identities,https://support.mozilla.org/en-US/kb/using-identities,en-US,721,721,786,yes
+75,Switching the folder pane view,https://support.mozilla.org/en-US/kb/switching-folder-pane-view,en-US,704,704,760,yes
+76,Display the Thunderbird menus and toolbar,https://support.mozilla.org/en-US/kb/display-thunderbird-menus-and-toolbar,en-US,673,673,757,yes
+77,Thunderbird Accessibility Features,https://support.mozilla.org/en-US/kb/thunderbird-accessibility-features,en-US,614,614,713,yes
+78,Custom OAuth for end users,https://support.mozilla.org/en-US/kb/custom-oauth-end-users,en-US,613,613,726,yes
+79,Thunderbird FAQ,https://support.mozilla.org/en-US/kb/thunderbird-faq,en-US,606,606,710,yes
+80,Switching to Thunderbird,https://support.mozilla.org/en-US/kb/switching-thunderbird,en-US,586,586,703,yes
+81,Quick Filter Toolbar,https://support.mozilla.org/en-US/kb/quick-filter-toolbar,en-US,570,570,616,yes
+82,New email notifications in Thunderbird,https://support.mozilla.org/en-US/kb/new-email-notifications-thunderbird,en-US,555,555,616,yes
+83,Getting Started with Thunderbird Pro,https://support.mozilla.org/en-US/kb/getting-started-thunderbird-pro,en-US,547,547,640,yes
+84,Unify your POP email accounts with a global inbox,https://support.mozilla.org/en-US/kb/unify-your-pop-email-accounts-global-inbox,en-US,518,518,572,yes
+85,Hyperlinks in messages do not work,https://support.mozilla.org/en-US/kb/hyperlinks-in-messages-not-working,en-US,514,510,622,yes
+86,Thunderbird Beta,https://support.mozilla.org/en-US/kb/thunderbird-beta,en-US,493,493,570,yes
+87,Message Tags - Categorize your email in Thunderbird,https://support.mozilla.org/en-US/kb/message-tags,en-US,466,457,504,yes
+88,Uninstall Thunderbird from your computer,https://support.mozilla.org/en-US/kb/uninstall-thunderbird,en-US,462,462,751,yes
+89,Find what version of Thunderbird you are using,https://support.mozilla.org/en-US/kb/find-what-version-thunderbird-you-are-using,en-US,455,455,509,yes
+90,What is the winmail.dat attachment?,https://support.mozilla.org/en-US/kb/what-winmaildat-attachment,en-US,434,434,511,yes
+91,Maildir in Thunderbird,https://support.mozilla.org/en-US/kb/maildir-thunderbird,en-US,427,427,484,yes
+92,Create new calendars,https://support.mozilla.org/en-US/kb/creating-new-calendars,en-US,391,382,427,yes
+93,Make Thunderbird the Default Mail Client,https://support.mozilla.org/en-US/kb/make-thunderbird-default-mail-client,en-US,371,371,404,yes
+94,Custom OAuth for advanced users,https://support.mozilla.org/en-US/kb/custom-oauth-advanced-users,en-US,362,362,481,yes
+95,OpenPGP Recipient Alias Configuration,https://support.mozilla.org/en-US/kb/openpgp-recipient-alias-configuration,en-US,360,360,414,yes
+96,Mozilla Crash Reporter TB,https://support.mozilla.org/en-US/kb/mozilla-crash-reporter-tb,en-US,350,336,387,yes
+97,The difference between IMAP and POP3,https://support.mozilla.org/en-US/kb/difference-between-imap-and-pop3,en-US,334,334,360,yes
+98,Vacation Response,https://support.mozilla.org/en-US/kb/vacation-response,en-US,330,330,375,yes
+99,Digitally Signing and Encrypting Messages,https://support.mozilla.org/en-US/kb/digitally-signing-and-encrypting-messages,en-US,328,321,392,yes
+100,Addressing an Email,https://support.mozilla.org/en-US/kb/addressing-email,en-US,327,327,349,yes
+101,Export and share a calendar,https://support.mozilla.org/en-US/kb/exporting-and-sharing-a-calendar,en-US,321,321,367,yes
+102,Cannot delete messages,https://support.mozilla.org/en-US/kb/cannot-delete-messages,en-US,311,311,339,yes
+103,Using Saved Searches,https://support.mozilla.org/en-US/kb/using-saved-searches,en-US,308,308,333,yes
+104,Message List Columns,https://support.mozilla.org/en-US/kb/message-list-columns,en-US,306,306,344,yes
+105,How to Customize Toolbars,https://support.mozilla.org/en-US/kb/how-customize-toolbars,en-US,301,301,326,yes
+106,Configuration Options for Attachments,https://support.mozilla.org/en-US/kb/configuration-options-attachments,en-US,297,297,347,yes
+107,Close to tray starting in 154,https://support.mozilla.org/en-US/kb/close-tray-starting-154,en-US,296,296,322,yes
+108,Unable to uninstall add-ons (extensions or themes),https://support.mozilla.org/en-US/kb/policies-extensions-locked,en-US,283,283,338,yes
+109,Recover user data missing after Thunderbird update,https://support.mozilla.org/en-US/kb/recover-user-data-missing-after-thunderbird-update,en-US,268,268,302,yes
+110,How to disable or change the Thunderbird start page,https://support.mozilla.org/en-US/kb/how-disable-or-change-thunderbird-start-page,en-US,267,243,296,yes
+111,Dedicated profile per Thunderbird installation,https://support.mozilla.org/en-US/kb/dedicated-profile-thunderbird-installation,en-US,254,254,286,yes
+112,Thunderbird 115 Supernova FAQ,https://support.mozilla.org/en-US/kb/thunderbird-115-supernova-faq,en-US,239,239,267,yes
+113,Thunderbird 78 FAQ,https://support.mozilla.org/en-US/kb/thunderbird-78-faq,en-US,238,238,295,yes
+114,Instant Messaging and Chat,https://support.mozilla.org/en-US/kb/instant-messaging-and-chat,en-US,235,235,266,yes
+115,Adding a holiday calendar,https://support.mozilla.org/en-US/kb/adding-a-holiday-calendar,en-US,234,234,312,yes
+116,How can I send a large attachment?,https://support.mozilla.org/en-US/kb/how-can-i-send-large-attachment,en-US,223,223,250,yes
+117,Thunderbird Software Update Failed,https://support.mozilla.org/en-US/kb/thunderbird-software-update-failed,en-US,220,217,257,yes
+118,Getting started with the Thunderbird main window,https://support.mozilla.org/en-US/kb/getting-started-thunderbird-main-window,en-US,214,214,254,yes
+119,Upgrading from an older version of Thunderbird,https://support.mozilla.org/en-US/kb/upgrading-older-version-thunderbird,en-US,214,214,266,yes
+120,Thunderbird and OpenPGP Alias Keys,https://support.mozilla.org/en-US/kb/thunderbird-help-openpgp-alias,en-US,201,201,245,yes
+121,Thunderbird makes unrequested connections,https://support.mozilla.org/en-US/kb/thunderbird-makes-unrequested-connections,en-US,199,199,226,yes
+122,Create a new event or task,https://support.mozilla.org/en-US/kb/creating-a-new-event-or-task,en-US,196,196,216,yes
+123,"Advanced panel - System, network, updates, and other advanced settings in Thunderbird",https://support.mozilla.org/en-US/kb/advanced-panel-settings-in-thunderbird,en-US,192,192,209,yes
+124,Compacting folders - Potential complications,https://support.mozilla.org/en-US/kb/compacting-folders-potential-complications,en-US,185,185,215,yes
+125,Thunderbird release notes - What's new and known issues,https://support.mozilla.org/en-US/kb/thunderbird-release-notes-whats-new-and-known-issu,en-US,182,182,244,yes
+126,Primary Password is replacing Master Password in Thunderbird,https://support.mozilla.org/en-US/kb/primary-password-replacing-master-password-thunderbird,en-US,177,177,209,yes
+127,Changing IMAP to POP,https://support.mozilla.org/en-US/kb/changing-imap-pop,en-US,170,170,190,yes
+128,Custom OAuth for administrators,https://support.mozilla.org/en-US/kb/custom-oauth-administrators,en-US,169,169,205,yes
+129,Unified Toolbar,https://support.mozilla.org/en-US/kb/unified-toolbar,en-US,166,166,175,yes
+130,Profiling Thunderbird Performance,https://support.mozilla.org/en-US/kb/profiling-thunderbird-performance,en-US,165,165,178,yes
+131,Well known sources for downloading the Thunderbird email software,https://support.mozilla.org/en-US/kb/well-known-sources-for-downloading-thunderbird,en-US,163,163,202,yes
+132,Tables - Format messages with rows and columns,https://support.mozilla.org/en-US/kb/tables-format-messages-rows-and-columns,en-US,155,155,162,yes
+133,Thunderbird Daily,https://support.mozilla.org/en-US/kb/thunderbird-daily,en-US,150,150,177,yes
+134,Thunderbird Matrix Chat FAQ,https://support.mozilla.org/en-US/kb/thunderbird-matrix-chat-faq,en-US,143,143,157,yes
+135,Thunderbird Crashes,https://support.mozilla.org/en-US/kb/thunderbird-crashes,en-US,140,140,163,yes
+136,"Security panel - Junk, scam, antivirus, and password settings in Thunderbird",https://support.mozilla.org/en-US/kb/security-panel-settings-in-thunderbird,en-US,135,135,145,yes
+137,Glossary of Terms including types of Accounts,https://support.mozilla.org/en-US/kb/glossary-terms-including-types-accounts,en-US,128,111,137,yes
+138,How to Customize the New Mail Sound,https://support.mozilla.org/en-US/kb/how-customize-new-mail-sound,en-US,128,128,137,yes
+139,In-app Notifications,https://support.mozilla.org/en-US/kb/notifications-thunderbird,en-US,128,128,147,yes
+140,Keyboard Shortcuts for Searching,https://support.mozilla.org/en-US/kb/keyboard-shortcuts-searching,en-US,127,127,131,yes
+141,Unable to install add-ons (extensions or themes) in Thunderbird,https://support.mozilla.org/en-US/kb/unable-install-add-on-extension-theme-thunderbird,en-US,125,125,131,yes
+142,Privacy panel - Remote content and cookie settings in Thunderbird,https://support.mozilla.org/en-US/kb/privacy-panel-settings-in-thunderbird,en-US,124,124,132,yes
+143,Thunderbird and Comcast,https://support.mozilla.org/en-US/kb/thunderbird-and-comcast,en-US,121,121,142,yes
+144,Custom installation of Thunderbird on Windows,https://support.mozilla.org/en-US/kb/custom-installation-thunderbird-windows,en-US,120,120,139,yes
+145,Changing calendar preferences,https://support.mozilla.org/en-US/kb/changing-calendar-preferences,en-US,114,114,124,yes
+146,How to use a Virtual Card (vCard),https://support.mozilla.org/en-US/kb/how-use-virtual-card-vcard,en-US,111,111,123,yes
+147,Calendar updates issues with Thunderbird,https://support.mozilla.org/en-US/kb/calendar-updates-issues-thunderbird,en-US,108,108,124,yes
+148,How to Install and Use another Language in the Dictionary on Thunderbird,https://support.mozilla.org/en-US/kb/how-install-and-use-another-language-dictionary-th,en-US,107,100,119,yes
+149,Creating a Newsgroup Account,https://support.mozilla.org/en-US/kb/creating-newsgroup-account,en-US,101,101,110,yes
+150,Install the Thunderbird Pro Add-on in Thunderbird Desktop,https://support.mozilla.org/en-US/kb/install-thunderbird-pro-add-thunderbird-desktop,en-US,99,99,119,yes
+151,OpenPGP keys might be authentic or counterfeit,https://support.mozilla.org/en-US/kb/thunderbird-help-openpgp-counterfeit-key,en-US,96,96,102,yes
+152,Managing Thunderbird Updates,https://support.mozilla.org/en-US/kb/managing-thunderbird-updates,en-US,94,94,105,yes
+153,Work with events,https://support.mozilla.org/en-US/kb/working-events,en-US,94,94,102,yes
+154,userChrome.css and .js and userContent are unsupported,https://support.mozilla.org/en-US/kb/userchromecss-js-usercontent-unsupported,en-US,92,92,101,yes
+155,Thunderbird’s Scam Detection,https://support.mozilla.org/en-US/kb/thunderbirds-scam-detection,en-US,91,87,108,yes
+156,Configuration Options for Identity,https://support.mozilla.org/en-US/kb/configuration-options-identity,en-US,88,85,90,yes
+157,Open Search,https://support.mozilla.org/en-US/kb/open-search,en-US,88,88,96,yes
+158,Verify a Mozilla Thunderbird installation package,https://support.mozilla.org/en-US/kb/verifying-thunderbird-software-package,en-US,79,79,93,yes
+159,Thunderbird and Logjam,https://support.mozilla.org/en-US/kb/thunderbird-and-logjam,en-US,76,76,87,yes
+160,Fix Thunderbird not opening on macOS due to Rosetta,https://support.mozilla.org/en-US/kb/thunderbird-rosetta-macos,en-US,76,76,84,yes
+161,How can I get the latest version of Thunderbird on Windows XP or Vista?,https://support.mozilla.org/en-US/kb/get-latest-version-thunderbird-windows-xp-vista,en-US,75,73,94,yes
+162,Thunderbird and AT&T,https://support.mozilla.org/en-US/kb/thunderbird-and-att,en-US,74,72,89,yes
+163,Inviting Other People to Events,https://support.mozilla.org/en-US/kb/inviting-other-people-events,en-US,72,72,81,yes
+164,Enable email invitations for CalDAV servers configured to do serverside scheduling,https://support.mozilla.org/en-US/kb/enable-email-invitations-caldav-servers-configured,en-US,70,70,77,yes
+165,Add Search Engine to Open Search,https://support.mozilla.org/en-US/kb/add-search-engine-open-search,en-US,67,67,80,yes
+166,New in Thunderbird 102,https://support.mozilla.org/en-US/kb/new-thunderbird-102,en-US,62,62,71,yes
+167,Lightning User Interface,https://support.mozilla.org/en-US/kb/lightning-user-interface,en-US,59,59,61,yes
+168,Names but no Email Addresses are Displayed,https://support.mozilla.org/en-US/kb/names-bug-no-email-addresses-are-displayed,en-US,58,58,65,yes
+169,Dangerous directories,https://support.mozilla.org/en-US/kb/dangerous-directories-Thunderbird-account-settings,en-US,56,56,62,yes
+170,Thunderbird 128 Nebula FAQ,https://support.mozilla.org/en-US/kb/thunderbird-128-nebula-faq,en-US,56,56,64,yes
+171,New in Thunderbird 115 Supernova,https://support.mozilla.org/en-US/kb/new-thunderbird-115-supernova,en-US,47,47,48,yes
+172,Using OpenPGP secret keys that advertise features that are not supported by Thunderbird,https://support.mozilla.org/en-US/kb/openpgp-secret-keys-with-unsupported-feature-flags,en-US,43,43,58,yes
+173,Configuring Lightning,https://support.mozilla.org/en-US/kb/configuring-lightning,en-US,40,40,42,yes
+174,Thunderbird and Sympatico,https://support.mozilla.org/en-US/kb/thunderbird-and-sympatico,en-US,38,38,45,yes
+175,Create a recurring event,https://support.mozilla.org/en-US/kb/creating-a-recurring-event,en-US,37,37,40,yes
+176,"Thunderbird support has ended for Mac OS X 10.6, 10.7 and 10.8",https://support.mozilla.org/en-US/kb/thunderbird-osx,en-US,35,35,56,yes
+177,Thunderbird end of Support for XP and Vista,https://support.mozilla.org/en-US/kb/thunderbird-end-support-xp-and-vista,en-US,24,24,26,yes
+178,New in Thunderbird 128 Nebula,https://support.mozilla.org/en-US/kb/new-thunderbird-128-nebula,en-US,23,23,25,yes
+179,Change the date or time of an event,https://support.mozilla.org/en-US/kb/changing-date-or-time-event,en-US,19,19,19,yes
+180,Support for add-ons using Experiment APIs in Thunderbird,https://support.mozilla.org/en-US/kb/experiment-add-on-support,en-US,14,14,17,yes
+181,Your hardware is no longer supported by Thunderbird,https://support.mozilla.org/en-US/kb/your-hardware-no-longer-supported-tb,en-US,10,10,10,yes
+182,Unsafe properties of OpenPGP keys might be ignored,https://support.mozilla.org/en-US/kb/openpgp-unsafe-key-properties-ignored,en-US,2,2,2,yes
+183,Avoid and report Mozilla tech support scams,https://support.mozilla.org/en-US/kb/avoid-and-report-mozilla-tech-support-scams,en-US,0,0,0,no
+184,How do I create a screenshot of my problem?,https://support.mozilla.org/en-US/kb/how-do-i-create-screenshot-my-problem,en-US,0,0,0,no
+185,What is the Mozilla Maintenance Service?,https://support.mozilla.org/en-US/kb/what-mozilla-maintenance-service,en-US,0,0,0,no
