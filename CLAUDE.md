@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+This file provides guidance to Claude Code (claude.ai/code) for work on the code in this repository.
 
 ## Purpose
 
@@ -29,7 +29,7 @@ The script also saves the full Matomo responses in `raw/<today>/`, which git ign
 - Matomo has data for site 8 only from 2026-05-29. Until 2027-05-29, a "last year" report contains less than one year of data.
 - Matomo page URLs that are not in the index (old or renamed slugs) are not in the CSV files.
 - Matomo keeps only the busiest URLs in an archived report and puts the rest in an "Others" row. For this reason, the script adds up daily reports, which have fewer hidden rows. It keeps them in `raw/daily/` (about 0.5 MB to 2.2 MB per day) and downloads only the days that are missing. An article with `in_report` set to `no` has an unknown visit count, not zero.
-- Italian (`it`) KB pages have almost no visits in Matomo (111 since October), but other Italian pages have 36,060. The cause is not known.
+- Italian (`it`) KB pages have almost no visits in Matomo (111 since October), but other Italian pages have 36,060. On 2026-12-11 a browser check showed that the Italian Thunderbird article does not load the Matomo tag. The en-US and de articles load it. Until the SUMO team fixes this, the Italian numbers are too low. Issue #6 tracks the follow-up.
 - Ad hoc segments (filters that you send with an API call) return 0 on this Matomo instance, because it does not process them.
 
 ## Project rules
