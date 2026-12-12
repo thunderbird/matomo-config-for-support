@@ -42,7 +42,7 @@ To repeat the en-US monthly views report, first download the missing days. Run `
 
 ## Repeat the top 20 articles report
 
-To repeat the report on the top 20 en-US articles, update `raw/daily` as in the monthly views report. Then run `uv run scripts/en_us_top_articles.py ../sumo-linter/corpus/index.public.json reports --today <date> --top 20`. The script writes `en-us-top-articles_<date>.png`, `en-us-top-articles-table_<date>.md`, and a JSON file with the daily views per article, and it prints the spike days. Copy the table and the spikes into a new `reports/en-us-top-articles_<date>.md`, using the 2026-12-11 report as the model. For the Android report, add `--product thunderbird-android`. SUMO has only 14 en-US Android articles, so the report covers all 14.
+To repeat the report on the top 20 en-US articles, update `raw/daily` as in the monthly views report. Then run `uv run scripts/en_us_top_articles.py ../sumo-linter/corpus/index.public.json reports --today <date> --top 20`. The script writes `en-us-top-articles_<date>.png`, `en-us-top-articles-table_<date>.md`, and a JSON file with the daily views per article, and it prints the spike days. Copy the table and the spikes into a new `reports/en-us-top-articles_<date>.md`, using the 2026-12-11 report as the model. The Desktop graph draws release dates from Mozilla product details, and `--no-releases` turns this off. For the Android report, add `--product thunderbird-android`, which draws no release dates. SUMO has only 14 en-US Android articles, so the report covers all 14.
 
 ## Project rules
 
