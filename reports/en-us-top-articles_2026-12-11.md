@@ -45,14 +45,33 @@ Change compares the daily average of July with the daily average of November. Ju
 
 ## Spike days that happen together
 
-- On 2026-06-30, three articles spiked at the same time: the snap and flatpak article, the Linux install article (145 views) and the export article (104 views). A release or a news post that day is a possible cause.
-- From 2026-11-12 to 2026-11-16, four articles spiked: update (119 views), Windows install (90), import (170) and export (128 on 11-15). A release in this period is a possible cause.
+- On 2026-06-30, three articles spiked at the same time: the snap and flatpak article, the Linux install article (145 views) and the export article (104 views). Release 140.12.1 came out on that day.
+- From 2026-11-12 to 2026-11-16, four articles spiked: update (119 views), Windows install (90), import (170) and export (128 on 11-15). Releases 160.0 and 153.7.0 came out on 2026-11-10. Only the spikes on 11-12 are within two days of that release.
 - From 2026-08-28 to 2026-09-03, the Yahoo OAuth article had a run of 7 spike days, with a peak of 132 views on 2026-09-01. The cause is unknown.
 - The other spikes are single days, for example the permission request article on 2026-09-03 and 2026-09-14, and the manual account configuration article on 2026-08-24 and 2026-10-06 and 10-09.
+
+## Release dates
+
+The release dates come from Mozilla's public release data (`product-details.mozilla.org`, files `thunderbird_history_major_releases.json` and `thunderbird_history_stability_releases.json`). For this test, a spike day counts as release-related if it falls 0 to 2 days after a Desktop release. The report has 41 spike days. 18 of them (44 percent) are release-related. 36 percent of all days in the period are within 0 to 2 days after a release. The link between spikes and releases is therefore weak overall.
+
+These spike days follow a release closely:
+
+| Spike day | Article | Release |
+| --- | --- | --- |
+| 2026-06-17 | Profiles | 152.0 and 140.12.0 on 06-16 |
+| 2026-06-30 | Snap and flatpak, Linux install, export | 140.12.1 on 06-30 |
+| 2026-08-04 and 08-05 | Snap and flatpak | 153.0.2 on 08-04 |
+| 2026-08-19 | Profiles | 154.0, 153.1.0 and 140.14.0 on 08-18 |
+| 2026-09-01 to 09-03 | Yahoo OAuth | 155.0, 153.2.0 and 140.15.0 on 09-01 |
+| 2026-09-10 | Add-ons FAQ | 155.0.1 on 09-09 |
+| 2026-11-12 | Update, Windows install | 160.0 and 153.7.0 on 11-10 |
+| 2026-11-25 | Export | 161.0 and 153.8.0 on 11-24 |
+| 2026-12-08 | Import | 162.0 and 153.9.0 on 12-08 |
+
+These spikes have no release in the 2 days before them: the Yahoo spikes on 2026-08-29 to 08-31, the import, export and update spikes on 2026-11-13 to 11-16, the manual account configuration spikes on 2026-10-06 and 10-09, and the decay days after the snap and flatpak surges. Most releases show no spike, for example 156.0 on 2026-09-15 and 158.0 on 2026-10-13. The report does not show that releases cause spikes.
 
 ## Notes
 
 - Matomo has data for site 8 only from 2026-06-15, so June and December are partial months.
 - Matomo keeps the busiest URLs in its archived reports. The script adds up daily reports, which hide fewer rows. An article with a hidden row can have more views than the table shows.
-- The link between spikes and releases is not tested. Release dates are not in the data.
 - To make this report again, follow the steps under "Repeat the top 20 articles report" in `CLAUDE.md`.
