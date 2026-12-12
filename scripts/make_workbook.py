@@ -118,7 +118,7 @@ def add_notes(wb):
         "visits_main_url: visits to the URL without a query string. This is a lower bound.",
         "pageviews: sum of pageviews over all URLs of the article.",
         "in_report: 'no' means that Matomo has no row for the article, because it put low-traffic URLs in an 'Others' row. The visit count is unknown, not zero.",
-        "Matomo has data for site 8 only from 2026-05-29, so 'last-year' contains less than one year of data.",
+        "Matomo has data for site 8 only from 2026-06-15, so 'last-year' contains less than one year of data.",
         "Raw data: https://github.com/thunderbird/matomo-config-for-support/releases",
     ]:
         ws.append([line])

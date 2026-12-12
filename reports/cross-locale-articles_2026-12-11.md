@@ -168,7 +168,7 @@ Counts for each number of locales with views:
 
 ## Notes
 
-- Matomo has data for site 8 only from 2026-05-29. The tables cover about 6 months.
+- Matomo has data for site 8 only from 2026-06-15. The tables cover about 6 months.
 - An article with views in only one locale is an en-US article in every case. All 70 have views in en-US and none of the translated locales. No translated locale has an article without an English original. Some of these 70 articles can have translations without the tag.
 - A dash has three possible causes. The locale has no translation of the article, the page does not load the Matomo tag, or nobody visited the page.
 - A check on 2026-12-12 tested the second cause. Each locale's article list has articles with zero views in 2026, and these articles exist as translations. The check loaded a sample of these pages and looked for the Matomo script in the page HTML. It also loaded one article with many views in each locale as a control.
