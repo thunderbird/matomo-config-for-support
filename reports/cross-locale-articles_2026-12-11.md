@@ -185,6 +185,8 @@ Counts for each number of locales with views:
 
 - None of the 63 sampled zero-view pages loads the tag, and all 7 control pages load it. In this sample, a missing tag explains every dash for an article that is in the locale's list. The tag is present on some articles and missing on others in the same locale. The cause is unknown and needs an answer from the SUMO team (#6).
 - Views on pages without the tag are not counted. The numbers in this report, in #8, and in #9 are therefore too low. The article ranking can also change when the tag is added to more pages.
+- Many translation views are views of the English article under a locale URL. SUMO shows the English article at `/<locale>/kb/<slug>` while no translation exists, and this page has the tag. When SUMO publishes an AI translation (7 days after SuMo Bot creates it), the page has no tag, and the views stop. Locale counts can therefore decline without a change in real traffic. Issue #6 has the evidence.
+- The missing tag comes from the SUMO source: the tag check reads `document.products.all()`, and translation documents often have no products of their own. Issue #14 has a draft of the fix.
 - A dash for an article that is not in the locale's list can still mean that no translation exists. The check does not cover these articles.
 - The Japanese article list uses the English slugs, so Japanese articles are matched by slug.
 - The junk and spam article has no views in ja or de. Make sure that the Japanese and German article lists include a translation of it.
