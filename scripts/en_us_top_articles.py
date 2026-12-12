@@ -11,7 +11,7 @@ For --product thunderbird-android the file names contain "android" after "en-us-
 The script writes en-us-top-articles[-android]_<today>.png, en-us-top-articles[-android]-table_<today>.md,
 and en_us_top_articles[_android]_<today>.json to OUT_DIR, and prints the spike days per article.
 """
-import argparse, collections, datetime as dt, gzip, json, pathlib, re, statistics, urllib.parse
+import argparse, urllib.request, collections, datetime as dt, gzip, json, pathlib, re, statistics, urllib.parse
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -20,6 +20,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument("index"); ap.add_argument("out")
 ap.add_argument("--today", default=dt.date.today().isoformat())
 ap.add_argument("--top", type=int, default=20)
+ap.add_argument("--no-releases", action="store_true", help="do not draw Desktop release dates")
 ap.add_argument("--product", default="thunderbird", choices=["thunderbird", "thunderbird-android"])
 args = ap.parse_args()
 repo = pathlib.Path(__file__).resolve().parent.parent
@@ -53,16 +54,28 @@ for s in top:
     mpd = {m: sum(daily[s].get(d, 0) for d in months[m]) / len(months[m]) for m in mk}
     res[s] = {"title": titles[s], "total": total[s], "median": med, "per_day": mpd, "spikes": spikes}
 json.dump({"alldays": [d.isoformat() for d in alldays], "articles": res}, open(out / f"en_us_top_articles{usfx}_{stamp}.json", "w"))
+# Desktop release dates from Mozilla product details (Android has no release dates here)
+releases = {"major": [], "stability": []}
+if args.product == "thunderbird" and not args.no_releases:
+    for kind in releases:
+        try:
+            url = f"https://product-details.mozilla.org/1.0/thunderbird_history_{kind}_releases.json"
+            data = json.load(urllib.request.urlopen(url, timeout=30))
+            releases[kind] = sorted(dt.date.fromisoformat(v) for v in data.values() if alldays[0].isoformat() <= v <= alldays[-1].isoformat())
+        except Exception as e:
+            print("no", kind, "release dates:", e)
 # graph: small multiples of daily views with spikes
 n = len(top); cols = 4; rws = -(-n // cols)
 fig, axes = plt.subplots(rws, cols, figsize=(16, 2.6 * rws), constrained_layout=True, sharex=True)
 for ax, s in zip(axes.flat, top):
     ax.plot(alldays, [daily[s].get(d, 0) for d in alldays], color="#0a84ff", lw=0.8)
+    for d in releases["stability"]: ax.axvline(d, color="#9a9a9a", lw=0.5, alpha=0.5, zorder=0)
+    for d in releases["major"]: ax.axvline(d, color="#ff9500", lw=0.9, alpha=0.8, zorder=0)
     sp = res[s]["spikes"]
     if sp: ax.scatter([dt.date.fromisoformat(d) for d, _ in sp], [v for _, v in sp], color="#d70022", s=12, zorder=3)
     ax.set_title(f"{top.index(s) + 1}. {titles[s][:42]}", fontsize=8); ax.tick_params(labelsize=7); ax.set_ylim(bottom=0)
 for ax in list(axes.flat)[n:]: ax.axis("off")
-fig.suptitle(f"en-US Thunderbird {plat} KB: daily views of the top {n} articles (red = spike)")
+fig.suptitle(f"en-US Thunderbird {plat} KB: daily views of the top {n} articles (red = spike" + ("; orange = major release, gray = stability release)" if releases["major"] else ")"))
 fig.savefig(out / f"en-us-top-articles{sfx}_{stamp}.png", dpi=120)
 # table
 head = "| # | Article | Total | " + " | ".join(mk) + " | Change | Spikes |"
