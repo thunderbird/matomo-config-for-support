@@ -2,7 +2,7 @@
 
 Period: 2026-01-01 to 2026-12-10. Source: Matomo site 8 (SUMO). The locales are the top 7 of #8: en-US, fr, nl, ja, de, pl, es.
 
-Each cell shows article views (Matomo pageviews). A dash means that the locale has no views for the article in this period. Translated articles are matched to their English original through the language-switcher link on the translated page. The article title is the English title.
+Each cell shows article views (Matomo pageviews). A dash means that Matomo recorded no pageviews for the article in that locale in this period. The notes explain the likely causes. Translated articles are matched to their English original through the language-switcher link on the translated page. The article title is the English title.
 
 Counts for each number of locales with views:
 
@@ -169,7 +169,22 @@ Counts for each number of locales with views:
 ## Notes
 
 - Matomo has data for site 8 only from 2026-05-29. The tables cover about 6 months.
-- An article with views in only one locale is an en-US article in every case. All 70 have views in en-US and none of the translated locales. No translated locale has an article without an English original.
-- A dash does not always mean that no translation exists. The locale can have a translation with no tracked views. The Matomo tag is missing on some pages (#6), but the 7 locales here have the largest counts.
+- An article with views in only one locale is an en-US article in every case. All 70 have views in en-US and none of the translated locales. No translated locale has an article without an English original. Some of these 70 articles can have translations without the tag.
+- A dash has three possible causes. The locale has no translation of the article, the page does not load the Matomo tag, or nobody visited the page.
+- A check on 2026-12-12 tested the second cause. Each locale's article list has articles with zero views in 2026, and these articles exist as translations. The check loaded a sample of these pages and looked for the Matomo script in the page HTML. It also loaded one article with many views in each locale as a control.
+
+| Locale | Articles in list | With views | Zero views | Zero-view pages sampled | Sampled pages with the tag | Control page with the tag |
+|---|---:|---:|---:|---:|---:|---|
+| en-US | 184 | 181 | 3 | 3 | 0 | yes |
+| fr | 179 | 43 | 136 | 10 | 0 | yes |
+| nl | 180 | 75 | 105 | 10 | 0 | yes |
+| ja | 143 | 61 | 82 | 10 | 0 | yes |
+| de | 177 | 50 | 127 | 10 | 0 | yes |
+| pl | 180 | 63 | 117 | 10 | 0 | yes |
+| es | 157 | 96 | 61 | 10 | 0 | yes |
+
+- None of the 63 sampled zero-view pages loads the tag, and all 7 control pages load it. In this sample, a missing tag explains every dash for an article that is in the locale's list. The tag is present on some articles and missing on others in the same locale. The cause is unknown and needs an answer from the SUMO team (#6).
+- Views on pages without the tag are not counted. The numbers in this report, in #8, and in #9 are therefore too low. The article ranking can also change when the tag is added to more pages.
+- A dash for an article that is not in the locale's list can still mean that no translation exists. The check does not cover these articles.
 - The Japanese article list uses the English slugs, so Japanese articles are matched by slug.
 - The junk and spam article has no views in ja or de. Make sure that the Japanese and German article lists include a translation of it.
