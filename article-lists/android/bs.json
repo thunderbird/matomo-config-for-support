@@ -1,0 +1,18 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird-android --list-only (anonymous)",
+  "sumo_linter_commit": "8be3582bed0cb51ddbda925caf753836b3791730",
+  "date": "2026-12-12",
+  "base": "https://support.mozilla.org",
+  "locale": "bs",
+  "count": 1,
+  "articles": [
+    {
+      "slug": "new-thunderbird-android",
+      "title": "Novo u Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "bs"
+    }
+  ]
+}

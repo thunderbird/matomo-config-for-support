@@ -1,0 +1,98 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird-android --list-only (anonymous)",
+  "sumo_linter_commit": "8be3582bed0cb51ddbda925caf753836b3791730",
+  "date": "2026-12-12",
+  "base": "https://support.mozilla.org",
+  "locale": "pl",
+  "count": 11,
+  "articles": [
+    {
+      "slug": "telemetria-thunderbird-android",
+      "title": "Telemetria w Thunderbirdzie dla Androida",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "pl"
+    },
+    {
+      "slug": "thunderbird-8-android-faq",
+      "title": "Thunderbird 8 dla Androida - często zadawane pytania",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "pl"
+    },
+    {
+      "slug": "thunderbird-android-import-ustawien",
+      "title": "Import ustawień i danych do Thunderbirda dla Androida",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "pl"
+    },
+    {
+      "slug": "konfiguracja-push-w-thunderbirdzie-dla-androida",
+      "title": "Konfiguracja powiadomień push w Thunderbirdzie dla Androida",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "pl"
+    },
+    {
+      "slug": "gmail-i-thunderbird-dla-androida",
+      "title": "Gmail i Thunderbird dla Androida",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "pl"
+    },
+    {
+      "slug": "nowosci-thunderbird-android-8",
+      "title": "Nowości w Thunderbirdzie dla Androida w wersji 8",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "pl"
+    },
+    {
+      "slug": "informacje-o-wydaniach-thunderbirda-nowe-i-znane-problemy",
+      "title": "Informacje o wydaniach Thunderbirda – nowe i znane problemy",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "pl"
+    },
+    {
+      "slug": "zapobieganie-wyciekowi-adresu-IP-do-serwerow-smtp",
+      "title": "Jak Thunderbird dla Androida zapobiega wyciekowi adresu IP do serwerów SMTP",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "pl"
+    },
+    {
+      "slug": "thundermail-i-thunderbird-dla-androida",
+      "title": "Thundermail i Thunderbird dla Androida",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "pl"
+    },
+    {
+      "slug": "nowosci-thunderbird-android",
+      "title": "Nowości w Thunderbirdzie dla Androida",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "pl"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Pierwsze kroki z Thunderbird Pro",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "pl"
+    }
+  ]
+}

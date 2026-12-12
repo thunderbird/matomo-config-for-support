@@ -1,0 +1,50 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird-android --list-only (anonymous)",
+  "sumo_linter_commit": "8be3582bed0cb51ddbda925caf753836b3791730",
+  "date": "2026-12-12",
+  "base": "https://support.mozilla.org",
+  "locale": "ko",
+  "count": 5,
+  "articles": [
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Thunderbird for Android로 설정 및 데이터 가져오기",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "thundermail-and-thunderbird-android",
+      "title": "썬더메일 및 Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Thunderbird 릴리스 노트 - 새로운 기능 및 알려진 문제",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "new-thunderbird-android",
+      "title": "Thunderbird for Android의 새로운 기능",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "ko"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Thunderbird Pro 시작하기",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "ko"
+    }
+  ]
+}

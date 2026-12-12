@@ -1,0 +1,58 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird-android --list-only (anonymous)",
+  "sumo_linter_commit": "8be3582bed0cb51ddbda925caf753836b3791730",
+  "date": "2026-12-12",
+  "base": "https://support.mozilla.org",
+  "locale": "vi",
+  "count": 6,
+  "articles": [
+    {
+      "slug": "thunderbird-android-telemetry",
+      "title": "Thunderbird Android Telemetry",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Nhập cài đặt và dữ liệu vào Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "thundermail-and-thunderbird-android",
+      "title": "Thundermail và Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Thunderbird ghi chú phát hành - Có gì mới và các vấn đề đã biết",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "new-thunderbird-android",
+      "title": "Có gì mới trong Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "vi"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Bắt đầu với Thunderbird Pro",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "vi"
+    }
+  ]
+}

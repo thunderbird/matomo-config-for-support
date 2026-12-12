@@ -24,7 +24,7 @@ The script also saves the full Matomo responses in `raw/<today>/`, which git ign
 
 - The Matomo token is in `~/.matomo_token`. The script sends it in the POST body. Never put the token in a URL, a file in this repository, or the chat.
 - Matomo does not know which product an article belongs to. The list of Thunderbird Desktop articles comes from the sumo-linter repository (`corpus/index.public.json`). The script keeps articles whose `products` include `thunderbird`.
-- For en-US, use the sumo-linter index. For other locales, `article-lists/<locale>.json` holds the public Thunderbird articles. To make a new list, run `node scrape.mjs --base https://support.mozilla.org --products thunderbird --locale XX --list-only --profile /tmp/anon-profile` in `sumo-linter/tools/scrape`. It needs no login and no source scrape.
+- For en-US, use the sumo-linter index. For other locales, `article-lists/<locale>.json` holds the public Thunderbird articles. To make a new list, run `node scrape.mjs --base https://support.mozilla.org --products thunderbird --locale XX --list-only --profile /tmp/anon-profile` in `sumo-linter/tools/scrape`. It needs no login and no source scrape. The Android lists in `article-lists/android/<locale>.json` use `--products thunderbird-android` in the same way. A locale without translated Android articles has no file. For en-US, the file comes from the sumo-linter index.
 - Do not call the SUMO API with `curl`. A Fastly client challenge blocks it. Use the sumo-linter scraper, which runs in a real browser.
 - Matomo has data for site 8 only from 2026-05-29. Until 2027-05-29, a "last year" report contains less than one year of data.
 - Matomo page URLs that are not in the index (old or renamed slugs) are not in the CSV files.

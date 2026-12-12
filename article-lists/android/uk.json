@@ -1,0 +1,58 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird-android --list-only (anonymous)",
+  "sumo_linter_commit": "8be3582bed0cb51ddbda925caf753836b3791730",
+  "date": "2026-12-12",
+  "base": "https://support.mozilla.org",
+  "locale": "uk",
+  "count": 6,
+  "articles": [
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Імпортування налаштувань та даних до Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "thundermail-and-thunderbird-android",
+      "title": "Thundermail і Thunderbird для Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Thunderbird примітки до випуску - Що нового та відомі проблеми",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "new-thunderbird-android",
+      "title": "Нове в Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Початок роботи з Thunderbird Pro",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "uk"
+    },
+    {
+      "slug": "configure-push-email-thunderbird-android",
+      "title": "Налаштування push-повідомлень електронної пошти для Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "uk"
+    }
+  ]
+}

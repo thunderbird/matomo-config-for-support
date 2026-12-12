@@ -1,0 +1,74 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird-android --list-only (anonymous)",
+  "sumo_linter_commit": "8be3582bed0cb51ddbda925caf753836b3791730",
+  "date": "2026-12-12",
+  "base": "https://support.mozilla.org",
+  "locale": "pt-PT",
+  "count": 8,
+  "articles": [
+    {
+      "slug": "thunderbird-smtp-ehlo",
+      "title": "Como o Thunderbird para Android evita a diculgação do seu endereço IP para os servidores SMTP",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "pt-PT"
+    },
+    {
+      "slug": "novo-thunderbird-android-versao-8",
+      "title": "Novo no Thunderbird para Android - versão 8",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "pt-PT"
+    },
+    {
+      "slug": "configure-push-email-thunderbird-android",
+      "title": "Configurar e-mail push para o Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "pt-PT"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Importar definições e dados para o Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "pt-PT"
+    },
+    {
+      "slug": "thundermail-and-thunderbird-android",
+      "title": "Thundermail e Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "pt-PT"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Notas da versão do Thunderbird - Novidades e problemas conhecidos",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "pt-PT"
+    },
+    {
+      "slug": "new-thunderbird-android",
+      "title": "Novidades no Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "pt-PT"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Primeiros passos com o Thunderbird Pro",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "pt-PT"
+    }
+  ]
+}

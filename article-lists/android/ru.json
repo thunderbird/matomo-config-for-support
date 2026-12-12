@@ -1,0 +1,98 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird-android --list-only (anonymous)",
+  "sumo_linter_commit": "8be3582bed0cb51ddbda925caf753836b3791730",
+  "date": "2026-12-12",
+  "base": "https://support.mozilla.org",
+  "locale": "ru",
+  "count": 11,
+  "articles": [
+    {
+      "slug": "thunderbird-android-telemetrija",
+      "title": "Телеметрия в Thunderbird для Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "thundebird-android-8-chastyje-voprosy",
+      "title": "Thunderbird для Android 8 - Частые вопросы",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Импорт настроек и данных в Thunderbird для Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "nastroika-push-pochty-v-thunderbird-dlja-android",
+      "title": "Настройка push-почты в Thuderbird для Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "thunderbird-smtp-ehlo",
+      "title": "Как Thunderbird для Android позволяет избежать утечки вашего IP-адреса на SMTP-серверы",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "primechanija-vypusk-thunderbird-chto-novogo-problemy",
+      "title": "Примечания к выпуску Thunderbird - Что нового и известные проблемы",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "gmail-thunderbird-android",
+      "title": "Gmail и Thunderbird для Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "novoje-v-thunderbird-android-versija-8",
+      "title": "Новое в Thunderbird для Android 8",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "thundermail-i-thunderbird-android",
+      "title": "Thundermail и Thunderbird для Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "novoje-thunderbird-android",
+      "title": "Новое в Thunderbird для Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "ru"
+    },
+    {
+      "slug": "nachalo-raboty-thunderbird-pro",
+      "title": "Начало работы с Thunderbird Pro",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "ru"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird-android --list-only (anonymous)",
+  "sumo_linter_commit": "8be3582bed0cb51ddbda925caf753836b3791730",
+  "date": "2026-12-12",
+  "base": "https://support.mozilla.org",
+  "locale": "eu",
+  "count": 5,
+  "articles": [
+    {
+      "slug": "new-thunderbird-android",
+      "title": "Berria Thunderbird for Android aplikazioan",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Inportatu ezarpenak eta datuak Thunderbird for Android-era",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Thunderbird Pro-rekin lehen urratsak",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "thundermail-and-thunderbird-android",
+      "title": "Thundermail eta Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "eu"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Thunderbird bertsio-oharrak - Zer berri eta arazo ezagunak",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "eu"
+    }
+  ]
+}

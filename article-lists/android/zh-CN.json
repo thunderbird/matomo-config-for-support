@@ -1,0 +1,98 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird-android --list-only (anonymous)",
+  "sumo_linter_commit": "8be3582bed0cb51ddbda925caf753836b3791730",
+  "date": "2026-12-12",
+  "base": "https://support.mozilla.org",
+  "locale": "zh-CN",
+  "count": 11,
+  "articles": [
+    {
+      "slug": "Thunderbird Android 遥测",
+      "title": "Thunderbird Android 遥测",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "Thunderbird for Android 8 常见问题",
+      "title": "Android 版 Thunderbird 常见问题",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "将设置和数据导入到 Android 版 Thunderbird 中",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "配置 Android 版 Thunderbird 的推送邮件功能",
+      "title": "配置 Android 版 Thunderbird 的推送邮件功能",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "thunderbird-smtp-ehlo",
+      "title": "Thunderbird for Android 如何防止您的 IP 地址泄露给 SMTP 服务器",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "将 Gmail 和安卓版 Thunderbird 配合使用",
+      "title": "将 Gmail 和安卓版 Thunderbird 配合使用",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Thunderbird 版本发布说明 - 新增功能与已知问题",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "new-thunderbird-android-version-8",
+      "title": "安卓版 Thunderbird 8 的新增功能",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "thundermail-and-thunderbird-android",
+      "title": "雷电邮件和 Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "new-thunderbird-android",
+      "title": "Thunderbird for Android 的新功能",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "zh-CN"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Thunderbird 专业版入门",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "zh-CN"
+    }
+  ]
+}

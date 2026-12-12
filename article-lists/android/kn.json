@@ -1,0 +1,50 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird-android --list-only (anonymous)",
+  "sumo_linter_commit": "8be3582bed0cb51ddbda925caf753836b3791730",
+  "date": "2026-12-12",
+  "base": "https://support.mozilla.org",
+  "locale": "kn",
+  "count": 5,
+  "articles": [
+    {
+      "slug": "new-thunderbird-android",
+      "title": "Thunderbird for Android ನಲ್ಲಿ ಹೊಸತು",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "kn"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Thunderbird for Android ಗೆ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಮತ್ತು ಡೇಟಾವನ್ನು ಆಮದು ಮಾಡಿಕೊಳ್ಳಿ",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "kn"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Thunderbird Pro ನೊಂದಿಗೆ ಪ್ರಾರಂಭಿಸುವುದು",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "kn"
+    },
+    {
+      "slug": "thundermail-and-thunderbird-android",
+      "title": "Thundermail ಮತ್ತು Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "kn"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Thunderbird ಬಿಡುಗಡೆ ಟಿಪ್ಪಣಿಗಳು - ಹೊಸದೇನಿದೆ ಮತ್ತು ತಿಳಿದಿರುವ ಸಮಸ್ಯೆಗಳು",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "kn"
+    }
+  ]
+}

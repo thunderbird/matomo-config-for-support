@@ -1,0 +1,50 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird-android --list-only (anonymous)",
+  "sumo_linter_commit": "8be3582bed0cb51ddbda925caf753836b3791730",
+  "date": "2026-12-12",
+  "base": "https://support.mozilla.org",
+  "locale": "hu",
+  "count": 5,
+  "articles": [
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Beállítások és adatok importálása a Thunderbird for Androidba",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "thundermail-and-thunderbird-android",
+      "title": "Thundermail és Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Thunderbird kiadási megjegyzések - Újdonságok és ismert problémák",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "new-thunderbird-android",
+      "title": "Újdonságok a Thunderbird for Androidban",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "hu"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Első lépések a Thunderbird Pro-val",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "hu"
+    }
+  ]
+}

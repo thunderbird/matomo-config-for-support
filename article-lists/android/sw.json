@@ -1,0 +1,50 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird-android --list-only (anonymous)",
+  "sumo_linter_commit": "8be3582bed0cb51ddbda925caf753836b3791730",
+  "date": "2026-12-12",
+  "base": "https://support.mozilla.org",
+  "locale": "sw",
+  "count": 5,
+  "articles": [
+    {
+      "slug": "new-thunderbird-android",
+      "title": "Mpya katika Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Ingiza mipangilio na data kwenye Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Kuanza Kutumia Thunderbird Pro",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "thundermail-and-thunderbird-android",
+      "title": "Thundermail na Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "sw"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Maelezo ya toleo la Thunderbird - Mambo mapya na matatizo yanayojulikana",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "sw"
+    }
+  ]
+}

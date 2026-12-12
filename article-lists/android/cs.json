@@ -1,0 +1,66 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird-android --list-only (anonymous)",
+  "sumo_linter_commit": "8be3582bed0cb51ddbda925caf753836b3791730",
+  "date": "2026-12-12",
+  "base": "https://support.mozilla.org",
+  "locale": "cs",
+  "count": 7,
+  "articles": [
+    {
+      "slug": "novinky-thunderbirdu-pro-android-verze-8",
+      "title": "Novinky v Thunderbirdu pro Android verze 8",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "poznamky-vydani-thunderbirdu-co-je-noveho-zname",
+      "title": "Poznámky k vydání Thunderbirdu – co je nového a známé problémy",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "import-nastaveni-dat-do-thunderbirdu-pro-android",
+      "title": "Import nastavení a dat do Thunderbirdu pro Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "thundermail-and-thunderbird-android",
+      "title": "Thundermail a Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "new-thunderbird-android",
+      "title": "Novinky v Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Začínáme s Thunderbird Pro",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "cs"
+    },
+    {
+      "slug": "configure-push-email-thunderbird-android",
+      "title": "Nastavení e-mailových push notifikací v aplikaci Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "cs"
+    }
+  ]
+}

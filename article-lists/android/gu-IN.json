@@ -1,0 +1,50 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird-android --list-only (anonymous)",
+  "sumo_linter_commit": "8be3582bed0cb51ddbda925caf753836b3791730",
+  "date": "2026-12-12",
+  "base": "https://support.mozilla.org",
+  "locale": "gu-IN",
+  "count": 5,
+  "articles": [
+    {
+      "slug": "new-thunderbird-android",
+      "title": "Thunderbird for Android માં નવું",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Thunderbird for Android માં સેટિંગ્સ અને ડેટા આયાત કરો",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Thunderbird Pro ની શરૂઆત કરવી",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "thundermail-and-thunderbird-android",
+      "title": "થંડરમેલ અને Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "gu-IN"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Thunderbird પ્રકાશન નોંધો - નવું શું છે અને જાણીતી સમસ્યાઓ",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "gu-IN"
+    }
+  ]
+}

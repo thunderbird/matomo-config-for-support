@@ -1,0 +1,50 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird-android --list-only (anonymous)",
+  "sumo_linter_commit": "8be3582bed0cb51ddbda925caf753836b3791730",
+  "date": "2026-12-12",
+  "base": "https://support.mozilla.org",
+  "locale": "ga-IE",
+  "count": 5,
+  "articles": [
+    {
+      "slug": "new-thunderbird-android",
+      "title": "Nua in Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "ga-IE"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Iompórtáil socruithe agus sonraí isteach i Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "ga-IE"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Ag Tosú le Thunderbird Pro",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "ga-IE"
+    },
+    {
+      "slug": "thundermail-and-thunderbird-android",
+      "title": "Thundermail agus Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "ga-IE"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Nótaí eisiúna Thunderbird - Cad atá nua agus fadhbanna ar eolas",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "ga-IE"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird-android --list-only (anonymous)",
+  "sumo_linter_commit": "8be3582bed0cb51ddbda925caf753836b3791730",
+  "date": "2026-12-12",
+  "base": "https://support.mozilla.org",
+  "locale": "fy-NL",
+  "count": 5,
+  "articles": [
+    {
+      "slug": "new-thunderbird-android",
+      "title": "Nij yn Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "fy-NL"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Ynstellingen en gegevens ymportearje yn Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "fy-NL"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Begjinne mei Thunderbird Pro",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "fy-NL"
+    },
+    {
+      "slug": "thundermail-and-thunderbird-android",
+      "title": "Thundermail en Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "fy-NL"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Thunderbird-ferzje-opmerkingen – Wat is der nij en bekende problemen",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "fy-NL"
+    }
+  ]
+}

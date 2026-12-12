@@ -1,0 +1,98 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird-android --list-only (anonymous)",
+  "sumo_linter_commit": "8be3582bed0cb51ddbda925caf753836b3791730",
+  "date": "2026-12-12",
+  "base": "https://support.mozilla.org",
+  "locale": "el",
+  "count": 11,
+  "articles": [
+    {
+      "slug": "thlemetria-thunderbird-kinhtes-syskeyes",
+      "title": "Τηλεμετρία στο Thunderbird για κινητές συσκευές",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "syxnes-erwthseis-thunderbird-android-8",
+      "title": "Συχνές ερωτήσεις για τo Thunderbird 8 για Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "eisagoge-ruthmiseon-dedomenon-thunderbird-android",
+      "title": "Εισαγωγή ρυθμίσεων και δεδομένων στο Thunderbird για Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "ruthmise-uperesias-push-email-thunderbird-android",
+      "title": "Ρύθμιση της υπηρεσίας push για τα email στο Thunderbird για Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "apotroph-diarrohs-ip-smtp-thunderbird-android",
+      "title": "Αποτροπή διαρροής διεύθυνσης IP σε διακομιστές SMTP στο Thunderbird για Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "semeioseis-ekdoses-tou-thunderbird-nees-prosthekes-kai-gnosta-zetemata",
+      "title": "Σημειώσεις έκδοσης του Thunderbird: νέες προσθήκες και γνωστά ζητήματα",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "gmail-thunderbird-android",
+      "title": "Gmail και Thunderbird για Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "nees-dunatotetes-ekdose-8-thunderbird-android",
+      "title": "Νέες δυνατότητες στην έκδοση 8 του Thunderbird για Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "thundermail-thunderbird-android",
+      "title": "Thundermail και Thunderbird για Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "ti-neo-uparkhei-thunderbird-android",
+      "title": "Τι νέο υπάρχει στο Thunderbird για Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "el"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Πρώτα βήματα με το Thunderbird Pro",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "el"
+    }
+  ]
+}

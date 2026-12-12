@@ -1,0 +1,50 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird-android --list-only (anonymous)",
+  "sumo_linter_commit": "8be3582bed0cb51ddbda925caf753836b3791730",
+  "date": "2026-12-12",
+  "base": "https://support.mozilla.org",
+  "locale": "mk",
+  "count": 5,
+  "articles": [
+    {
+      "slug": "new-thunderbird-android",
+      "title": "Ново во Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Увоз на поставки и податоци во Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Започнување со Thunderbird Pro",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "thundermail-and-thunderbird-android",
+      "title": "Thundermail и Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "mk"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Белешки за изданието на Thunderbird - Што има ново и познати проблеми",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "mk"
+    }
+  ]
+}
