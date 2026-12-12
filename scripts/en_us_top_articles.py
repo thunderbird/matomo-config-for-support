@@ -54,8 +54,22 @@ for s in top:
     mpd = {m: sum(daily[s].get(d, 0) for d in months[m]) / len(months[m]) for m in mk}
     res[s] = {"title": titles[s], "total": total[s], "median": med, "per_day": mpd, "spikes": spikes}
 json.dump({"alldays": [d.isoformat() for d in alldays], "articles": res}, open(out / f"en_us_top_articles{usfx}_{stamp}.json", "w"))
-# Desktop release dates from Mozilla product details (Android has no release dates here)
+# Release dates. Desktop: Mozilla product details. Android: stable THUNDERBIRD_* releases on GitHub.
 releases = {"major": [], "stability": []}
+lo, hi = alldays[0].isoformat(), alldays[-1].isoformat()
+if args.product == "thunderbird-android" and not args.no_releases:
+    try:
+        for page in range(1, 6):
+            url = f"https://api.github.com/repos/thunderbird/thunderbird-android/releases?per_page=100&page={page}"
+            batch = json.load(urllib.request.urlopen(url, timeout=30))
+            for r in batch:
+                day = r["published_at"][:10]
+                if lo <= day <= hi and not r["prerelease"] and not r["draft"] and r["tag_name"].startswith("THUNDERBIRD_"):
+                    releases["major"].append(dt.date.fromisoformat(day))
+            if not batch or batch[-1]["published_at"][:10] < lo: break
+        releases["major"].sort()
+    except Exception as e:
+        print("no Android release dates:", e)
 if args.product == "thunderbird" and not args.no_releases:
     for kind in releases:
         try:
@@ -75,7 +89,7 @@ for ax, s in zip(axes.flat, top):
     if sp: ax.scatter([dt.date.fromisoformat(d) for d, _ in sp], [v for _, v in sp], color="#d70022", s=12, zorder=3)
     ax.set_title(f"{top.index(s) + 1}. {titles[s][:42]}", fontsize=8); ax.tick_params(labelsize=7); ax.set_ylim(bottom=0)
 for ax in list(axes.flat)[n:]: ax.axis("off")
-fig.suptitle(f"en-US Thunderbird {plat} KB: daily views of the top {n} articles (red = spike" + ("; orange = major release, gray = stability release)" if releases["major"] else ")"))
+fig.suptitle(f"en-US Thunderbird {plat} KB: daily views of the top {n} articles (red = spike" + (("; orange = stable release)" if args.product == "thunderbird-android" else "; orange = major release, gray = stability release)") if releases["major"] else ")"))
 fig.savefig(out / f"en-us-top-articles{sfx}_{stamp}.png", dpi=120)
 # table
 head = "| # | Article | Total | " + " | ".join(mk) + " | Change | Spikes |"

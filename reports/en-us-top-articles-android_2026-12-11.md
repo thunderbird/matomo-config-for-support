@@ -33,9 +33,28 @@ Change compares the daily average of July with the daily average of November. Ju
 
 - The import article (`thunderbird-android-import`) has 30 views per day and no trend. It has three single-day spikes of 56 to 59 views, on 2026-07-08, 2026-09-10, and 2026-11-10.
 - The push email article (`configure-push-email-thunderbird-android`) has 25 views per day, and it reached 52 views on 2026-12-10, the last day of data. The Gmail article (`gmail-thunderbird-android`) has 17 views per day, with a spike of 39 views on 2026-09-16.
-- The Thundermail article (`thundermail-and-thunderbird-android`) has the only multi-day surge. It had 5 spike days between 2026-07-17 and 2026-07-23, and its July average of 6 views per day is the highest month. The cause is unknown.
+- The Thundermail article (`thundermail-and-thunderbird-android`) has the only multi-day surge. It had 5 spike days between 2026-07-17 and 2026-07-23, and its July average of 6 views per day is the highest month. The first spike day, 2026-07-22, follows release 21.0, but the other spike days do not. The cause is unknown.
 - Six articles have almost no views before September: the release notes, OpenPGP, new in Thunderbird for Android, mobile telemetry, screen brightness, and version 8 articles. Their percent changes in the table are large because the starting values are 0 or 1 views per day, so ignore them. The cause is unknown. The articles may be new, or the Matomo tag may have been added later.
 - The spike days of the small articles have 10 to 23 views and are weak evidence. The largest is 23 views for the SMTP EHLO article (`thunderbird-smtp-ehlo`) on 2026-10-26.
+
+## Release dates
+
+The release dates come from the GitHub releases of https://github.com/thunderbird/thunderbird-android. The test uses the 10 stable `THUNDERBIRD_*` releases from 2026-06-23 to 2026-12-01. Beta releases are not included, and the K-9 Mail releases come out on the same days. A spike day counts as release-related if it falls 0 to 2 days after a stable release. The report has 34 spike days. 10 of them (29 percent) are release-related. 17 percent of all days in the period are within 0 to 2 days after a release, so the link is stronger than for Desktop but still modest.
+
+| Spike day | Article | Release |
+| --- | --- | --- |
+| 2026-07-07 | Version 8 FAQ | 20.1 on 07-06 |
+| 2026-07-08 | Import | 20.1 on 07-06 |
+| 2026-07-22 | Thundermail | 21.0 on 07-20 |
+| 2026-08-04 | Push email | 21.1 on 08-03 |
+| 2026-08-12 | Push email, version 8 FAQ | 22.0 on 08-11 |
+| 2026-08-13 | Thundermail | 22.0 on 08-11 |
+| 2026-09-10 | Import, screen brightness | 23.0 on 09-09 |
+| 2026-09-24 | Release notes | 23.1 on 09-22 |
+| 2026-10-06 | Release notes | 24.0 on 10-05 |
+| 2026-11-10 | Import | 25.0 on 11-10 |
+
+The other 24 spike days have no release in the 2 days before them. They include the Thundermail run on 2026-07-17 to 07-19, which starts before release 21.0 on 07-20, and most spikes of the SMTP EHLO article. The report does not show that releases cause spikes.
 
 ## Notes
 
