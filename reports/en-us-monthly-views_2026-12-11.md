@@ -30,7 +30,7 @@ The months show no spike. Views per day stay between 9,275 and 10,100, and the l
 
 ## What drives the baseline
 
-The article `thunderbird-and-junk-spam-messages` has about 60 percent of all en-US views in every month, with 6,000 to 7,500 views per day. The article `channel-choices-thunderbird-snap-and-flatpak` fell from 13,240 views in August to 4,424 in September, 693 in November, and 208 in the first ten days of December. Its decline accounts for most of the slow decline in the totals. The remaining articles stay flat.
+The article `thunderbird-and-junk-spam-messages` has about 60 percent of all en-US views in every month, with 5,469 to 6,096 views per day on average. The article `channel-choices-thunderbird-snap-and-flatpak` fell from 13,240 views in August to 4,424 in September, 693 in November, and 208 in the first ten days of December. Its decline is about 370 views per day from July to November. The junk and spam article fell about 620 views per day in the same period, so the two articles together are larger than the total decline of about 700 views per day. Other articles rose and offset part of it.
 
 ## Weekly pattern
 
