@@ -36,6 +36,10 @@ The script also saves the full Matomo responses in `raw/<today>/`, which git ign
 - Many translation views in Matomo are views of the English article. SUMO shows the English article at `/<locale>/kb/<slug>` while no translation exists, and this page has the tag. The views stop about 7 days after SuMo Bot creates the translation. Locale counts, and the Android counts in particular, can therefore decline without a change in real traffic.
 - Ad hoc segments (filters that you send with an API call) return 0 on this Matomo instance, because it does not process them.
 
+## Repeat the monthly views report
+
+To repeat the en-US monthly views report, first download the missing days. Run `uv run scripts/kb_visits.py ../sumo-linter/corpus/index.public.json csv --locale en-US --today <date>`. Then run `uv run scripts/en_us_monthly.py ../sumo-linter/corpus/index.public.json reports --today <date>`. The second command writes `en-us-monthly-views_<date>.png`, `en-us-monthly-table_<date>.md`, and a JSON file with the daily views, and it prints the spike days. Copy the table and the spike days into a new `reports/en-us-monthly-views_<date>.md`, using the 2026-12-11 report as the model. Update the sumo-linter index first, so that new articles are counted.
+
 ## Project rules
 
 - License: Mozilla Public License 2.0 (`LICENSE`).
