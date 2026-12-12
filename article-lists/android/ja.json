@@ -1,0 +1,98 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird-android --list-only (anonymous)",
+  "sumo_linter_commit": "8be3582bed0cb51ddbda925caf753836b3791730",
+  "date": "2026-12-12",
+  "base": "https://support.mozilla.org",
+  "locale": "ja",
+  "count": 11,
+  "articles": [
+    {
+      "slug": "thunderbird-android-telemetry",
+      "title": "Android 版 Thunderbird の Telemetry",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "thunderbird-android-8-faq",
+      "title": "Android 版 Thunderbird 8 に関するよくある質問",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "thunderbird-smtp-ehlo",
+      "title": "Android 版 Thunderbird で SMTP サーバーへの IP アドレスの漏洩を回避する",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "設定とデータを Android 版 Thunderbird にインポートする",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "configure-push-email-thunderbird-android",
+      "title": "Thunderbird for Android のプッシュメールを設定する",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "thundermail-and-thunderbird-android",
+      "title": "サンダーメールとThunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Thunderbird リリースノート - 新機能と既知の問題",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "new-thunderbird-android",
+      "title": "Thunderbird for Android の新機能",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Thunderbird Pro を使い始める",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "new-thunderbird-android-version-8",
+      "title": "Thunderbird for Android バージョン 8 の新機能",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "ja"
+    },
+    {
+      "slug": "gmail-thunderbird-android",
+      "title": "Gmail と Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "ja"
+    }
+  ]
+}

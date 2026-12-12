@@ -1,0 +1,98 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird-android --list-only (anonymous)",
+  "sumo_linter_commit": "8be3582bed0cb51ddbda925caf753836b3791730",
+  "date": "2026-12-12",
+  "base": "https://support.mozilla.org",
+  "locale": "it",
+  "count": 11,
+  "articles": [
+    {
+      "slug": "telemetria-di-thunderbird-android",
+      "title": "Telemetria di Thunderbird per Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "it"
+    },
+    {
+      "slug": "faq-thunderbird-android-8",
+      "title": "Risposte alle domande più frequenti sulla versione 8 di Thunderbird per Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "it"
+    },
+    {
+      "slug": "importare-impostazioni-dati-thundebird-android",
+      "title": "Importare impostazioni e dati in Thunderbird per Android da Thunderbird per desktop o da K-9 Mail",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "it"
+    },
+    {
+      "slug": "notifiche-push-configura-thunderbird-android",
+      "title": "Configurare le email push per Thunderbird per Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "it"
+    },
+    {
+      "slug": "protezione-indirizzo-ip-thunderbird-android",
+      "title": "Come evitare di trasmettere il proprio indirizzo IP ai server SMTP con Thunderbird per Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "it"
+    },
+    {
+      "slug": "note-versione-thunderbird-novita-problemi",
+      "title": "Note di versione di Thunderbird - Novità e problemi noti",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "it"
+    },
+    {
+      "slug": "gmail-thunderbird-android",
+      "title": "Gmail e Thunderbird per Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "it"
+    },
+    {
+      "slug": "new-thunderbird-android-version-8",
+      "title": "Novità in Thunderbird per Android versione 8",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "it"
+    },
+    {
+      "slug": "thundermail-thunderbird-android",
+      "title": "Configurare Thundermail su Thunderbird per Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "it"
+    },
+    {
+      "slug": "novita-thunderbird-android",
+      "title": "Novità di Thunderbird per Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "it"
+    },
+    {
+      "slug": "guida-intro-thunderbird-pro",
+      "title": "Guida introduttiva a Thunderbird Pro",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "it"
+    }
+  ]
+}

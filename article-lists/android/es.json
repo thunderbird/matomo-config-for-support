@@ -1,0 +1,82 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird-android --list-only (anonymous)",
+  "sumo_linter_commit": "8be3582bed0cb51ddbda925caf753836b3791730",
+  "date": "2026-12-12",
+  "base": "https://support.mozilla.org",
+  "locale": "es",
+  "count": 9,
+  "articles": [
+    {
+      "slug": "thunderbird-android-importar",
+      "title": "Importar ajustes y datos en Thunderbird para Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "gmail-thunderbird-android",
+      "title": "Gmail y Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "new-thunderbird-android-version-8",
+      "title": "Novedades en Thunderbird for Android versión 8",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "configure-push-email-thunderbird-android",
+      "title": "Configurar correo push para Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "thundermail-and-thunderbird-android",
+      "title": "Thundermail y Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Notas de la versión de Thunderbird - Novedades y problemas conocidos",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "new-thunderbird-android",
+      "title": "Novedades en Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Primeros pasos con Thunderbird Pro",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "es"
+    },
+    {
+      "slug": "thunderbird-smtp-ehlo",
+      "title": "Cómo evita Thunderbird for Android filtrar tu dirección IP a los servidores SMTP",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "es"
+    }
+  ]
+}

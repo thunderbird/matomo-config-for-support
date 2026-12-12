@@ -1,0 +1,50 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird-android --list-only (anonymous)",
+  "sumo_linter_commit": "8be3582bed0cb51ddbda925caf753836b3791730",
+  "date": "2026-12-12",
+  "base": "https://support.mozilla.org",
+  "locale": "sq",
+  "count": 5,
+  "articles": [
+    {
+      "slug": "new-thunderbird-android",
+      "title": "E re në Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Importoni rregullime dhe të dhëna në Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Hapat e Parë me Thunderbird Pro",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "thundermail-and-thunderbird-android",
+      "title": "Thundermail dhe Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "sq"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Shënime hedhjesh në qarkullim të Thunderbird-it - Ç’ka të re dhe probleme të ditura",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "sq"
+    }
+  ]
+}

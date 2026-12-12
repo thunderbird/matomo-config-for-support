@@ -1,0 +1,122 @@
+{
+  "source": "sumo-linter corpus/index.public.json (products include thunderbird-android)",
+  "sumo_linter_commit": "8be3582bed0cb51ddbda925caf753836b3791730",
+  "date": "2026-12-12",
+  "base": "https://support.mozilla.org",
+  "locale": "en-US",
+  "count": 14,
+  "articles": [
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Import settings and data into Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "en-US"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Thunderbird release notes - What's new and known issues",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "en-US"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Getting Started with Thunderbird Pro",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "en-US"
+    },
+    {
+      "slug": "thunderbird-mobile-telemetry",
+      "title": "Thunderbird Mobile Telemetry",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "en-US"
+    },
+    {
+      "slug": "thunderbird-android-8-faq",
+      "title": "Thunderbird for Android 8 FAQ",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "en-US"
+    },
+    {
+      "slug": "new-thunderbird-android-version-8",
+      "title": "New in Thunderbird for Android version 8",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "en-US"
+    },
+    {
+      "slug": "configure-push-email-thunderbird-android",
+      "title": "Configure push email for Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "en-US"
+    },
+    {
+      "slug": "getting-started-thunderbird-android",
+      "title": "Getting started with Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "en-US"
+    },
+    {
+      "slug": "openpgp-thunderbird-android-howto",
+      "title": "OpenPGP in Thunderbird for Android - How To",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "en-US"
+    },
+    {
+      "slug": "gmail-thunderbird-android",
+      "title": "Gmail and Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "en-US"
+    },
+    {
+      "slug": "thunderbird-smtp-ehlo",
+      "title": "How Thunderbird for Android avoids leaking your IP address to SMTP servers",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "en-US"
+    },
+    {
+      "slug": "new-thunderbird-android",
+      "title": "New in Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "en-US"
+    },
+    {
+      "slug": "stop-screen-brightness-dimming-thunderbird-android",
+      "title": "Stop screen brightness from dimming in Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "en-US"
+    },
+    {
+      "slug": "thundermail-and-thunderbird-android",
+      "title": "Thundermail and Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "en-US"
+    }
+  ]
+}

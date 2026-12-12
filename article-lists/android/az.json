@@ -1,0 +1,50 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird-android --list-only (anonymous)",
+  "sumo_linter_commit": "8be3582bed0cb51ddbda925caf753836b3791730",
+  "date": "2026-12-12",
+  "base": "https://support.mozilla.org",
+  "locale": "az",
+  "count": 5,
+  "articles": [
+    {
+      "slug": "new-thunderbird-android",
+      "title": "Thunderbird for Android-də yeniliklər",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "az"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Tənzimləmələri və məlumatları Thunderbird for Android tətbiqinə idxal edin",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "az"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Thunderbird Pro ilə işə başlamaq",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "az"
+    },
+    {
+      "slug": "thundermail-and-thunderbird-android",
+      "title": "Thundermail və Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "az"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Thunderbird buraxılış qeydləri - Yeniliklər və məlum problemlər",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "az"
+    }
+  ]
+}

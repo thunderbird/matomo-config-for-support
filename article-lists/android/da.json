@@ -1,0 +1,50 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird-android --list-only (anonymous)",
+  "sumo_linter_commit": "8be3582bed0cb51ddbda925caf753836b3791730",
+  "date": "2026-12-12",
+  "base": "https://support.mozilla.org",
+  "locale": "da",
+  "count": 5,
+  "articles": [
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Importer indstillinger og data til Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "thundermail-and-thunderbird-android",
+      "title": "Thundermail og Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Udgivelsesnoter til Thunderbird - Nyheder og kendte problemer",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "new-thunderbird-android",
+      "title": "Nyt i Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "da"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Kom i gang med Thunderbird Pro",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "da"
+    }
+  ]
+}

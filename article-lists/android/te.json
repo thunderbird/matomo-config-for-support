@@ -1,0 +1,66 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird-android --list-only (anonymous)",
+  "sumo_linter_commit": "8be3582bed0cb51ddbda925caf753836b3791730",
+  "date": "2026-12-12",
+  "base": "https://support.mozilla.org",
+  "locale": "te",
+  "count": 7,
+  "articles": [
+    {
+      "slug": "new-thunderbird-android",
+      "title": "Thunderbird for Android లో కొత్తవి",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Thunderbird for Android లోనికి అమరికలను మరియు డేటాను దిగుమతి చేయండి",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Thunderbird Proతో ప్రారంభించడం",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "thundermail-and-thunderbird-android",
+      "title": "Thundermail మరియు Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Thunderbird విడుదల గమనికలు - కొత్తవేమిటి మరియు తెలిసిన సమస్యలు",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "configure-push-email-thunderbird-android",
+      "title": "Thunderbird for Android కోసం పుష్ ఈమెయిల్‌ను కాన్ఫిగర్ చేయండి",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "te"
+    },
+    {
+      "slug": "new-thunderbird-android-version-8",
+      "title": "Thunderbird for Android వెర్షన్ 8లో కొత్తవి",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "te"
+    }
+  ]
+}

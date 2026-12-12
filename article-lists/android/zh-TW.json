@@ -1,0 +1,50 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird-android --list-only (anonymous)",
+  "sumo_linter_commit": "8be3582bed0cb51ddbda925caf753836b3791730",
+  "date": "2026-12-12",
+  "base": "https://support.mozilla.org",
+  "locale": "zh-TW",
+  "count": 5,
+  "articles": [
+    {
+      "slug": "thunderbird-android-import",
+      "title": "將設定與資料匯入 Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "thundermail-and-thunderbird-android",
+      "title": "雷郵件與 Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Thunderbird 版本資訊 – 新功能與已知問題",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "new-thunderbird-android",
+      "title": "Thunderbird for Android 的新功能",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "zh-TW"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Thunderbird Pro 入門指南",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "zh-TW"
+    }
+  ]
+}

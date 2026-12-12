@@ -1,0 +1,106 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird-android --list-only (anonymous)",
+  "sumo_linter_commit": "8be3582bed0cb51ddbda925caf753836b3791730",
+  "date": "2026-12-12",
+  "base": "https://support.mozilla.org",
+  "locale": "nl",
+  "count": 12,
+  "articles": [
+    {
+      "slug": "thunderbird-android-telemetrie",
+      "title": "Thunderbird voor Android-telemetrie",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-android-8-faq",
+      "title": "Veelgestelde vragen over Thunderbird voor Android 8",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-android-importeren",
+      "title": "Instellingen en gegevens importeren in Thunderbird voor Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "push-e-mail-thunderbird-android-configureren",
+      "title": "Push e-mail voor Thunderbird voor Android configureren",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-smtp-ehlo",
+      "title": "Hoe Thunderbird voor Android voorkomt dat uw IP-adres naar SMTP-servers wordt gelekt",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thunderbird-versieopmerkingen-nieuw-problemen",
+      "title": "Thunderbird-versieopmerkingen – Nieuw en bekende problemen",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "gmail-thunderbird-android",
+      "title": "Gmail en Thunderbird voor Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "nieuw-thunderbird-android-versie-8",
+      "title": "Nieuw in Thunderbird voor Android versie 8",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "thundermail-en-thunderbird-android",
+      "title": "Thundermail en Thunderbird voor Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "van-start-thunderbird-android",
+      "title": "Van start met Thunderbird voor Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "nieuw-thunderbird-android",
+      "title": "Nieuw in Thunderbird voor Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "nl"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Aan de slag met Thunderbird Pro",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "nl"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird-android --list-only (anonymous)",
+  "sumo_linter_commit": "8be3582bed0cb51ddbda925caf753836b3791730",
+  "date": "2026-12-12",
+  "base": "https://support.mozilla.org",
+  "locale": "no",
+  "count": 2,
+  "articles": [
+    {
+      "slug": "new-thunderbird-android",
+      "title": "Nytt i Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "no"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Importer innstillinger og data til Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "no"
+    }
+  ]
+}

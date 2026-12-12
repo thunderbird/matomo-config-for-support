@@ -1,0 +1,74 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird-android --list-only (anonymous)",
+  "sumo_linter_commit": "8be3582bed0cb51ddbda925caf753836b3791730",
+  "date": "2026-12-12",
+  "base": "https://support.mozilla.org",
+  "locale": "id",
+  "count": 8,
+  "articles": [
+    {
+      "slug": "configure-push-email-thunderbird-android",
+      "title": "Mengonfigurasi email push untuk Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Impor pengaturan dan data ke Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "thundermail-and-thunderbird-android",
+      "title": "Thundermail dan Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Thunderbird catatan rilis - Yang baru dan masalah yang diketahui",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "new-thunderbird-android",
+      "title": "Yang baru di Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Memulai dengan Thunderbird Pro",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "new-thunderbird-android-version-8",
+      "title": "Yang baru di Thunderbird for Android versi 8",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "id"
+    },
+    {
+      "slug": "gmail-thunderbird-android",
+      "title": "Gmail dan Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "id"
+    }
+  ]
+}

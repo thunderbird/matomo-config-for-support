@@ -1,0 +1,66 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird-android --list-only (anonymous)",
+  "sumo_linter_commit": "8be3582bed0cb51ddbda925caf753836b3791730",
+  "date": "2026-12-12",
+  "base": "https://support.mozilla.org",
+  "locale": "hi-IN",
+  "count": 7,
+  "articles": [
+    {
+      "slug": "new-thunderbird-android",
+      "title": "Thunderbird for Android में नया",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Thunderbird for Android में सेटिंग्स और डेटा आयात करें",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Thunderbird Pro के साथ शुरुआत करना",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "thundermail-and-thunderbird-android",
+      "title": "Thundermail और Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Thunderbird रिलीज़ नोट्स - नया क्या है और ज्ञात समस्याएँ",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "configure-push-email-thunderbird-android",
+      "title": "Thunderbird for Android के लिए पुश ईमेल कॉन्फ़िगर करें",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "hi-IN"
+    },
+    {
+      "slug": "new-thunderbird-android-version-8",
+      "title": "Thunderbird for Android संस्करण 8 में नया",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "hi-IN"
+    }
+  ]
+}

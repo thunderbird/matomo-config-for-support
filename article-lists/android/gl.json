@@ -1,0 +1,50 @@
+{
+  "source": "sumo-linter tools/scrape/scrape.mjs --products thunderbird-android --list-only (anonymous)",
+  "sumo_linter_commit": "8be3582bed0cb51ddbda925caf753836b3791730",
+  "date": "2026-12-12",
+  "base": "https://support.mozilla.org",
+  "locale": "gl",
+  "count": 5,
+  "articles": [
+    {
+      "slug": "new-thunderbird-android",
+      "title": "Novidades en Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "thunderbird-android-import",
+      "title": "Importar a configuración e os datos en Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "getting-started-thunderbird-pro",
+      "title": "Comezar con Thunderbird Pro",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "thundermail-and-thunderbird-android",
+      "title": "Thundermail e Thunderbird for Android",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "gl"
+    },
+    {
+      "slug": "thunderbird-release-notes-whats-new-and-known-issu",
+      "title": "Notas da versión de Thunderbird - Novidades e problemas coñecidos",
+      "products": [
+        "thunderbird-android"
+      ],
+      "locale": "gl"
+    }
+  ]
+}
